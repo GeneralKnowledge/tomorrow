@@ -12,6 +12,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+bes = ["pandas>=2"]  # reading British Election Study Stata files
 
 [tool.setuptools.packages.find]
 where = ["src"]
