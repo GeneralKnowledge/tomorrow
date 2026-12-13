@@ -95,7 +95,8 @@ class CommonsVotesClient:
         self.clock = clock
 
     def _get(self, path: str, params: dict) -> tuple[object, Snapshot]:
-        url = f"{BASE_URL}/{path}?{urllib.parse.urlencode(params)}"
+        query = urllib.parse.urlencode(params)
+        url = f"{BASE_URL}/{path}" + (f"?{query}" if query else "")
         body = self.fetch(url)
         snapshot = self.snapshots.put(url, body, self.clock())
         return json.loads(body), snapshot
@@ -121,6 +122,30 @@ class CommonsVotesClient:
                 return
             skip += PAGE_SIZE
 
+    def division_detail(self, division_id: int) -> tuple[dict, Snapshot]:
+        """One division with every member's recorded vote (the search omits them)."""
+        item, snapshot = self._get(f"division/{int(division_id)}.json", {})
+        if not isinstance(item, dict) or "DivisionId" not in item:
+            raise ValueError(f"unexpected response shape for division {division_id}")
+        return item, snapshot
+
+
+@dataclass(frozen=True)
+class MemberVote:
+    member_id: int
+    party: str
+    vote: str  # "aye" or "no"; tellers are counted with their lobby
+
+
+def parse_member_votes(item: dict) -> list[MemberVote]:
+    """Recorded votes in a division detail response, tellers included."""
+    out = []
+    for key, vote in (("Ayes", "aye"), ("AyeTellers", "aye"), ("Noes", "no"), ("NoTellers", "no")):
+        for member in item.get(key) or []:
+            party = str(member.get("Party") or "Independent").strip() or "Independent"
+            out.append(MemberVote(int(member["MemberId"]), party, vote))
+    return out
+
 
 def divisions_from_snapshots(store: SnapshotStore) -> list[Division]:
     """Rebuild the division list offline from previously stored search responses."""
@@ -132,3 +157,14 @@ def divisions_from_snapshots(store: SnapshotStore) -> list[Division]:
             division = parse_division(item, snap.sha256)
             seen[division.division_id] = division
     return sorted(seen.values(), key=lambda d: (d.occurred_at, d.division_id))
+
+
+def details_from_snapshots(store: SnapshotStore) -> dict[int, list[MemberVote]]:
+    """Member votes by division id, rebuilt offline from stored detail responses."""
+    out: dict[int, list[MemberVote]] = {}
+    for snap in store.entries():
+        if "/division/" not in snap.url:
+            continue
+        item = snap.json()
+        out[int(item["DivisionId"])] = parse_member_votes(item)
+    return out

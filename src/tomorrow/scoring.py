@@ -198,3 +198,33 @@ def calibration(scored: Iterable[ScoredForecast], bins: int = 10) -> list[Calibr
             )
         )
     return out
+
+
+def outcome_calibration(scored: Iterable[ScoredForecast], outcome: str, bins: int = 10) -> list[CalibrationBin]:
+    """Reliability table for one named outcome only, e.g. "ayes".
+
+    Unlike ``calibration``, each forecast contributes exactly one observation
+    (the probability it gave ``outcome``), so bin counts add up to the number
+    of forecasts. Forecasts whose question has no such outcome are skipped.
+    """
+    if bins < 1:
+        raise ValidationError("bins must be at least 1")
+    totals = [[0, 0.0, 0] for _ in range(bins)]
+    for s in scored:
+        if outcome not in s.forecast.probabilities:
+            continue
+        p = s.forecast.probabilities[outcome]
+        index = min(int(p * bins), bins - 1)
+        totals[index][0] += 1
+        totals[index][1] += p
+        totals[index][2] += 1 if s.resolution.outcome == outcome else 0
+    return [
+        CalibrationBin(
+            lower=i / bins,
+            upper=(i + 1) / bins,
+            count=count,
+            mean_predicted=sum_p / count if count else None,
+            observed_rate=hits / count if count else None,
+        )
+        for i, (count, sum_p, hits) in enumerate(totals)
+    ]
