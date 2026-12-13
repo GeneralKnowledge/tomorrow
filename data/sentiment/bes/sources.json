@@ -1,0 +1,5 @@
+{
+ "manifest_version": 1,
+ "note": "BES files need a free account login, so they are downloaded by a person and registered with `python -m tomorrow.sentiment.bes ingest`. Raw and respondent-level data stay in data/sentiment/raw/ (git-ignored) under the BES terms; only pins and aggregates are committed.",
+ "sources": []
+}
