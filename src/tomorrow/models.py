@@ -91,6 +91,13 @@ class Evidence:
     ``published_at`` is when the information became public; ``retrieved_at``
     is when Tomorrow obtained it. Both must precede the forecast, which is how
     the ledger guards against hindsight leaking into a prediction.
+
+    ``retrospective`` marks information whose availability *before* the
+    forecast is assumed but not established: typically a historical record
+    retrieved today for a backtest. Its timestamps are the real ones (when the
+    record we hold was published and when we retrieved it), so they may be
+    later than the forecast. Only a backtest ledger accepts it, and any
+    forecast that uses it is itself retrospective.
     """
 
     source: str
@@ -98,6 +105,7 @@ class Evidence:
     published_at: datetime
     retrieved_at: datetime
     url: str | None = None
+    retrospective: bool = False
 
     def __post_init__(self) -> None:
         if not self.source.strip():
@@ -134,6 +142,11 @@ class Forecast:
     rationale: str = ""
     quantities: Mapping[str, float] = field(default_factory=dict)
     supersedes: str | None = None
+
+    @property
+    def retrospective(self) -> bool:
+        """True if any evidence's pre-forecast availability is assumed rather than established."""
+        return any(e.retrospective for e in self.evidence)
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "probabilities", _frozen_mapping(self.probabilities))

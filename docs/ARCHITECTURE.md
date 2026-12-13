@@ -140,7 +140,7 @@ baseline:
 | Other domains | Next: markets, economics and monetary policy are the cheapest to verify automatically |
 | Newspaper and reports | Next |
 | Evidence-informed and reasoned forecasters | Next |
-| Political Digital Twin | Design only ([DIGITAL_TWIN.md](DIGITAL_TWIN.md)). First step: an MP-level voting-history baseline (S1) |
+| Political Digital Twin | Design ([DIGITAL_TWIN.md](DIGITAL_TWIN.md)). The MP-level voting-history baseline (S1) is built (`parliament/mp_history.py`); individual twins (S2) are not |
 | World model | Grows with need |
 
 ## The Commons divisions pipeline
@@ -163,6 +163,11 @@ Backtest results so far: Phase 0 gave `category-rate` a Brier of about 0.06 over
 Phase 0.1 (`parliament/phase01.py`), on chronological holdouts over 605 divisions in 2025–26,
 `category-rate` scored 0.0587, a hierarchical category model 0.0538 and the party-level `party-bloc`
 model 0.0536. That is the bar every later division model, including the Digital Twin, has to beat.
+All these backtests are **retrospective**: titles come from Commons Votes records retrieved after
+the votes, so forecasts that use them carry retrospective evidence with its real timestamps, which
+only a backtest ledger accepts. Ties resolve on the Speaker's casting vote from a documented source,
+or stay unresolved; they are never annulled. The Phase 0 and first Phase 0.1 reports predate both
+fixes and are kept unchanged. In them, the one tie (9 December 2025, decided for the Ayes) was dropped.
 
 It can be replayed over history as a **backtest** in a separate ledger with a simulated clock, so
 there is a calibration baseline before live divisions resume in January. The backtest is never

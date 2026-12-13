@@ -135,3 +135,37 @@ def test_cli_offline(tmp_path, capsys):
     with pytest.raises(SystemExit):
         main(["--start", "2025-07-01", "--end", "2025-07-31", "--ledger", str(tmp_path / "l.sqlite3"),
               "--snapshots", str(tmp_path / "snaps"), "--offline"])
+
+
+def test_tie_with_recorded_casting_vote_resolves_and_unknown_tie_stays_open():
+    from tomorrow.parliament.commons_votes import CASTING_VOTES, decided_outcome
+
+    when = datetime(2025, 12, 9, 14, 53, tzinfo=timezone.utc)
+    known = Division(2215, 386, "Customs union: Ten Minute Rule Motion", when, 100, 100, False)
+    unknown = Division(999999, 1, "Example tie", when, 50, 50, False)
+    assert 2215 in CASTING_VOTES
+    assert decided_outcome(known)[0] == "ayes"
+    assert decided_outcome(unknown)[0] is None
+    clock = SimClock(datetime(2000, 1, 1, tzinfo=timezone.utc))
+    with Ledger(mode="backtest", clock=clock) as ledger:
+        result = run_backtest([known, unknown], ledger, clock)
+        assert result.unresolved == 1
+        assert ledger.resolution(question_id(known)).outcome == "ayes"
+        assert ledger.resolution(question_id(unknown)) is None  # open, not annulled
+
+
+def test_title_evidence_keeps_real_provenance():
+    from tomorrow.parliament.commons_votes import title_evidence
+
+    when = datetime(2025, 7, 1, 18, 5, tzinfo=timezone.utc)
+    retrieved = datetime(2026, 12, 13, 16, 0, tzinfo=timezone.utc)
+    d = Division(1, 1, "Example Bill: Second Reading", when, 330, 200, False,
+                 publication_updated=when + timedelta(hours=2), retrieved_at=retrieved)
+    e = title_evidence(d)
+    assert e.retrospective
+    assert e.published_at == when + timedelta(hours=2) and e.retrieved_at == retrieved
+    clock = SimClock(datetime(2000, 1, 1, tzinfo=timezone.utc))
+    with Ledger(mode="backtest", clock=clock) as ledger:
+        run_backtest([d], ledger, clock)
+        f = ledger.forecasts(question_id=question_id(d), model="category-rate")[0]
+        assert f.retrospective and f.evidence[0].retrieved_at == retrieved

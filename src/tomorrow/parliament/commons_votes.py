@@ -15,6 +15,7 @@ from datetime import date, datetime, timezone
 from typing import Callable, Iterator
 from zoneinfo import ZoneInfo
 
+from ..models import Evidence
 from .snapshots import Snapshot, SnapshotStore
 
 BASE_URL = "https://commonsvotes-api.parliament.uk/data"
@@ -34,6 +35,7 @@ class Division:
     is_deferred: bool
     snapshot_sha256: str | None = None
     publication_updated: datetime | None = None
+    retrieved_at: datetime | None = None  # when Tomorrow fetched the record this came from
 
     @property
     def ayes_won(self) -> bool | None:
@@ -50,7 +52,7 @@ def _parse_uk_time(value: str) -> datetime:
     return parsed.astimezone(timezone.utc)
 
 
-def parse_division(item: dict, snapshot_sha256: str | None = None) -> Division:
+def parse_division(item: dict, snapshot_sha256: str | None = None, retrieved_at: datetime | None = None) -> Division:
     """Parse one division object as returned by the search or detail endpoints."""
     updated = item.get("PublicationUpdated")
     return Division(
@@ -63,6 +65,51 @@ def parse_division(item: dict, snapshot_sha256: str | None = None) -> Division:
         is_deferred=bool(item.get("IsDeferred", False)),
         snapshot_sha256=snapshot_sha256,
         publication_updated=_parse_uk_time(updated) if updated else None,
+        retrieved_at=retrieved_at,
+    )
+
+
+# Ties are decided by the Speaker's casting vote, which the Commons Votes API does not record.
+# Each entry is the declared decision and where it is documented. A tie not listed here stays
+# unresolved: it is never annulled and never guessed.
+CASTING_VOTES: dict[int, tuple[str, str]] = {
+    # Division 386, 9 December 2025, UK-EU customs union (duty to negotiate): Ten Minute Rule Motion,
+    # 100 to 100. The Speaker voted with the Ayes and the motion was agreed.
+    2215: ("ayes", "https://www.theyworkforyou.com/divisions/pw-2025-12-09-386-commons"),
+}
+
+RESOLUTION_CRITERIA = (
+    "Resolves 'ayes' if the recorded Aye count exceeds the No count in Commons division {id}, 'noes' if "
+    "lower. On a tie it resolves by the Speaker's casting vote as declared in the House; until that "
+    "decision is recorded from a documented source the question stays unresolved."
+)
+
+
+def decided_outcome(d: Division) -> tuple[str | None, str]:
+    """The decision of the House and its source, or (None, reason) if it is not known."""
+    if d.aye_count != d.no_count:
+        return ("ayes" if d.aye_count > d.no_count else "noes"), f"{BASE_URL}/division/{d.division_id}.json"
+    if d.division_id in CASTING_VOTES:
+        outcome, source = CASTING_VOTES[d.division_id]
+        return outcome, f"{source} (Speaker's casting vote; counts from {BASE_URL}/division/{d.division_id}.json)"
+    return None, "tie; Speaker's casting vote not yet recorded"
+
+
+def title_evidence(d: Division) -> Evidence:
+    """The question's title as evidence, with its real provenance.
+
+    We hold the title only from the Commons Votes record, published after the
+    division and retrieved by us later. That it was on the order paper before
+    the vote is assumed, not established, so the evidence is retrospective.
+    """
+    published = d.publication_updated or d.occurred_at
+    return Evidence(
+        source="Commons Votes API division record (title of the question put)",
+        summary=d.title,
+        url=f"{BASE_URL}/division/{d.division_id}.json",
+        published_at=published,
+        retrieved_at=max(d.retrieved_at or published, published),
+        retrospective=True,
     )
 
 
@@ -117,7 +164,7 @@ class CommonsVotesClient:
             if not isinstance(page, list):
                 raise ValueError(f"unexpected response shape from divisions search: {type(page).__name__}")
             for item in page:
-                yield parse_division(item, snapshot.sha256)
+                yield parse_division(item, snapshot.sha256, snapshot.retrieved_at)
             if len(page) < PAGE_SIZE:
                 return
             skip += PAGE_SIZE
@@ -154,7 +201,7 @@ def divisions_from_snapshots(store: SnapshotStore) -> list[Division]:
         if "divisions.json/search" not in snap.url:
             continue
         for item in snap.json():
-            division = parse_division(item, snap.sha256)
+            division = parse_division(item, snap.sha256, snap.retrieved_at)
             seen[division.division_id] = division
     return sorted(seen.values(), key=lambda d: (d.occurred_at, d.division_id))
 

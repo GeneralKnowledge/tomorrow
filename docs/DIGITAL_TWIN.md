@@ -147,13 +147,29 @@ separately.
 6. **Ethics and presentation.** How should twins appear publicly, so that model estimates about named
    individuals are clearly labelled and can't be read as statements of fact about them?
 
-## Smallest useful first step
+## Smallest useful first step: S1 at MP level (built)
 
-Build **S1 at MP level**. Individual member votes are already fetched and snapshotted
-(`parse_member_votes`, `details_from_snapshots`), and the party-level `party-bloc` model already
-learns each party's side, turnout and loyalty from them. The remaining work is per-MP: add party
-membership over time from the Members API. Predict each MP's vote as party line (pre-vote whip estimated as described
-above) adjusted by their rebellion rate as of the cutoff. Score per-MP votes and rebellions in the
-same chronological backtest as the existing pipeline. This gives the per-MP and rebellion baselines
-S2 and S3 must beat. It is a modest extension of `src/tomorrow/parliament/`, and it is useful on its
-own as an extra division forecaster.
+`src/tomorrow/parliament/mp_history.py` implements S1 at MP level, run with
+`python -m tomorrow.parliament.phase01 --mp-level`. Party lines come from the party-bloc state
+model, so they are estimated from earlier divisions and never from the division being forecast.
+Who sits and for which party on each day comes from the Members API's membership and party
+histories. Each MP's attendance and rebellion rates (overall and by family of business) come
+from resolved divisions only, shrunk towards their party's rates. `mp-party-average` gives every
+MP their party's pooled rates, which makes it the benchmark for individual records.
+
+First results, on the same 606 holdout divisions in 2025–26 (retrospective backtest):
+
+| Measurement | `mp-history` | `mp-party-average` |
+| --- | ---: | ---: |
+| Division result, Brier | 0.0536 | 0.0536 |
+| Individual votes (aye, no or not voting), 3-way Brier | 0.448 | 0.480 |
+| Rebellions, AUC | 0.759 | 0.465 |
+| Rebellions, average precision (base rate 1.1%) | 0.028 | 0.010 |
+
+These are the bars S2 must beat on individual votes and rebellions.
+
+**Turnout is not attendance.** The party-bloc model's "not voting" state and turnout are a
+threshold on how many of a party's MPs usually vote. They are not an attendance model. The
+MP-level model has a real roster, but the records still can't tell absence, pairing, deliberate
+abstention and other non-participation apart (open question 2). Neither model's projected counts
+should be read as attendance forecasts.

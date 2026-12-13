@@ -232,3 +232,31 @@ def test_method_is_recorded_and_validated(ledger, bill):
     with pytest.raises(ValidationError):
         ledger.issue_forecast(question_id=bill.id, model="x", model_version="1", method="vibes",
                               probabilities={"passes": 0.5, "fails": 0.5})
+
+
+def _retro_evidence(when):
+    return Evidence(source="Commons Votes record", summary="title", published_at=when, retrieved_at=when,
+                    retrospective=True)
+
+
+def test_retrospective_evidence_only_in_backtest(clock):
+    later = START + timedelta(days=30)
+    question = dict(id="q", title="t", resolution_criteria="r", outcomes=("a", "b"), domain="d",
+                    resolves_at=START + timedelta(days=2))
+    with Ledger(mode="backtest", clock=clock) as backtest:
+        backtest.add_question(**question)
+        f = backtest.issue_forecast(question_id="q", model="m", model_version="1", method="baseline",
+                                    probabilities={"a": 0.6, "b": 0.4}, evidence=[_retro_evidence(later)])
+        assert f.retrospective
+        stored = backtest.forecasts(question_id="q")[0]
+        assert stored.retrospective and stored.evidence[0].retrieved_at == later
+    with Ledger(mode="live", clock=clock) as live:
+        live.add_question(**question)
+        with pytest.raises(LeakageError):
+            live.issue_forecast(question_id="q", model="m", model_version="1", method="baseline",
+                                probabilities={"a": 0.6, "b": 0.4}, evidence=[_retro_evidence(START)])
+        # Non-retrospective evidence retrieved after the forecast is still rejected in a live ledger.
+        late = Evidence(source="s", summary="x", published_at=START, retrieved_at=later)
+        with pytest.raises(LeakageError):
+            live.issue_forecast(question_id="q", model="m", model_version="1", method="baseline",
+                                probabilities={"a": 0.6, "b": 0.4}, evidence=[late])

@@ -22,10 +22,17 @@ from pathlib import Path
 from typing import Iterable
 
 from ..ledger import Ledger
-from ..models import Evidence, Method
+from ..models import Method
 from ..scoring import calibration, score_ledger, summarise
 from .categories import categorise
-from .commons_votes import BASE_URL, CommonsVotesClient, Division, divisions_from_snapshots
+from .commons_votes import (
+    RESOLUTION_CRITERIA,
+    CommonsVotesClient,
+    Division,
+    decided_outcome,
+    divisions_from_snapshots,
+    title_evidence,
+)
 from .models import CATEGORY_TAG_PREFIX, History, base_rate, category_rate
 from .snapshots import SnapshotStore
 
@@ -53,7 +60,7 @@ class BacktestResult:
     ledger: Ledger
     divisions: int
     forecasted: int
-    annulled: int
+    unresolved: int  # ties whose casting-vote decision is not yet recorded
 
 
 def question_id(d: Division) -> str:
@@ -77,24 +84,25 @@ def run_backtest(divisions: Iterable[Division], ledger: Ledger, clock: SimClock)
         events.append((d.occurred_at + RESULT_DELAY, 1, d))
     events.sort(key=lambda e: (e[0], e[1], e[2].occurred_at, e[2].division_id))
 
-    forecasted = annulled = 0
+    forecasted = unresolved = 0
     for when, kind, d in events:
         clock.set(when)
         if kind == 0:
             _forecast(d, ledger, clock)
             forecasted += 1
         else:
-            won = d.ayes_won
+            outcome, source = decided_outcome(d)
+            if outcome is None:
+                unresolved += 1  # left open: a tie is not an annulment
+                continue
             ledger.resolve(
                 question_id(d),
-                outcome=None if won is None else ("ayes" if won else "noes"),
+                outcome=outcome,
                 resolved_at=d.occurred_at,
-                source=f"{BASE_URL}/division/{d.division_id}.json"
-                + (f" (snapshot {d.snapshot_sha256[:12]})" if d.snapshot_sha256 else ""),
+                source=source + (f" (snapshot {d.snapshot_sha256[:12]})" if d.snapshot_sha256 else ""),
                 notes=f"ayes={d.aye_count} noes={d.no_count}",
             )
-            annulled += won is None
-    return BacktestResult(ledger, len(ordered), forecasted, annulled)
+    return BacktestResult(ledger, len(ordered), forecasted, unresolved)
 
 
 def _forecast(d: Division, ledger: Ledger, clock: SimClock) -> None:
@@ -103,22 +111,14 @@ def _forecast(d: Division, ledger: Ledger, clock: SimClock) -> None:
     q = ledger.add_question(
         id=question_id(d),
         title=f"Division {d.number}: {d.title}",
-        resolution_criteria=(
-            "Resolves 'ayes' if the recorded Aye count exceeds the No count in Commons division "
-            f"{d.division_id}, 'noes' if lower. Annulled on a tie (Speaker's casting vote)."
-        ),
+        resolution_criteria=RESOLUTION_CRITERIA.format(id=d.division_id),
         outcomes=("ayes", "noes"),
         domain=DOMAIN,
         resolves_at=d.occurred_at,
         tags=(f"{CATEGORY_TAG_PREFIX}{category}", "division", "backtest"),
     )
     history = History.from_snapshot(ledger.as_of(issue_at), DOMAIN)
-    title_evidence = Evidence(
-        source="House of Commons order paper (title of the question put)",
-        summary=d.title,
-        published_at=issue_at,
-        retrieved_at=issue_at,
-    )
+    evidence = title_evidence(d)
     for model, prediction in (
         ("base-rate", base_rate(history)),
         ("category-rate", category_rate(history, category)),
@@ -129,7 +129,7 @@ def _forecast(d: Division, ledger: Ledger, clock: SimClock) -> None:
             model_version=MODEL_VERSION,
             method=Method.BASELINE,
             probabilities={"ayes": prediction.p_ayes, "noes": 1.0 - prediction.p_ayes},
-            evidence=[title_evidence] if model == "category-rate" else [],
+            evidence=[evidence] if model == "category-rate" else [],
             rationale=prediction.rationale,
             quantities=prediction.quantities,
         )
@@ -146,9 +146,13 @@ def render_report(result: BacktestResult, *, start: date, end: date, warmup: int
         "# Phase 0 backtest: Commons divisions",
         "",
         f"Divisions {start.isoformat()} to {end.isoformat()}: {result.divisions} in total, "
-        f"{result.annulled} annulled (ties). Scored after a warm-up of the first {warmup} divisions.",
+        f"{result.unresolved} unresolved (ties without a recorded casting vote). "
+        f"Scored after a warm-up of the first {warmup} divisions.",
         "",
-        "This is a **backtest** (simulated clock, separate ledger), not live track record.",
+        "This is a **backtest** (simulated clock, separate ledger), not live track record. It is "
+        "**retrospective**: the category model reads each division's title from the Commons Votes record "
+        "retrieved after the event. That the title was on the order paper before the vote is assumed, "
+        "not established.",
         "",
         "## Scores by model",
         "",

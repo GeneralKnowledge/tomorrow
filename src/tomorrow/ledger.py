@@ -129,6 +129,7 @@ def _evidence_to_json(evidence: Iterable[Evidence]) -> str:
                 "url": e.url,
                 "published_at": _to_db(e.published_at),
                 "retrieved_at": _to_db(e.retrieved_at),
+                "retrospective": e.retrospective,
             }
             for e in evidence
         ]
@@ -143,6 +144,7 @@ def _evidence_from_json(raw: str) -> tuple[Evidence, ...]:
             url=item["url"],
             published_at=_from_db(item["published_at"]),
             retrieved_at=_from_db(item["retrieved_at"]),
+            retrospective=bool(item.get("retrospective", False)),
         )
         for item in json.loads(raw)
     )
@@ -293,6 +295,12 @@ class Ledger:
         if issued_at < question.created_at:
             raise ValidationError("clock went backwards: forecast predates its question")
         for item in evidence:
+            if item.retrospective:
+                if self.mode != "backtest":
+                    raise LeakageError(
+                        f"evidence from {item.source!r} is retrospective; only a backtest ledger accepts it"
+                    )
+                continue  # real (later) timestamps kept; the forecast is labelled retrospective
             if item.published_at > cutoff:
                 raise LeakageError(
                     f"evidence from {item.source!r} was published at {item.published_at.isoformat()}, "
