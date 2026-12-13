@@ -175,3 +175,7 @@ allowed hosts in Project settings.
   (Restore Britain) hidden from conventional indicators? Prompt-visibility comparison, enthusiasm,
   geography, a backtest on UKIP, the Brexit Party and Reform UK, and five competing forecast variants
   frozen in a live ledger (`ledger/invisible-vote-live.*`).
+- **[The political evidence model](EVIDENCE_MODEL.md)** (13 Dec 2026): polls as one sensor among
+  several. A sensor registry (what each source measures, who it covers, what it misses, what drives it),
+  observations kept apart from interpretations, and tests of independence, lead/lag and incremental
+  predictive value across UKIP, the Brexit Party, Reform and Restore, case by case.

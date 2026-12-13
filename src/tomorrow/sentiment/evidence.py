@@ -62,7 +62,8 @@ SENSORS = {
     "news_volume": {
         "measures": "how often UK online news mentions the party",
         "population": "UK news outlets in GDELT's crawl",
-        "misses": "tone (praise and attack count the same); TV, radio, print-only; social media",
+        "misses": "tone (praise and attack count the same); TV, radio, print-only; social media; names GDELT cannot "
+                  "search (it drops two-letter words, so \"Reform UK\" is measured as \"Reform party\")",
         "drivers": ["national_attention", "news_events"],
         "unit": "share of all UK articles GDELT monitored, per million: daily mean over the month x 30",
         "reachable": True, "source": "GDELT DOC 2.0 API (api.gdeltproject.org)", "coverage": "2017-2026",
@@ -140,7 +141,7 @@ CASES = [
     ("RB", "Restore Britain", "2026-02", "2026-12"),
 ]
 DC_PARTY = {"PP85": "UKIP", "PP84": "UKIP", "PP7931": "BRX_REF", "PP18382": "RB"}
-GDELT_KEYS = {"UKIP": ["UKIP"], "BRX_REF": ["BRX", "REF"], "RB": ["RB"]}
+GDELT_KEYS = {"UKIP": ["UKIP"], "BRX_REF": ["BRX", "REFP"], "RB": ["RB"]}  # REF ("Reform UK") is broken in GDELT
 
 
 def _month(d: str) -> str:
@@ -167,14 +168,18 @@ def _prev(mo: str, k: int = 1) -> str:
 
 def obs_pageviews(ev_dir: Path) -> dict:
     out = defaultdict(float)
-    from .evidence_fetch import PAGEVIEW_ARTICLES
+    from .evidence_fetch import PAGEVIEW_ARTICLES, PAGEVIEW_RANGE
     for ent, titles in PAGEVIEW_ARTICLES.items():
         for t in titles:
             f = ev_dir / "raw" / f"pageviews_{t}.json"
             if not f.exists():
                 continue
+            last = PAGEVIEW_RANGE[1][:4] + "-" + PAGEVIEW_RANGE[1][4:6]
             for it in json.loads(f.read_text()).get("items", []):
-                out[(ent, it["timestamp"][:4] + "-" + it["timestamp"][4:6])] += it["views"]
+                mo = it["timestamp"][:4] + "-" + it["timestamp"][4:6]
+                if mo >= last:
+                    continue  # the range ends on day 1 of this month: a partial month, not comparable
+                out[(ent, mo)] += it["views"]
     return dict(out)
 
 
@@ -272,12 +277,18 @@ def build_observations(data_dir: Path = DEFAULT_DATA_DIR, ev_dir: Path = EV_DIR)
 
 
 def panel(rows: list[dict]) -> dict:
-    """entity -> month -> sensor -> value; BRX and REF news series are summed into BRX_REF."""
+    """entity -> month -> sensor -> value. News series are mapped to entities by GDELT_KEYS (Brexit Party
+    and "Reform party" are summed into BRX_REF); series not in GDELT_KEYS (the broken "Reform UK"
+    query, LD, GRN) stay in observations.csv but are not used."""
+    key_to_ent = {k: e for e, ks in GDELT_KEYS.items() for k in ks}
     p = defaultdict(lambda: defaultdict(dict))
     for r in rows:
         ent = r["entity"]
-        if r["sensor"] == "news_volume" and ent in ("BRX", "REF"):
-            p["BRX_REF"][r["month"]]["news_volume"] = p["BRX_REF"][r["month"]].get("news_volume", 0) + r["value"]
+        if r["sensor"] == "news_volume":
+            if ent not in key_to_ent:
+                continue
+            e = key_to_ent[ent]
+            p[e][r["month"]]["news_volume"] = p[e][r["month"]].get("news_volume", 0) + r["value"]
             continue
         p[ent][r["month"]][r["sensor"]] = r["value"]
     return p

@@ -14,76 +14,76 @@ UKIP after the referendum,candidates,-1,20,-0.202,no
 UKIP after the referendum,candidates,0,20,-0.364,no
 UKIP after the referendum,candidates,1,19,0.275,no
 UKIP after the referendum,candidates,2,18,-0.207,no
-Brexit Party,news_volume,-2,0,,
-Brexit Party,news_volume,-1,0,,
-Brexit Party,news_volume,0,0,,
-Brexit Party,news_volume,1,0,,
-Brexit Party,news_volume,2,0,,
-Brexit Party,wiki_pageviews,-2,20,-0.209,no
-Brexit Party,wiki_pageviews,-1,21,0.139,no
-Brexit Party,wiki_pageviews,0,22,0.243,no
-Brexit Party,wiki_pageviews,1,23,0.467,yes
-Brexit Party,wiki_pageviews,2,23,0.143,no
+Brexit Party,news_volume,-2,20,0.09,no
+Brexit Party,news_volume,-1,21,0.444,yes
+Brexit Party,news_volume,0,22,0.326,no
+Brexit Party,news_volume,1,23,0.46,yes
+Brexit Party,news_volume,2,23,0.212,no
+Brexit Party,wiki_pageviews,-2,20,-0.2,no
+Brexit Party,wiki_pageviews,-1,21,0.147,no
+Brexit Party,wiki_pageviews,0,22,0.249,no
+Brexit Party,wiki_pageviews,1,23,0.465,yes
+Brexit Party,wiki_pageviews,2,23,0.151,no
 Brexit Party,candidates,-2,4,,
 Brexit Party,candidates,-1,4,,
 Brexit Party,candidates,0,4,,
 Brexit Party,candidates,1,4,,
 Brexit Party,candidates,2,4,,
-"Reform UK, emergence to GE2024",news_volume,-2,0,,
-"Reform UK, emergence to GE2024",news_volume,-1,0,,
-"Reform UK, emergence to GE2024",news_volume,0,0,,
-"Reform UK, emergence to GE2024",news_volume,1,0,,
-"Reform UK, emergence to GE2024",news_volume,2,0,,
-"Reform UK, emergence to GE2024",wiki_pageviews,-2,43,0.084,no
-"Reform UK, emergence to GE2024",wiki_pageviews,-1,43,-0.2,no
-"Reform UK, emergence to GE2024",wiki_pageviews,0,43,-0.031,no
-"Reform UK, emergence to GE2024",wiki_pageviews,1,43,0.35,yes
-"Reform UK, emergence to GE2024",wiki_pageviews,2,43,0.072,no
+"Reform UK, emergence to GE2024",news_volume,-2,43,0.122,no
+"Reform UK, emergence to GE2024",news_volume,-1,43,-0.161,no
+"Reform UK, emergence to GE2024",news_volume,0,43,0.151,no
+"Reform UK, emergence to GE2024",news_volume,1,43,0.14,no
+"Reform UK, emergence to GE2024",news_volume,2,43,0.046,no
+"Reform UK, emergence to GE2024",wiki_pageviews,-2,43,0.056,no
+"Reform UK, emergence to GE2024",wiki_pageviews,-1,43,-0.173,no
+"Reform UK, emergence to GE2024",wiki_pageviews,0,43,-0.016,no
+"Reform UK, emergence to GE2024",wiki_pageviews,1,43,0.327,yes
+"Reform UK, emergence to GE2024",wiki_pageviews,2,43,0.061,no
 "Reform UK, emergence to GE2024",candidates,-2,12,-0.252,no
 "Reform UK, emergence to GE2024",candidates,-1,12,-0.622,yes
 "Reform UK, emergence to GE2024",candidates,0,12,-0.056,no
 "Reform UK, emergence to GE2024",candidates,1,12,-0.406,no
 "Reform UK, emergence to GE2024",candidates,2,12,0.07,no
-Reform UK after GE2024,news_volume,-2,0,,
-Reform UK after GE2024,news_volume,-1,0,,
-Reform UK after GE2024,news_volume,0,0,,
-Reform UK after GE2024,news_volume,1,0,,
-Reform UK after GE2024,news_volume,2,0,,
-Reform UK after GE2024,wiki_pageviews,-2,29,-0.111,no
-Reform UK after GE2024,wiki_pageviews,-1,29,-0.004,no
-Reform UK after GE2024,wiki_pageviews,0,29,0.308,no
-Reform UK after GE2024,wiki_pageviews,1,28,0.205,no
-Reform UK after GE2024,wiki_pageviews,2,27,-0.226,no
+Reform UK after GE2024,news_volume,-2,29,-0.228,no
+Reform UK after GE2024,news_volume,-1,29,0.171,no
+Reform UK after GE2024,news_volume,0,29,-0.172,no
+Reform UK after GE2024,news_volume,1,28,0.412,yes
+Reform UK after GE2024,news_volume,2,27,0.087,no
+Reform UK after GE2024,wiki_pageviews,-2,28,-0.24,no
+Reform UK after GE2024,wiki_pageviews,-1,28,-0.029,no
+Reform UK after GE2024,wiki_pageviews,0,28,0.419,yes
+Reform UK after GE2024,wiki_pageviews,1,28,0.319,no
+Reform UK after GE2024,wiki_pageviews,2,27,-0.145,no
 Reform UK after GE2024,candidates,-2,29,0.101,no
 Reform UK after GE2024,candidates,-1,29,0.277,no
 Reform UK after GE2024,candidates,0,29,-0.114,no
 Reform UK after GE2024,candidates,1,28,0.367,no
 Reform UK after GE2024,candidates,2,27,0.116,no
-Restore Britain,news_volume,-2,0,,
-Restore Britain,news_volume,-1,0,,
-Restore Britain,news_volume,0,0,,
-Restore Britain,news_volume,1,0,,
-Restore Britain,news_volume,2,0,,
-Restore Britain,wiki_pageviews,-2,0,,
-Restore Britain,wiki_pageviews,-1,0,,
-Restore Britain,wiki_pageviews,0,0,,
-Restore Britain,wiki_pageviews,1,0,,
-Restore Britain,wiki_pageviews,2,0,,
+Restore Britain,news_volume,-2,6,0.314,no
+Restore Britain,news_volume,-1,7,0.036,no
+Restore Britain,news_volume,0,8,-0.881,yes
+Restore Britain,news_volume,1,8,-0.167,no
+Restore Britain,news_volume,2,8,-0.071,no
+Restore Britain,wiki_pageviews,-2,5,,
+Restore Britain,wiki_pageviews,-1,6,0.543,no
+Restore Britain,wiki_pageviews,0,7,-0.214,no
+Restore Britain,wiki_pageviews,1,8,-0.833,yes
+Restore Britain,wiki_pageviews,2,8,0.19,no
 Restore Britain,candidates,-2,3,,
 Restore Britain,candidates,-1,3,,
 Restore Britain,candidates,0,3,,
 Restore Britain,candidates,1,2,,
 Restore Britain,candidates,2,1,,
-pooled,news_volume,-2,24,0.061,no
-pooled,news_volume,-1,24,0.341,no
-pooled,news_volume,0,24,-0.033,no
-pooled,news_volume,1,23,-0.286,no
-pooled,news_volume,2,22,0.057,no
-pooled,wiki_pageviews,-2,123,-0.079,no
-pooled,wiki_pageviews,-1,124,-0.039,no
-pooled,wiki_pageviews,0,125,0.061,no
-pooled,wiki_pageviews,1,124,0.226,yes
-pooled,wiki_pageviews,2,122,0.023,no
+pooled,news_volume,-2,122,0.001,no
+pooled,news_volume,-1,124,0.114,no
+pooled,news_volume,0,126,0.069,no
+pooled,news_volume,1,125,0.108,no
+pooled,news_volume,2,123,0.054,no
+pooled,wiki_pageviews,-2,127,-0.049,no
+pooled,wiki_pageviews,-1,129,0.013,no
+pooled,wiki_pageviews,0,131,0.081,no
+pooled,wiki_pageviews,1,132,0.213,yes
+pooled,wiki_pageviews,2,130,0.029,no
 pooled,candidates,-2,68,0.165,no
 pooled,candidates,-1,68,-0.028,no
 pooled,candidates,0,68,-0.118,no

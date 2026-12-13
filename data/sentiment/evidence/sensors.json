@@ -30,7 +30,7 @@
   "news_volume": {
    "measures": "how often UK online news mentions the party",
    "population": "UK news outlets in GDELT's crawl",
-   "misses": "tone (praise and attack count the same); TV, radio, print-only; social media",
+   "misses": "tone (praise and attack count the same); TV, radio, print-only; social media; names GDELT cannot search (it drops two-letter words, so \"Reform UK\" is measured as \"Reform party\")",
    "drivers": [
     "national_attention",
     "news_events"

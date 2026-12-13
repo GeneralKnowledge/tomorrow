@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -41,15 +42,18 @@ PAGEVIEW_RANGE = ("20150701", "20261201")  # Wikimedia's per-article API starts 
 GDELT_QUERIES = {  # LD and GRN are comparison series, fetched last
     "UKIP": '(UKIP OR "UK Independence Party") sourcecountry:UK',
     "BRX": '"Brexit Party" sourcecountry:UK',
+    # GDELT drops two-letter tokens, so the phrase "Reform UK" matches almost nothing (3 UK articles in
+    # June 2024). Those snapshots are kept as a record of the failure; REFP is the usable series.
     "REF": '"Reform UK" sourcecountry:UK',
+    "REFP": '"Reform party" sourcecountry:UK',
     "RB": '"Restore Britain" sourcecountry:UK',
     "LD": '"Liberal Democrats" sourcecountry:UK',
     "GRN": '"Green Party" sourcecountry:UK',
 }
 # Chunk start years requested per series (each case's era; UKIP to 2024 to see its decline).
-GDELT_YEARS = {"UKIP": ("2017", "2024"), "BRX": ("2017", "2020"), "REF": ("2020", "2026"), "RB": ("2025", "2026"),
+GDELT_YEARS = {"UKIP": ("2017", "2024"), "BRX": ("2017", "2020"), "REF": ("2020", "2026"), "REFP": ("2020", "2026"), "RB": ("2025", "2026"),
                "LD": ("2017", "2026"), "GRN": ("2017", "2026")}
-GDELT_ORDER = ["RB", "REF", "BRX", "UKIP", "LD", "GRN"]  # the series the analysis needs first
+GDELT_ORDER = ["RB", "REFP", "REF", "BRX", "UKIP", "LD", "GRN"]  # the series the analysis needs first
 GDELT_CHUNKS = [("20170101000000", "20191231235959"), ("20200101000000", "20221231235959"),
                 ("20230101000000", "20231231235959"), ("20240101000000", "20241231235959"),
                 ("20250101000000", "20251231235959"), ("20260101000000", "20261212235959")]
@@ -60,22 +64,18 @@ DC_URL = ("https://candidates.democracyclub.org.uk/data/export_csv/?by_election=
 
 
 def _get(url: str, tries: int = 6, pause: float = 6.0) -> bytes:
+    """GET through curl. Python's urllib stalled for minutes on these hosts behind the sandbox proxy
+    while curl got through, so curl is used for every live fetch. Retries on 429/5xx and resets."""
     for i in range(tries):
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r:
-                return r.read()
-        except urllib.error.HTTPError as exc:
-            if exc.code in (429, 503) and i < tries - 1:
-                time.sleep(min(pause * (i + 1), 120))
-                continue
-            raise
-        except (urllib.error.URLError, ConnectionError, TimeoutError):
-            if i < tries - 1:  # GDELT resets connections when it is busy
-                time.sleep(min(pause * (i + 1), 120))
-                continue
-            raise
-    raise RuntimeError("unreachable")
+        r = subprocess.run(["curl", "-s", "-m", "150", "-A", UA, "-w", "\n%{http_code}", url], capture_output=True)
+        body, _, code = r.stdout.rpartition(b"\n")
+        if code == b"200":
+            return body
+        if code == b"404":
+            raise urllib.error.HTTPError(url, 404, "not found", None, None)
+        if i < tries - 1:
+            time.sleep(min(pause * (i + 1), 120))
+    raise urllib.error.URLError(f"gave up after {tries} tries (last status {code.decode() or 'none'})")
 
 
 def _save(name: str, url: str, body: bytes, ev_dir: Path) -> dict:
