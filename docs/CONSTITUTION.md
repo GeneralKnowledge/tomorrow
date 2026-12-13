@@ -83,7 +83,13 @@ constitution, whatever the intent.
     news and developments) or *reasoned* (AI reasoning about more complex causal relationships).
     The methods are scored against each other, so Tomorrow finds out whether expensive reasoning
     actually beats a simple model.
-12. **Prefer interchangeable sources.** Data comes in through connectors that can be swapped, so
+12. **Model people by their public record, never their private minds.** Where Tomorrow models real
+    people or institutions (the [Political Digital Twin](DIGITAL_TWIN.md)), it models only observable
+    public behaviour. It keeps documented facts, inferences and unknowns apart, and never claims to
+    know anyone's private thoughts. It never publishes invented quotes or statements attributed to a
+    real person. Twins model actors, simulations model interactions, and forecasting evaluates the
+    outcomes. A twin earns its place only by beating simpler models on held-out history.
+13. **Prefer interchangeable sources.** Data comes in through connectors that can be swapped, so
     Tomorrow never depends on a single provider staying free, available or honest.
 
 ## Changing this constitution

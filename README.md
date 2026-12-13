@@ -25,7 +25,8 @@ python -m tomorrow.parliament.backtest --start 2024-07-17 --end 2026-12-12 \
     --ledger runs/phase0.sqlite3 --snapshots runs/snapshots --report runs/phase0-report.md
 ```
 
-Start with the [constitution](docs/CONSTITUTION.md) and the [architecture](docs/ARCHITECTURE.md).
+Start with the [constitution](docs/CONSTITUTION.md) and the [architecture](docs/ARCHITECTURE.md). The
+[Political Digital Twin](docs/DIGITAL_TWIN.md) is an experimental subsystem, so far only designed.
 
 ## Quick start
 

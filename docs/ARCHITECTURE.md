@@ -20,7 +20,8 @@ version that works end to end, and gets deeper only once the loop is running and
      │         resolution criteria, outcomes and resolution dates
      ▼
   PREDICT      several independent forecasters per question, each labelled
-     │         baseline / evidence-informed / reasoned
+     │         baseline / evidence-informed / reasoned; includes the experimental
+     │         Political Digital Twin (actor models + simulation → outcome distributions)
      ▼
   LEDGER       immutable questions, forecast versions, evidence, resolutions
      │         (the one component every other part writes to or reads from)
@@ -66,6 +67,18 @@ Each question gets several independent forecasts, and each forecast records its 
 Forecasters are named and versioned. An ensemble is just another forecaster, scored like the rest.
 Forecasts are always published, including uncertain ones. Disagreement between models stays
 visible.
+
+### Simulation: the Political Digital Twin (experimental)
+
+This is a major subsystem, not a separate project. It holds models of MPs, parties, the Government,
+whips, committees and the Lords, plus a simulation engine that plays out parliamentary procedure and
+interactions many times under different assumptions. Its outcome distributions and scenarios become
+ordinary forecasts in the ledger, labelled with their method. **Twins model actors, simulations model
+interactions, forecasting evaluates outcomes.** It is tested with chronological holdouts against
+simpler systems (voting history alone, then individual twins, then full simulation), and feeds the
+newspaper only once it beats them. See [DIGITAL_TWIN.md](DIGITAL_TWIN.md) for the design, existing
+work, test plan and open questions. The same approach could later model the Bank of England, other
+legislatures, companies and international institutions.
 
 ### Ledger
 
@@ -127,6 +140,7 @@ baseline:
 | Other domains | Next: markets, economics and monetary policy are the cheapest to verify automatically |
 | Newspaper and reports | Next |
 | Evidence-informed and reasoned forecasters | Next |
+| Political Digital Twin | Design only ([DIGITAL_TWIN.md](DIGITAL_TWIN.md)). First step: an MP-level voting-history baseline (S1) |
 | World model | Grows with need |
 
 ## The Commons divisions pipeline
@@ -144,6 +158,9 @@ This is the first domain wired end to end, and the template for the others:
    category's averages. Per-MP vote prediction, using individual votes and the Members API, comes
    later as an `evidence_informed` model.
 4. **Verify**: resolve from the recorded division result and score.
+
+Backtest result so far: over 628 divisions, `category-rate` scores a Brier of about 0.06. That is
+the bar every later division model, including the Digital Twin, has to beat.
 
 It can be replayed over history as a **backtest** in a separate ledger with a simulated clock, so
 there is a calibration baseline before live divisions resume in January. The backtest is never
