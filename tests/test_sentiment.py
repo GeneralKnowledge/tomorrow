@@ -131,3 +131,33 @@ def test_no_poll_is_marked_with_an_invented_publication_date():
             assert r["published_basis"] == "assumed:fieldwork_end+1"
         else:
             assert r["published_basis"] in ("reported", "unknown")
+
+
+# ------------------------------------------------------------------ Wikipedia tables
+
+WIKI_HTML = """
+<h2>Opinion polls</h2>
+<table class="wikitable"><tr><th>Pollster</th><th>Date(s) conducted</th><th>Sample size</th><th>Lab</th>
+<th>Reform</th><th>Con</th><th>Binface</th><th>Others</th><th>Lead</th></tr>
+<tr><td>2025 by-election</td><td>1 May 2025</td><td>–</td><td>38.7%</td><td>38.7%</td><td>7.2%</td><td>1%</td><td>5%</td><td>0</td></tr>
+<tr><td>Lord Ashcroft[3]</td><td>3–12 Mar 2025</td><td>702</td><td>35%</td><td>40%</td><td>10%</td><td>&lt;1%</td><td>2%</td><td>5</td></tr>
+</table>
+<table class="wikitable"><tr><th>Pollster</th><th>Date(s) conducted</th><th>Labour (Burnham)</th><th>Reform</th></tr>
+<tr><td>Survation</td><td>1 Mar 2025</td><td>47%</td><td>21%</td></tr></table>
+"""
+
+
+def test_wikipedia_constituency_poll_table_parsing():
+    pytest.importorskip("pandas")
+    pytest.importorskip("lxml")
+    from tomorrow.sentiment import wikipedia
+
+    tables = list(wikipedia.poll_tables(WIKI_HTML))
+    rows = wikipedia.rows_from_table(tables[0], date(2025, 5, 1))
+    assert len(rows) == 1  # the result row is not a poll
+    r = rows[0]
+    assert (r["pollster"], r["fieldwork_start"], r["fieldwork_end"]) == ("Lord Ashcroft", "2025-03-03", "2025-03-12")
+    assert (r["LAB"], r["POPR"], r["CON"], r["OTH"]) == (35.0, 40.0, 10.0, 3.0)  # Binface <1% + Others 2%
+    assert r["scenario"] == "standard"
+    hyp = wikipedia.rows_from_table(tables[1], date(2025, 5, 1))
+    assert hyp[0]["scenario"] == "hypothetical"

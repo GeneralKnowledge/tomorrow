@@ -200,6 +200,25 @@ def series_crosscheck(data: dict) -> list[dict]:
              "difference": round(a[k]["poll_avg"] - b[k]["poll_avg"], 2)} for k in sorted(a) if k in b]
 
 
+def wikipedia_crosscheck(data: dict, data_dir: Path) -> dict:
+    """Final-week polls read directly from Wikipedia vs the third-party scrape used as primary."""
+    path = data_dir / "wiki_ge_final_week_polls.csv"
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as fh:
+        wiki = [r for r in csv.DictReader(fh) if r["poll_type"] == "standard"]
+    out = {}
+    for ge in ("GE2015", "GE2017", "GE2019", "GE2024"):
+        eday = GENERAL_ELECTIONS[ge]
+        ours = knowable(data["polls"], {GE_SERIES[ge]}, eday, FINAL_WINDOW)
+        key = lambda pid, end, c, l: (pid, end, float(c), float(l))
+        a = {key(p["pollster_id"], p["fieldwork_end"], p["CON"], p["LAB"]) for p in ours}
+        b = {key(r["pollster_id"], r["fieldwork_end"], r["CON"], r["LAB"]) for r in wiki if r["election_id"] == ge}
+        out[ge] = {"primary_polls": len(a), "wikipedia_polls": len(b), "identical": len(a & b),
+                   "only_primary": len(a - b), "only_wikipedia": len(b - a)}
+    return out
+
+
 # ---------------------------------------------------------------- 2. pollster correlation
 
 def pollster_correlation(decomp: list[dict], min_elections: int = 4, parties=("CON", "LAB", "LD")) -> dict:
@@ -398,6 +417,64 @@ def by_election_translation(data: dict, window: int = 14) -> tuple[list[dict], d
     return rows, summary
 
 
+# ---------------------------------------------------------------- 5. by-election constituency polls
+
+def constituency_poll_test(data: dict, by_rows: list[dict], data_dir: Path, window: int = 28) -> tuple[list[dict], dict]:
+    """Constituency polls vs national-swing projection vs history, on the by-elections that had polls."""
+    path = data_dir / "wiki_by_election_polls.csv"
+    if not path.exists():
+        return [], {}
+    with path.open(encoding="utf-8") as fh:
+        cpolls = [r for r in csv.DictReader(fh) if r["scenario"] == "standard" and r["poll_type"] == "standard"]
+    uns = {r["election_id"]: r for r in by_rows}
+    cons = {(c["election_id"], c["ons_id"]): c for c in data["constituency"]}
+    elections = {e["election_id"]: e for e in data["elections"]}
+    gov = lambda d: "LAB" if d >= "2024-07-05" else "CON"
+    out, cmp_poll, cmp_uns, cmp_hist, gov_poll_err, popr_err = [], [], [], [], [], []
+    for eid in sorted({r["election_id"] for r in cpolls}):
+        e = elections[eid]
+        bday = date.fromisoformat(e["date"])
+        ps = [r for r in cpolls if r["election_id"] == eid
+              and bday - timedelta(days=window) <= date.fromisoformat(r["fieldwork_end"]) < bday
+              and date.fromisoformat(r["published_date"]) <= bday]
+        latest = {}
+        for r in sorted(ps, key=lambda r: r["fieldwork_end"]):
+            latest[r["pollster_id"]] = r
+        if not latest:
+            continue
+        actual = _shares(cons[(eid, e["ons_id"])])
+        rec = {"election_id": eid, "constituency": e["constituency"], "date": e["date"], "polls": len(latest),
+               "pollsters": ";".join(sorted(latest))}
+        for p in ["CON", "LAB", "LD", "POPR", "GRN"]:
+            vals = [float(r[p]) for r in latest.values() if r[p] != ""]
+            if not vals:
+                continue
+            pavg = st.fmean(vals)
+            rec[f"{p}_poll"], rec[f"{p}_actual"] = round(pavg, 1), round(actual[p], 1)
+            rec[f"{p}_poll_error"] = round(pavg - actual[p], 1)
+            u = uns.get(eid, {})
+            if f"{p}_uns_pred" in u:
+                cmp_poll.append(abs(pavg - actual[p]))
+                cmp_uns.append(abs(u[f"{p}_uns_pred"] - actual[p]))
+                cmp_hist.append(abs(u[f"{p}_ge"] - actual[p]))
+            if p == gov(e["date"]):
+                gov_poll_err.append(pavg - actual[p])
+            if p == "POPR":
+                popr_err.append(pavg - actual[p])
+        out.append(rec)
+    summary = {
+        "by_elections_with_constituency_polls": len(out), "window_days": window,
+        "party_comparisons": len(cmp_poll),
+        "mae_constituency_polls": round(st.fmean(cmp_poll), 2) if cmp_poll else None,
+        "mae_national_uniform_swing_same_cases": round(st.fmean(cmp_uns), 2) if cmp_uns else None,
+        "mae_history_only_same_cases": round(st.fmean(cmp_hist), 2) if cmp_hist else None,
+        "government_party_mean_poll_error": round(st.fmean(gov_poll_err), 2) if gov_poll_err else None,
+        "populist_right_mean_poll_error": round(st.fmean(popr_err), 2) if popr_err else None,
+        "populist_right_cases": len(popr_err),
+    }
+    return out, summary
+
+
 # ---------------------------------------------------------------- run
 
 def run(data_dir: Path = DEFAULT_DATA_DIR) -> dict:
@@ -414,6 +491,7 @@ def run(data_dir: Path = DEFAULT_DATA_DIR) -> dict:
                  if k in ("by_elections", "mae_history_only", "mae_uniform_swing",
                           "government_party_mean_error_vs_uniform_swing", "r2_local_change_on_national_swing")}
         for w in (21, 28)}
+    cpoll_rows, cpoll_summary = constituency_poll_test(data, by_rows, data_dir)
     live = [p for p in data["polls"] if p["series"] == "times-live"]
     knowability = {
         "times_live_polls": len(live),
@@ -429,11 +507,14 @@ def run(data_dir: Path = DEFAULT_DATA_DIR) -> dict:
         "ge_decomposition": decomp, "series_crosscheck": series_crosscheck(data),
         "pollster_correlation_1992_2024": corr_all, "pollster_correlation_2010_2024": corr_modern,
         "constituency_translation": cons, "by_election_summary": by_summary, "knowability": knowability,
+        "by_election_constituency_polls": cpoll_summary, "wikipedia_crosscheck": wikipedia_crosscheck(data, data_dir),
     }
     (out_dir / "analysis.json").write_text(json.dumps(result, indent=1, default=str) + "\n", encoding="utf-8")
     flat = [{k: v for k, v in r.items() if k != "final_errors"} for r in decomp]
     _write(out_dir / "ge_decomposition.csv", flat)
     _write(out_dir / "by_election_translation.csv", by_rows)
+    if cpoll_rows:
+        _write(out_dir / "by_election_constituency_polls.csv", cpoll_rows)
     _write(out_dir / "pollster_final_errors.csv",
            [{"election_id": r["election_id"], "party": r["party"], "pollster_id": pid, "error": e}
             for r in decomp for pid, e in r["final_errors"].items()])

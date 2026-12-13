@@ -46,6 +46,9 @@ The first deliverable answers the parts these data can answer and says plainly w
 | `results_national.csv` | 9 | GB shares per general election 1992–2024 |
 | `results_constituency.csv` | 3,966 | every GB+NI constituency result for GE2010–GE2024, notional 2019 on 2024 boundaries, and 66 by-elections, with electorate, valid votes and turnout |
 | `elections.csv` | 75 | 9 general elections and 66 by-elections (with writ dates) |
+| `wiki_by_election_polls.csv` | 42 | constituency polls for 17 by-elections, read from each by-election's Wikipedia page and pinned to the revision read (`revision_id`); named-candidate scenarios flagged `scenario = hypothetical` |
+| `wiki_ge_final_week_polls.csv` | 98 | final-week national polls for 2015–2024 read directly from Wikipedia, used to check the scrapes |
+| `wiki_pages.jsonl` | 66 | append-only log of every Wikipedia page read: title, revision, time, hash of the extracted rows |
 | `sources.json`, `fetch_log.jsonl` | | provenance |
 | `analysis/` | | outputs of `analysis.py` |
 
@@ -66,14 +69,17 @@ Known gaps, all recorded in the data rather than filled in:
   Both are excluded from anything that needs knowability.
 - **890 polls have no sample size** (all of 1992 and 1997). The analysis uses the median known size
   for that election, or 1,000, and says so.
-- **No constituency or by-election polls**, no BES respondent data, no demographics, no online
-  sentiment yet. See *What is blocked* below.
+- **Constituency polls exist for only 17 of 66 by-elections**, mostly from 2013 on. Wikipedia gives
+  no publication dates for them, so these are assumed too, and a poll added to a page after the
+  vote cannot be told apart from one that was public at the time.
+- No BES respondent data, demographics or online sentiment yet. See *What is blocked* below.
 
 Rebuild everything:
 
 ```bash
 python -m tomorrow.sentiment.fetch      # download pinned sources, verify SHA-256
 python -m tomorrow.sentiment.build      # normalise into data/sentiment/*.csv
+python -m tomorrow.sentiment.wikipedia  # optional (pip install .[wikipedia]): by-election polls
 python -m tomorrow.sentiment.analysis   # write data/sentiment/analysis/
 ```
 
@@ -102,6 +108,9 @@ python -m tomorrow.sentiment.analysis   # write data/sentiment/analysis/
    swing from national polls in the 14 days before. Measures whether national sentiment says
    anything about local behaviour, how much the governing party underperforms it, and whether that
    tracks the fall in turnout.
+5. **Constituency polls** (`by_election_constituency_polls.csv`). For the 15 by-elections with a
+   standard constituency poll in the final 28 days, compare that poll (last per pollster, averaged)
+   with the national-swing projection and with history alone, on the same party cases.
 
 ## First findings (dataset built 2026-12-13)
 
@@ -144,6 +153,23 @@ is not related to the governing party's underperformance (r = 0.02). So "the peo
 have backed the government stayed at home" is not supported in this simple form. These results
 change by less than 0.2 points with 21- or 28-day poll windows.
 
+**Local measurement beats translated national sentiment.** Across 15 by-elections with constituency
+polls (59 party comparisons), the constituency polls missed by 3.4 points on average. On the same
+cases, national swing missed by 7.1 and the previous result by 10.6. So in by-elections most of
+the gap between national sentiment and local votes is translation (local candidates, campaigns,
+tactical voting), and polling the right population closes much of it. Constituency polls are
+commissioned for unusual contests, so these 15 are not a random sample of by-elections. The larger single misses
+look like late or local movement. In Batley and Spen 2021 the only poll, taken two weeks out, put
+"others" at 8%. On the day George Galloway (Workers Party) alone won 21.9%, and the poll had
+overstated the Conservatives by 12.6 points. In Uxbridge 2023 the only poll
+was taken two weeks out (Con −12.2). In Gorton and Denton 2026, the Greens were understated by 10
+points. The governing party was understated by 1.8 points on average, and the populist right
+overstated by 1.4 (13 cases), but both samples are small.
+
+**The scrapes match the source.** For 2015, 2017, 2019 and 2024, all 98 final-week national polls
+read directly from Wikipedia (pinned revisions) match the third-party scrape used here: same
+pollster, same fieldwork end date, same Con and Lab figures, with none missing on either side.
+
 ### What these results can and cannot say
 
 - They establish a **persistent, shared, directional** polling error that is not sampling noise
@@ -158,8 +184,9 @@ change by less than 0.2 points with 21- or 28-day poll windows.
 
 ## What is blocked, and the domains that would unblock it
 
-This environment's network blocks the sources below. Each can be added to the cloud environment's
-allowed hosts in Project settings.
+Reuben added these hosts to the environment on 2026-12-13. They take effect only in new sessions:
+in the session that built this, Wikipedia, the BPC and Nomis became reachable, but the BES host was
+still refused, and the Commons Library site answered 403 itself. The BES step runs in a fresh session.
 
 | Domain | Unlocks |
 |---|---|

@@ -2288,5 +2288,46 @@
   "polls_without_sample_size": 890,
   "polls_with_known_mode": 504,
   "polls_total": 7677
+ },
+ "by_election_constituency_polls": {
+  "by_elections_with_constituency_polls": 15,
+  "window_days": 28,
+  "party_comparisons": 59,
+  "mae_constituency_polls": 3.4,
+  "mae_national_uniform_swing_same_cases": 7.06,
+  "mae_history_only_same_cases": 10.56,
+  "government_party_mean_poll_error": -1.75,
+  "populist_right_mean_poll_error": 1.35,
+  "populist_right_cases": 13
+ },
+ "wikipedia_crosscheck": {
+  "GE2015": {
+   "primary_polls": 29,
+   "wikipedia_polls": 29,
+   "identical": 29,
+   "only_primary": 0,
+   "only_wikipedia": 0
+  },
+  "GE2017": {
+   "primary_polls": 20,
+   "wikipedia_polls": 20,
+   "identical": 20,
+   "only_primary": 0,
+   "only_wikipedia": 0
+  },
+  "GE2019": {
+   "primary_polls": 20,
+   "wikipedia_polls": 20,
+   "identical": 20,
+   "only_primary": 0,
+   "only_wikipedia": 0
+  },
+  "GE2024": {
+   "primary_polls": 29,
+   "wikipedia_polls": 29,
+   "identical": 29,
+   "only_primary": 0,
+   "only_wikipedia": 0
+  }
  }
 }
