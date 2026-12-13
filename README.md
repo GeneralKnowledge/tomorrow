@@ -16,7 +16,16 @@ This repository currently contains the foundation everything else writes to and 
 - **Scoring** (`tomorrow.scoring`): Brier score, log score, Brier skill against an even split, and
   calibration (reliability) tables, grouped by model, domain or horizon.
 
-The first forecasting domain, milestone 0.1, will be UK Parliament divisions.
+It also contains **Phase 0** (`tomorrow.parliament`), one complete pipeline on real data. It ingests
+Commons divisions, asks "Do the Ayes win?", forecasts with transparent baselines, preserves the
+forecasts, resolves them and scores them:
+
+```bash
+python -m tomorrow.parliament.backtest --start 2024-07-17 --end 2026-12-12 \
+    --ledger runs/phase0.sqlite3 --snapshots runs/snapshots --report runs/phase0-report.md
+```
+
+Start with the [constitution](docs/CONSTITUTION.md) and the [architecture](docs/ARCHITECTURE.md).
 
 ## Quick start
 

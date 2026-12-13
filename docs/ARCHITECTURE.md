@@ -36,9 +36,9 @@ nothing may change the ledger.
 | Layer | Status |
 | --- | --- |
 | Ledger and scoring | **Built** (`src/tomorrow/ledger.py`, `scoring.py`, see [ledger.md](ledger.md)) |
-| Ingestion: UK Parliament | Phase 0 |
-| Forecasting: division baseline | Phase 0 |
-| Resolution: divisions | Phase 0 |
+| Ingestion: UK Parliament | Phase 0 built (Commons Votes connector, snapshots) |
+| Forecasting: division baseline | Phase 0 built (`base-rate`, `category-rate`) |
+| Resolution: divisions | Phase 0 built (backtest replay) |
 | Normalisation, world model, other domains, editorial, API | Not started |
 
 ## 1. Ingestion
@@ -124,11 +124,14 @@ forecast → preserve → resolve → score**.
 
 Domain: House of Commons divisions.
 
-1. **Ingest**: fetch divisions and individual MP votes from the Commons Votes API and party
-   membership from the Members API, keeping raw responses as snapshots.
+1. **Ingest**: fetch divisions from the Commons Votes API, keeping every raw response as a
+   content-addressed snapshot (`src/tomorrow/parliament/`).
 2. **Question**: one question per division, "Do the Ayes win?", with the outcomes `ayes` and `noes`.
-3. **Forecast**: a transparent baseline that predicts each MP's vote from their party's past
-   behaviour and sums the votes into projected ayes and noes and a win probability.
+3. **Forecast**: two transparent baselines that learn only from the ledger as it stood at forecast
+   time. `base-rate` uses the overall share of divisions the Ayes won. `category-rate` uses the share
+   for the same kind of division, classified from its order-paper title (opposition day, second
+   reading, new clause, Lords amendment and so on), and projects ayes and noes from that category's
+   average counts. Per-MP vote prediction, using individual votes and the Members API, is Phase 1.
 4. **Preserve**: write questions and forecasts to the ledger.
 5. **Resolve**: settle each question from the recorded division result.
 6. **Score**: Brier score, log loss and calibration, compared with a naive base-rate model.
@@ -136,5 +139,5 @@ Domain: House of Commons divisions.
 Phase 0 runs as a **backtest** (a separate ledger, a simulated clock and data restricted to before
 each division) because it needs many resolved divisions to say anything about calibration. The
 Commons sits rarely over Christmas, so live forecasting starts once the House returns in January.
-Phase 0 is successful when the baseline clearly beats the naive base rate on held-out divisions.
+Phase 0 is successful when `category-rate` clearly beats `base-rate` on held-out divisions.
 Its weaknesses, such as free votes, rebellions and opposition-day motions, then guide Phase 1.
