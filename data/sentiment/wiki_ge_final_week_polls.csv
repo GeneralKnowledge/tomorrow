@@ -1,0 +1,107 @@
+election_id,pollster,pollster_id,poll_type,fieldwork_end,sample_size,CON,LAB,LD,POPR,source_id,revision_id,source_table,source_row
+GE2015,Survation,survation,standard,2015-05-06,1045,37.0,31.0,10.0,11.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,3
+GE2015,SurveyMonkey,surveymonkey,standard,2015-05-06,18131,34.0,28.0,7.0,13.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,4
+GE2015,Lord Ashcroft,ashcroft,standard,2015-05-06,3028,33.0,33.0,10.0,11.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,5
+GE2015,Ipsos MORI/Evening Standard,ipsos,standard,2015-05-06,1186,36.0,35.0,8.0,11.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,6
+GE2015,YouGov/The Sun,yougov,standard,2015-05-06,10307,34.0,34.0,10.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,7
+GE2015,"ComRes/Daily Mail, ITV News Archived 18 May 2015 at the Wayback Machine",savanta,standard,2015-05-06,1007,35.0,34.0,9.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,8
+GE2015,Survation/Daily Mirror,survation,standard,2015-05-06,4088,31.0,31.0,10.0,16.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,9
+GE2015,ICM/The Guardian,icm,standard,2015-05-06,2023,34.0,35.0,9.0,11.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,10
+GE2015,ICM/The Guardian,icm,standard,2015-05-06,1560,35.0,35.0,9.0,11.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,11
+GE2015,Panelbase Archived 18 May 2015 at the Wayback Machine,panelbase,standard,2015-05-06,3019,31.0,33.0,8.0,16.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,12
+GE2015,Opinium,opinium,standard,2015-05-05,2960,35.0,34.0,8.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,13
+GE2015,YouGov/The Sun,yougov,standard,2015-05-05,2148,34.0,34.0,9.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,14
+GE2015,Survation/Daily Mirror,survation,standard,2015-05-05,1504,33.0,34.0,9.0,16.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,15
+GE2015,"ComRes/Daily Mail, ITV News Archived 22 October 2015 at the Wayback Machine",savanta,standard,2015-05-05,1011,35.0,32.0,9.0,14.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,16
+GE2015,"BMG/May2015.com, New Statesman",bmg,standard,2015-05-05,1009,34.0,34.0,10.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,17
+GE2015,YouGov/The Sun,yougov,standard,2015-05-04,1664,33.0,33.0,10.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,18
+GE2015,TNS,kantar,standard,2015-05-04,1185,33.0,32.0,8.0,14.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,19
+GE2015,YouGov/The Sun,yougov,standard,2015-05-03,1789,34.0,33.0,9.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,20
+GE2015,Lord Ashcroft,ashcroft,standard,2015-05-03,1001,32.0,30.0,11.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,21
+GE2015,Populus,populus,standard,2015-05-03,2054,34.0,34.0,10.0,13.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,22
+GE2015,YouGov/Sunday Times,yougov,standard,2015-05-02,1967,34.0,33.0,8.0,13.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,23
+GE2015,Survation/Mail on Sunday,survation,standard,2015-05-02,2128,31.0,34.0,8.0,17.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,24
+GE2015,YouGov/The Sun,yougov,standard,2015-05-01,1575,33.0,34.0,8.0,14.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,25
+GE2015,Survation/Daily Mirror,survation,standard,2015-05-01,1117,33.0,34.0,9.0,16.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,26
+GE2015,YouGov/Sun on Sunday,yougov,standard,2015-04-30,1970,34.0,35.0,9.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,27
+GE2015,Populus,populus,standard,2015-04-30,2016,33.0,33.0,9.0,15.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,28
+GE2015,YouGov/The Sun,yougov,standard,2015-04-30,1729,34.0,35.0,8.0,12.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,29
+GE2015,Panelbase Archived 13 May 2015 at the Wayback Machine,panelbase,standard,2015-04-30,1020,32.0,34.0,8.0,17.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,30
+GE2015,"ComRes/Independent on Sunday, Sunday Mirror Archived 14 May 2015 at the Wayback Machine",savanta,standard,2015-04-30,1002,33.0,33.0,8.0,13.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,31
+GE2015,Opinium/The Observer,opinium,standard,2015-04-30,1956,35.0,34.0,8.0,13.0,wikipedia:Opinion_polling_for_the_2015_United_Kingdom_general_election,1373535755,1,32
+GE2017,Ipsos MORI/Evening Standard,ipsos,standard,2017-06-07,1291,44.0,36.0,7.0,4.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,2
+GE2017,BMG/The Herald,bmg,standard,2017-06-07,1199,46.0,33.0,8.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,3
+GE2017,Survation,survation,standard,2017-06-07,2798,41.0,40.0,8.0,2.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,4
+GE2017,ICM/The Guardian,icm,standard,2017-06-07,1532,46.0,34.0,7.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,5
+GE2017,YouGov/The Times,yougov,standard,2017-06-07,2130,42.0,35.0,10.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,6
+GE2017,ComRes/Independent Archived 8 June 2017 at the Wayback Machine,savanta,standard,2017-06-07,2051,44.0,34.0,9.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,7
+GE2017,Qriously/Wired,qriously,standard,2017-06-07,2213,39.0,41.0,6.0,4.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,8
+GE2017,Panelbase Archived 8 June 2017 at the Wayback Machine,panelbase,standard,2017-06-07,3018,44.0,36.0,7.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,9
+GE2017,Kantar Public Archived 11 June 2017 at the Wayback Machine,kantar,standard,2017-06-07,2159,43.0,38.0,7.0,4.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,10
+GE2017,Opinium,opinium,standard,2017-06-06,3002,43.0,36.0,8.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,11
+GE2017,ICM/The Guardian,icm,standard,2017-06-04,2000,45.0,34.0,8.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,12
+GE2017,Survation/Mail on Sunday,survation,standard,2017-06-03,1049,40.0,39.0,8.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,14
+GE2017,Survation/Good Morning Britain,survation,standard,2017-06-03,1103,41.0,40.0,6.0,3.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,15
+GE2017,YouGov/Sunday Times,yougov,standard,2017-06-02,1989,42.0,38.0,9.0,4.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,16
+GE2017,ICM/The Sun on Sunday,icm,standard,2017-06-02,2051,45.0,34.0,9.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,17
+GE2017,"ComRes/Sunday Mirror, Independent on Sunday",savanta,standard,2017-06-02,2038,47.0,35.0,8.0,4.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,18
+GE2017,Norstat,norstat,standard,2017-06-01,1013,39.0,35.0,8.0,6.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,19
+GE2017,ORB/Telegraph,orb,standard,2017-06-01,1656,45.0,36.0,8.0,4.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,20
+GE2017,Ipsos MORI/Evening Standard,ipsos,standard,2017-06-01,1046,45.0,40.0,7.0,2.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,21
+GE2017,Panelbase Archived 14 August 2017 at the Wayback Machine,panelbase,standard,2017-06-01,1224,44.0,36.0,7.0,5.0,wikipedia:Opinion_polling_for_the_2017_United_Kingdom_general_election,1369302253,1,22
+GE2019,Survation,survation,standard,2019-12-11,2395,45.0,34.0,9.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,3
+GE2019,Panelbase,panelbase,standard,2019-12-11,3174,43.0,34.0,11.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,4
+GE2019,Opinium Archived 11 December 2019 at the Wayback Machine,opinium,standard,2019-12-11,3005,45.0,33.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,5
+GE2019,Ipsos MORI/Evening Standard,ipsos,standard,2019-12-11,2213,44.0,33.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,6
+GE2019,Deltapoll,deltapoll,standard,2019-12-11,1818,45.0,35.0,10.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,7
+GE2019,Kantar Archived 11 December 2019 at the Wayback Machine,kantar,standard,2019-12-11,2815,44.0,32.0,13.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,8
+GE2019,BMG/The Independent,bmg,standard,2019-12-11,1660,41.0,32.0,14.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,9
+GE2019,SavantaComRes/The Daily Telegraph,savanta,standard,2019-12-10,2051,41.0,36.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,10
+GE2019,Number Cruncher Politics/Bloomberg,ncp,standard,2019-12-10,1009,43.0,33.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,11
+GE2019,YouGov (MRP),yougov,mrp,2019-12-10,105612,43.0,34.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,12
+GE2019,FocalData (MRP),focaldata,mrp,2019-12-10,21213,42.0,34.0,14.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,13
+GE2019,ICM Research/Reuters,icm,standard,2019-12-09,2011,42.0,36.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,14
+GE2019,SavantaComRes/Remain United,savanta,standard,2019-12-08,6073,43.0,36.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,15
+GE2019,Qriously,qriously,standard,2019-12-08,2222,43.0,30.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,16
+GE2019,Survation/Good Morning Britain,survation,standard,2019-12-07,1012,45.0,31.0,11.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,17
+GE2019,Deltapoll/The Mail on Sunday,deltapoll,standard,2019-12-07,1533,44.0,33.0,11.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,18
+GE2019,YouGov/The Sunday Times,yougov,standard,2019-12-06,1680,43.0,33.0,13.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,19
+GE2019,BMG/The Independent,bmg,standard,2019-12-06,1542,41.0,32.0,14.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,20
+GE2019,Opinium/The Observer,opinium,standard,2019-12-06,2002,46.0,31.0,13.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,21
+GE2019,Panelbase,panelbase,standard,2019-12-06,2033,43.0,34.0,13.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,22
+GE2019,SavantaComRes/The Sunday Telegraph,savanta,standard,2019-12-05,2034,41.0,33.0,12.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,23
+GE2019,SavantaComRes/Remain United,savanta,standard,2019-12-05,2005,42.0,36.0,11.0,,wikipedia:Opinion_polling_for_the_2019_United_Kingdom_general_election,1374586459,1,24
+GE2024,Number Cruncher Politics,ncp,standard,2024-07-03,2497,23.0,41.0,11.0,13.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,3
+GE2024,JL Partners,jl partners,standard,2024-07-03,2005,23.0,38.0,13.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,4
+GE2024,Savanta,savanta,standard,2024-07-03,2101,20.0,39.0,10.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,5
+GE2024,We Think,omnisis,standard,2024-07-03,1210,23.0,41.0,11.0,15.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,6
+GE2024,Survation,survation,standard,2024-07-03,1679,20.0,38.0,12.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,7
+GE2024,Norstat,norstat,standard,2024-07-03,3134,24.0,37.0,11.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,8
+GE2024,Opinium,opinium,standard,2024-07-03,2219,21.0,41.0,11.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,9
+GE2024,Ipsos,ipsos,standard,2024-07-03,2076,19.0,37.0,11.0,15.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,10
+GE2024,Deltapoll,deltapoll,standard,2024-07-03,1737,22.0,39.0,10.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,11
+GE2024,PeoplePolling,peoplepolling,standard,2024-07-02,1260,16.0,36.0,10.0,20.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,12
+GE2024,Whitestone Insight,whitestone insight,standard,2024-07-02,2008,21.0,38.0,10.0,18.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,13
+GE2024,BMG,bmg,standard,2024-07-02,1854,22.0,39.0,11.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,14
+GE2024,Techne Archived 12 January 2025 at the Wayback Machine,techne,standard,2024-07-02,5503,21.0,40.0,11.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,15
+GE2024,Redfield & Wilton,redfield,standard,2024-07-02,20000,22.0,41.0,10.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,16
+GE2024,Survation,survation,standard,2024-07-02,1022,18.0,38.0,11.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,17
+GE2024,YouGov (MRP),yougov,mrp,2024-07-02,47751,22.0,39.0,12.0,15.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,18
+GE2024,Verian,kantar,standard,2024-07-01,2135,21.0,36.0,13.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,19
+GE2024,JL Partners,jl partners,standard,2024-07-01,2028,24.0,39.0,10.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,20
+GE2024,Lord Ashcroft,ashcroft,standard,2024-07-01,5183,19.0,38.0,11.0,18.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,21
+GE2024,More in Common (MRP),more in common,mrp,2024-07-01,13556,24.0,40.0,11.0,14.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,22
+GE2024,Survation (MRP),survation,mrp,2024-07-01,34558,23.0,42.0,11.0,11.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,23
+GE2024,Focaldata (MRP),focaldata,mrp,2024-07-01,36726,23.0,40.0,12.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,24
+GE2024,Savanta,savanta,standard,2024-06-30,2287,24.0,39.0,10.0,13.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,25
+GE2024,More in Common,more in common,standard,2024-06-30,4525,24.0,39.0,12.0,15.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,26
+GE2024,Deltapoll,deltapoll,standard,2024-06-29,1645,21.0,42.0,11.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,27
+GE2024,We Think,omnisis,standard,2024-06-28,1210,20.0,42.0,10.0,16.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,28
+GE2024,Savanta,savanta,standard,2024-06-28,2092,21.0,38.0,11.0,14.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,29
+GE2024,Opinium,opinium,standard,2024-06-28,1503,20.0,40.0,13.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,30
+GE2024,More in Common,more in common,standard,2024-06-28,3361,24.0,39.0,13.0,13.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,31
+GE2024,Whitestone Insight,whitestone insight,standard,2024-06-27,2012,18.0,38.0,11.0,21.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,32
+GE2024,Techne Archived 12 January 2025 at the Wayback Machine,techne,standard,2024-06-27,1643,19.0,41.0,12.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,33
+GE2024,Redfield & Wilton,redfield,standard,2024-06-27,5000,19.0,42.0,11.0,18.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,34
+GE2024,YouGov,yougov,standard,2024-06-27,4110,20.0,37.0,13.0,17.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,35
+GE2024,Survation (MRP),survation,mrp,2024-06-27,23364,25.0,42.0,11.0,11.0,wikipedia:Opinion_polling_for_the_2024_United_Kingdom_general_election,1389201805,1,36

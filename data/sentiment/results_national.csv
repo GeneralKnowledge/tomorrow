@@ -1,0 +1,10 @@
+election_id,date,population,tier,valid_votes,CON,LAB,LD,POPR,GRN,SNP,PC,OTH,source_id,source_row,note
+GE1992,1992-04-09,GB/UK (not stated) (unverified),secondary,,42.8,35.2,18.3,,,,,,lawton-wiki-1992,1,Result row printed in the Wikipedia poll table; GB vs UK base not verified
+GE1997,1997-05-01,GB/UK (not stated) (unverified),secondary,,30.7,43.2,16.8,,,,,,lawton-wiki-1997,1,Result row printed in the Wikipedia poll table; GB vs UK base not verified
+GE2001,2001-06-07,GB/UK (not stated) (unverified),secondary,,31.7,40.7,18.3,,,,,9.3,lawton-wiki-2001,1,Result row printed in the Wikipedia poll table; GB vs UK base not verified
+GE2005,2005-05-05,GB/UK (not stated) (unverified),secondary,,33.2,36.2,22.7,,,,,7.9,lawton-wiki-2005,1,Result row printed in the Wikipedia poll table; GB vs UK base not verified
+GE2010,2010-05-06,GB,official,29013733,36.89,29.66,23.56,3.17,0.97,1.69,0.57,3.48,psephology-55-general-election-candidacies,sum of GB candidacies,Computed from official constituency returns (Northern Ireland excluded)
+GE2015,2015-05-07,GB,official,29979422,37.66,31.18,8.06,12.88,3.84,4.85,0.61,0.92,psephology-56-general-election-candidacies,sum of GB candidacies,Computed from official constituency returns (Northern Ireland excluded)
+GE2017,2017-06-08,GB,official,31392001,43.43,41.02,7.56,1.89,1.65,3.11,0.52,0.81,psephology-57-general-election-candidacies,sum of GB candidacies,Computed from official constituency returns (Northern Ireland excluded)
+GE2019,2019-12-12,GB,official,31215075,44.73,32.9,11.84,2.06,2.77,3.98,0.49,1.23,psephology-58-general-election-candidacies,sum of GB candidacies,Computed from official constituency returns (Northern Ireland excluded)
+GE2024,2024-07-04,GB,official,28029500,24.36,34.64,12.56,14.69,6.91,2.59,0.7,3.57,psephology-59-general-election-candidacies,sum of GB candidacies,Computed from official constituency returns (Northern Ireland excluded)

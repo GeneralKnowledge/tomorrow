@@ -1,0 +1,76 @@
+election_id,kind,date,writ_date,parliament,ons_id,constituency,source_id
+GE1992,general,1992-04-09,,,,,lawton-wiki-1992
+GE1997,general,1997-05-01,,,,,lawton-wiki-1997
+GE2001,general,2001-06-07,,,,,lawton-wiki-2001
+GE2005,general,2005-05-05,,,,,lawton-wiki-2005
+GE2010,general,2010-05-06,,55,,,psephology-55-general-election-candidacies
+BY2011-01-13-E14000870,by-election,2011-01-13,2010-12-16,55,E14000870,Oldham East and Saddleworth,psephology-55-by-elections-candidacies
+BY2011-03-03-E14000541,by-election,2011-03-03,2011-02-09,55,E14000541,Barnsley Central,psephology-55-by-elections-candidacies
+BY2011-05-05-E14000783,by-election,2011-05-05,2011-04-05,55,E14000783,Leicester South,psephology-55-by-elections-candidacies
+BY2011-06-09-N06000004,by-election,2011-06-09,2011-05-16,55,N06000004,Belfast West,psephology-55-by-elections-candidacies
+BY2011-06-30-S14000038,by-election,2011-06-30,2011-06-08,55,S14000038,Inverclyde,psephology-55-by-elections-candidacies
+BY2011-12-15-E14000701,by-election,2011-12-15,2011-11-24,55,E14000701,Feltham and Heston,psephology-55-by-elections-candidacies
+BY2012-03-29-E14000589,by-election,2012-03-29,2012-03-06,55,E14000589,Bradford West,psephology-55-by-elections-candidacies
+BY2012-11-15-E14000648,by-election,2012-11-15,2012-10-23,55,E14000648,Corby,psephology-55-by-elections-candidacies
+BY2012-11-15-E14000807,by-election,2012-11-15,2012-10-23,55,E14000807,Manchester Central,psephology-55-by-elections-candidacies
+BY2012-11-15-W07000080,by-election,2012-11-15,2012-10-23,55,W07000080,Cardiff South and Penarth,psephology-55-by-elections-candidacies
+BY2012-11-29-E14000655,by-election,2012-11-29,2012-11-08,55,E14000655,Croydon North,psephology-55-by-elections-candidacies
+BY2012-11-29-E14000819,by-election,2012-11-29,2012-11-08,55,E14000819,Middlesbrough,psephology-55-by-elections-candidacies
+BY2012-11-29-E14000904,by-election,2012-11-29,2012-11-08,55,E14000904,Rotherham,psephology-55-by-elections-candidacies
+BY2013-02-28-E14000685,by-election,2013-02-28,2013-02-07,55,E14000685,Eastleigh,psephology-55-by-elections-candidacies
+BY2013-03-07-N06000010,by-election,2013-03-07,2013-02-11,55,N06000010,Mid Ulster,psephology-55-by-elections-candidacies
+BY2013-05-02-E14000944,by-election,2013-05-02,2013-04-15,55,E14000944,South Shields,psephology-55-by-elections-candidacies
+BY2014-02-13-E14001059,by-election,2014-02-13,2014-01-21,55,E14001059,Wythenshawe and Sale East,psephology-55-by-elections-candidacies
+BY2014-06-05-E14000829,by-election,2014-06-05,2014-05-01,55,E14000829,Newark,psephology-55-by-elections-candidacies
+BY2014-10-09-E14000642,by-election,2014-10-09,2014-09-08,55,E14000642,Clacton,psephology-55-by-elections-candidacies
+BY2014-10-09-E14000747,by-election,2014-10-09,2014-09-10,55,E14000747,Heywood and Middleton,psephology-55-by-elections-candidacies
+BY2014-11-20-E14000898,by-election,2014-11-20,2014-10-14,55,E14000898,Rochester and Strood,psephology-55-by-elections-candidacies
+GE2015,general,2015-05-07,,56,,,psephology-56-general-election-candidacies
+BY2015-12-03-E14000871,by-election,2015-12-03,2015-11-02,56,E14000871,Oldham West and Royton,psephology-56-by-elections-candidacies
+BY2016-05-05-E14000921,by-election,2016-05-05,2016-03-24,56,E14000921,"Sheffield, Brightside and Hillsborough",psephology-56-by-elections-candidacies
+BY2016-05-05-W07000074,by-election,2016-05-05,2016-03-24,56,W07000074,Ogmore,psephology-56-by-elections-candidacies
+BY2016-06-16-E14000998,by-election,2016-06-16,2016-05-10,56,E14000998,Tooting,psephology-56-by-elections-candidacies
+BY2016-10-20-E14000548,by-election,2016-10-20,2016-09-15,56,E14000548,Batley and Spen,psephology-56-by-elections-candidacies
+BY2016-10-20-E14001046,by-election,2016-10-20,2016-09-15,56,E14001046,Witney,psephology-56-by-elections-candidacies
+BY2016-12-01-E14000896,by-election,2016-12-01,2016-10-27,56,E14000896,Richmond Park,psephology-56-by-elections-candidacies
+BY2016-12-08-E14000929,by-election,2016-12-08,2016-11-07,56,E14000929,Sleaford and North Hykeham,psephology-56-by-elections-candidacies
+BY2017-02-23-E14000647,by-election,2017-02-23,2017-01-23,56,E14000647,Copeland,psephology-56-by-elections-candidacies
+BY2017-02-23-E14000972,by-election,2017-02-23,2017-01-23,56,E14000972,Stoke-on-Trent Central,psephology-56-by-elections-candidacies
+GE2017,general,2017-06-08,,57,,,psephology-57-general-election-candidacies
+BY2018-05-03-N06000018,by-election,2018-05-03,2018-03-28,57,N06000018,West Tyrone,psephology-57-by-elections-candidacies
+BY2018-06-14-E14000787,by-election,2018-06-14,2018-05-10,57,E14000787,Lewisham East,psephology-57-by-elections-candidacies
+BY2019-04-04-W07000056,by-election,2019-04-04,2019-02-28,57,W07000056,Newport West,psephology-57-by-elections-candidacies
+BY2019-06-06-E14000878,by-election,2019-06-06,2019-05-02,57,E14000878,Peterborough,psephology-57-by-elections-candidacies
+BY2019-08-01-W07000068,by-election,2019-08-01,2019-06-27,57,W07000068,Brecon and Radnorshire,psephology-57-by-elections-candidacies
+GE2019,general,2019-12-12,,58,,,psephology-58-general-election-candidacies
+BY2021-05-06-E14000733,by-election,2021-05-06,2021-03-25,58,E14000733,Hartlepool,psephology-58-by-elections-candidacies
+BY2021-05-13-S14000003,by-election,2021-05-13,2021-04-06,58,S14000003,Airdrie and Shotts,psephology-58-by-elections-candidacies
+BY2021-06-17-E14000631,by-election,2021-06-17,2021-05-12,58,E14000631,Chesham and Amersham,psephology-58-by-elections-candidacies
+BY2021-07-01-E14000548,by-election,2021-07-01,2021-05-27,58,E14000548,Batley and Spen,psephology-58-by-elections-candidacies
+BY2021-12-02-E14000869,by-election,2021-12-02,2021-11-01,58,E14000869,Old bexley and Sidcup,psephology-58-by-elections-candidacies
+BY2021-12-16-E14000849,by-election,2021-12-16,2021-11-09,58,E14000849,North Shropshire,psephology-58-by-elections-candidacies
+BY2022-02-03-E14000957,by-election,2022-02-03,2022-01-05,58,E14000957,Southend West,psephology-58-by-elections-candidacies
+BY2022-03-03-E14000561,by-election,2022-03-03,2022-01-31,58,E14000561,"Birmingham, Erdington",psephology-58-by-elections-candidacies
+BY2022-06-23-E14000996,by-election,2022-06-23,2022-05-17,58,E14000996,Tiverton and Honiton,psephology-58-by-elections-candidacies
+BY2022-06-23-E14001009,by-election,2022-06-23,2022-05-19,58,E14001009,Wakefield,psephology-58-by-elections-candidacies
+BY2022-12-01-E14000640,by-election,2022-12-01,2022-10-25,58,E14000640,City of Chester,psephology-58-by-elections-candidacies
+BY2022-12-15-E14000979,by-election,2022-12-15,2022-11-14,58,E14000979,Stretford and Urmston,psephology-58-by-elections-candidacies
+BY2023-02-09-E14001033,by-election,2023-02-09,2023-01-09,58,E14001033,West Lancashire,psephology-58-by-elections-candidacies
+BY2023-07-20-E14000917,by-election,2023-07-20,2023-06-14,58,E14000917,Selby and Ainsty,psephology-58-by-elections-candidacies
+BY2023-07-20-E14000932,by-election,2023-07-20,2023-06-19,58,E14000932,Somerton and Frome,psephology-58-by-elections-candidacies
+BY2023-07-20-E14001007,by-election,2023-07-20,2023-06-14,58,E14001007,Uxbridge and South Ruislip,psephology-58-by-elections-candidacies
+BY2023-10-05-S14000056,by-election,2023-10-05,2023-09-04,58,S14000056,Rutherglen and Hamilton West,psephology-58-by-elections-candidacies
+BY2023-10-19-E14000813,by-election,2023-10-19,2023-09-12,58,E14000813,Mid Bedfordshire,psephology-58-by-elections-candidacies
+BY2023-10-19-E14000986,by-election,2023-10-19,2023-09-14,58,E14000986,Tamworth,psephology-58-by-elections-candidacies
+BY2024-02-15-E14000774,by-election,2024-02-15,2024-01-11,58,E14000774,Kingswood,psephology-58-by-elections-candidacies
+BY2024-02-15-E14001025,by-election,2024-02-15,2024-01-11,58,E14001025,Wellingborough,psephology-58-by-elections-candidacies
+BY2024-02-29-E14000897,by-election,2024-02-29,2024-01-23,58,E14000897,Rochdale,psephology-58-by-elections-candidacies
+BY2024-05-02-E14000573,by-election,2024-05-02,2024-03-26,58,E14000573,Blackpool South,psephology-58-by-elections-candidacies
+GE2024,general,2024-07-04,,59,,,psephology-59-general-election-candidacies
+BY2025-05-01-E14001455,by-election,2025-05-01,2025-03-26,59,E14001455,Runcorn and Helsby,psephology-59-by-elections-candidacies
+BY2026-02-26-E14001251,by-election,2026-02-26,2026-01-26,59,E14001251,Gorton and Denton,psephology-59-by-elections-candidacies
+BY2026-06-18-E14001350,by-election,2026-06-18,2026-05-19,59,E14001350,Makerfield,psephology-59-by-elections-candidacies
+BY2026-06-18-S14000061,by-election,2026-06-18,2026-05-18,59,S14000061,Aberdeen South,psephology-59-by-elections-candidacies
+BY2026-06-18-S14000066,by-election,2026-06-18,2026-05-18,59,S14000066,Arbroath and Broughty Ferry,psephology-59-by-elections-candidacies
+BY2026-08-13-E14001174,by-election,2026-08-13,2026-07-09,59,E14001174,Clacton,psephology-59-by-elections-candidacies
+BY2026-10-08-E14001290,by-election,2026-10-08,2026-09-07,59,E14001290,Holborn and St Pancras,psephology-59-by-elections-candidacies

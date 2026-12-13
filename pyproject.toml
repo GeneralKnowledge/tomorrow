@@ -12,6 +12,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+wikipedia = ["pandas>=2", "lxml", "beautifulsoup4"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

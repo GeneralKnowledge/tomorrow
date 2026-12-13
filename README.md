@@ -28,6 +28,11 @@ python -m tomorrow.parliament.backtest --start 2024-07-17 --end 2026-12-12 \
 Start with the [constitution](docs/CONSTITUTION.md) and the [architecture](docs/ARCHITECTURE.md). The
 [Political Digital Twin](docs/DIGITAL_TWIN.md) is an experimental subsystem, so far only designed.
 
+**Public Sentiment vs Political Behaviour** (`tomorrow.sentiment`) is a separate research track. It
+does not predict Commons votes. It asks why measured public sentiment and actual voting disagree,
+using a provenance-pinned historical dataset of UK polls and election results with an explicit error
+decomposition. See [docs/SENTIMENT_VS_BEHAVIOUR.md](docs/SENTIMENT_VS_BEHAVIOUR.md).
+
 ## Quick start
 
 ```bash
