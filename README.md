@@ -53,6 +53,7 @@ ledger.issue_forecast(
     question_id=q.id,
     model="party-line",
     model_version="0.1",
+    method="baseline",  # or "evidence_informed", "reasoned"
     probabilities={"passes": 0.76, "fails": 0.24},
     quantities={"ayes": 328, "noes": 291},
     rationale="Government majority holds despite a possible backbench rebellion.",

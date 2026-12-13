@@ -10,6 +10,7 @@ Principles enforced here:
   been published before that cutoff and retrieved before the forecast was issued.
 * Questions carry explicit resolution criteria and a fixed set of outcomes.
 * Forecasts from different models are stored side by side, never averaged away.
+* Every forecast records its method (baseline, evidence-informed or reasoned).
 * ``as_of(t)`` shows the ledger exactly as it stood at time ``t``.
 """
 
@@ -28,6 +29,7 @@ from .horizons import Horizon
 from .models import (
     Evidence,
     Forecast,
+    Method,
     Question,
     Resolution,
     lead_time_and_horizon,
@@ -62,6 +64,7 @@ CREATE TABLE IF NOT EXISTS forecasts (
     question_id      TEXT NOT NULL REFERENCES questions(id),
     model            TEXT NOT NULL,
     model_version    TEXT NOT NULL,
+    method           TEXT NOT NULL CHECK (method IN ('baseline', 'evidence_informed', 'reasoned')),
     version          INTEGER NOT NULL,
     issued_at        TEXT NOT NULL,
     knowledge_cutoff TEXT NOT NULL,
@@ -259,6 +262,7 @@ class Ledger:
         question_id: str,
         model: str,
         model_version: str,
+        method: Method | str,
         probabilities: Mapping[str, float],
         knowledge_cutoff: datetime | None = None,
         evidence: Iterable[Evidence] = (),
@@ -273,6 +277,10 @@ class Ledger:
         """
         if not model.strip():
             raise ValidationError("model must be non-empty")
+        try:
+            method = Method(method)
+        except ValueError as exc:
+            raise ValidationError(f"method must be one of {[m.value for m in Method]}") from exc
         question = self.question(question_id)
         issued_at = self.now()
         cutoff = issued_at if knowledge_cutoff is None else require_aware("knowledge_cutoff", knowledge_cutoff)
@@ -315,6 +323,7 @@ class Ledger:
                 question_id=question_id,
                 model=model,
                 model_version=model_version,
+                method=method,
                 version=version,
                 issued_at=issued_at,
                 knowledge_cutoff=cutoff,
@@ -327,14 +336,15 @@ class Ledger:
                 supersedes=supersedes,
             )
             self._conn.execute(
-                "INSERT INTO forecasts (id, question_id, model, model_version, version, issued_at, "
+                "INSERT INTO forecasts (id, question_id, model, model_version, method, version, issued_at, "
                 "knowledge_cutoff, probabilities, quantities, evidence, rationale, supersedes) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (
                     forecast.id,
                     forecast.question_id,
                     forecast.model,
                     forecast.model_version,
+                    forecast.method.value,
                     forecast.version,
                     _to_db(forecast.issued_at),
                     _to_db(forecast.knowledge_cutoff),
@@ -482,6 +492,7 @@ class Ledger:
             question_id=row["question_id"],
             model=row["model"],
             model_version=row["model_version"],
+            method=Method(row["method"]),
             version=row["version"],
             issued_at=issued_at,
             knowledge_cutoff=_from_db(row["knowledge_cutoff"]),

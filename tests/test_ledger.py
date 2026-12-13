@@ -56,7 +56,7 @@ def test_naive_datetime_rejected(ledger):
 def test_issue_forecast_is_stamped_by_ledger_clock(ledger, clock, bill):
     clock.advance(hours=3)
     f = ledger.issue_forecast(
-        question_id=bill.id, model="party-line", model_version="0.1",
+        question_id=bill.id, model="party-line", model_version="0.1", method="baseline",
         probabilities={"passes": 0.76, "fails": 0.24},
         quantities={"ayes": 328, "noes": 291},
         rationale="Government majority holds despite a possible rebellion.",
@@ -81,21 +81,21 @@ def test_issue_forecast_is_stamped_by_ledger_clock(ledger, clock, bill):
 )
 def test_invalid_probabilities_rejected(ledger, bill, probs):
     with pytest.raises(ValidationError):
-        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", probabilities=probs)
+        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline", probabilities=probs)
 
 
 def test_unknown_question(ledger):
     with pytest.raises(NotFoundError):
-        ledger.issue_forecast(question_id="nope", model="m", model_version="1", probabilities={})
+        ledger.issue_forecast(question_id="nope", model="m", model_version="1", method="baseline", probabilities={})
 
 
 def test_revisions_create_new_versions(ledger, clock, bill):
-    v1 = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+    v1 = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                                probabilities={"passes": 0.6, "fails": 0.4})
     clock.advance(hours=12)
-    v2 = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+    v2 = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                                probabilities={"passes": 0.8, "fails": 0.2})
-    other = ledger.issue_forecast(question_id=bill.id, model="other", model_version="1",
+    other = ledger.issue_forecast(question_id=bill.id, model="other", model_version="1", method="baseline",
                                   probabilities={"passes": 0.3, "fails": 0.7})
     assert (v2.version, v2.supersedes) == (2, v1.id)
     assert other.version == 1
@@ -107,7 +107,7 @@ def test_revisions_create_new_versions(ledger, clock, bill):
 
 
 def test_records_cannot_be_updated_or_deleted(ledger, bill):
-    ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+    ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                           probabilities={"passes": 0.6, "fails": 0.4})
     for sql in (
         "UPDATE forecasts SET probabilities = '{}'",
@@ -125,7 +125,7 @@ def test_evidence_published_after_cutoff_is_leakage(ledger, clock, bill):
     late = Evidence(source="Hansard", summary="Division result",
                     published_at=clock.now - timedelta(hours=1), retrieved_at=clock.now)
     with pytest.raises(LeakageError):
-        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                               probabilities={"passes": 0.9, "fails": 0.1},
                               knowledge_cutoff=clock.now - timedelta(hours=2), evidence=[late])
 
@@ -134,13 +134,13 @@ def test_evidence_retrieved_in_the_future_is_leakage(ledger, clock, bill):
     future = Evidence(source="News", summary="x",
                       published_at=clock.now - timedelta(hours=1), retrieved_at=clock.now + timedelta(hours=1))
     with pytest.raises(LeakageError):
-        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                               probabilities={"passes": 0.5, "fails": 0.5}, evidence=[future])
 
 
 def test_knowledge_cutoff_after_issue_is_leakage(ledger, clock, bill):
     with pytest.raises(LeakageError):
-        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                               probabilities={"passes": 0.5, "fails": 0.5},
                               knowledge_cutoff=clock.now + timedelta(minutes=1))
 
@@ -150,7 +150,7 @@ def test_evidence_round_trips(ledger, clock, bill):
     ev = Evidence(source="UK Parliament Members API", summary="Government majority of 160",
                   url="https://members-api.parliament.uk/",
                   published_at=START - timedelta(days=3), retrieved_at=START)
-    f = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+    f = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                               probabilities={"passes": 0.9, "fails": 0.1}, evidence=[ev])
     assert ledger.forecast(f.id).evidence == (ev,)
 
@@ -159,7 +159,7 @@ def test_cannot_forecast_after_resolution(ledger, clock, bill):
     clock.advance(days=2, hours=1)
     ledger.resolve(bill.id, outcome="passes", resolved_at=clock.now - timedelta(minutes=30), source="Hansard")
     with pytest.raises(LeakageError):
-        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+        ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                               probabilities={"passes": 1.0, "fails": 0.0})
 
 
@@ -176,11 +176,11 @@ def test_resolution_rules(ledger, clock, bill):
 
 
 def test_turn_back_the_clock(ledger, clock, bill):
-    first = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+    first = ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                                   probabilities={"passes": 0.6, "fails": 0.4})
     checkpoint = clock.advance(hours=1)
     clock.advance(hours=1)
-    ledger.issue_forecast(question_id=bill.id, model="m", model_version="1",
+    ledger.issue_forecast(question_id=bill.id, model="m", model_version="1", method="baseline",
                           probabilities={"passes": 0.9, "fails": 0.1})
     later_q = ledger.add_question(id="later", title="t", resolution_criteria="c", outcomes=("a", "b"),
                                   domain="uk-parliament", resolves_at=clock.now + timedelta(days=30))
@@ -214,10 +214,21 @@ def test_horizon_depends_on_lead_time(ledger, clock):
     q = ledger.add_question(id="gdp", title="UK GDP growth exceeds 1.5% in 2027", resolution_criteria="ONS first estimate",
                             outcomes=("yes", "no"), domain="economics",
                             resolves_at=START + timedelta(days=500))
-    early = ledger.issue_forecast(question_id=q.id, model="m", model_version="1",
+    early = ledger.issue_forecast(question_id=q.id, model="m", model_version="1", method="baseline",
                                   probabilities={"yes": 0.4, "no": 0.6})
     clock.advance(days=480)
-    late = ledger.issue_forecast(question_id=q.id, model="m", model_version="1",
+    late = ledger.issue_forecast(question_id=q.id, model="m", model_version="1", method="baseline",
                                  probabilities={"yes": 0.45, "no": 0.55})
     assert early.horizon is Horizon.STRATEGIC
     assert late.horizon is Horizon.MEDIUM_TERM
+
+
+def test_method_is_recorded_and_validated(ledger, bill):
+    from tomorrow import Method
+
+    f = ledger.issue_forecast(question_id=bill.id, model="llm-analyst", model_version="1", method="reasoned",
+                              probabilities={"passes": 0.53, "fails": 0.47})
+    assert ledger.forecast(f.id).method is Method.REASONED
+    with pytest.raises(ValidationError):
+        ledger.issue_forecast(question_id=bill.id, model="x", model_version="1", method="vibes",
+                              probabilities={"passes": 0.5, "fails": 0.5})

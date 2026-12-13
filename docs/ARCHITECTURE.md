@@ -1,143 +1,150 @@
 # Tomorrow architecture
 
-This document describes the system Tomorrow is growing into, and marks what exists today. Read the
-[constitution](CONSTITUTION.md) first. Every layer here exists to serve it.
+This document describes how Tomorrow is built and what exists today. Read the
+[constitution](CONSTITUTION.md) first, because every part of the design serves it.
+
+## Direction: forecasting from day one
+
+Tomorrow makes real predictions from its first release and improves its forecasting as it grows.
+It does not build a data platform first and forecast later. Each capability starts as the simplest
+version that works end to end, and gets deeper only once the loop is running and being scored.
+
+## The five capabilities
 
 ```
-  External sources: APIs · RSS · official records · market feeds · statistics
-              │
-  1. Ingestion          connectors fetch raw data; every record stamped with source,
-              │         published_at and retrieved_at; raw payloads kept as snapshots
-              ▼
-  2. Normalisation      dedupe, parse, extract facts, score source credibility
-              │
-              ▼
-  3. World model        entities · events · relationships, each with a time-stamped
-              │         history, queryable "as of" any moment
-              ▼
-  4. Forecasting        question generation → specialist forecasters
-              │         (statistical, ML, LLM reasoning) → ensembles
-              ▼
-  5. Ledger and         immutable questions, forecast versions, evidence, resolutions;
-     verification       resolvers settle outcomes from cited sources; scoring
-              │
-              ▼
-  6. Editorial          selects forecasts and writes the labelled front page;
-              │         never alters a probability
-              ▼
-  7. API and products   Tomorrow's Paper · The Forecast · The Track Record · alerts
+  OBSERVE      connectors pull news, market, government and economic data;
+     │         every record stamped with source, published_at, retrieved_at;
+     │         raw payloads kept as immutable snapshots
+     ▼
+  UNDERSTAND   turn observations into questions: upcoming events with explicit
+     │         resolution criteria, outcomes and resolution dates
+     ▼
+  PREDICT      several independent forecasters per question, each labelled
+     │         baseline / evidence-informed / reasoned
+     ▼
+  LEDGER       immutable questions, forecast versions, evidence, resolutions
+     │         (the one component every other part writes to or reads from)
+     ├───────────────────────┐
+     ▼                       ▼
+  PUBLISH                 VERIFY
+  daily newspaper,        resolvers settle outcomes from cited sources;
+  forecast reports        Brier, log loss, calibration, method comparison
 ```
 
-Data flows down the stack only. Nothing in a lower layer may change a record in a higher one, and
-nothing may change the ledger.
+Data only flows forward. Nothing downstream may change an upstream record, and nothing may change
+the ledger.
+
+### Observe
+
+Each source is a **connector** with a fixed interface: fetch records for a time window and return
+them with `source`, `published_at`, `retrieved_at` and the raw payload. Connectors are interchangeable.
+Two market-data providers return the same shape, so one can replace the other without touching
+forecasters. Raw payloads are stored as content-addressed **snapshots** that are never overwritten,
+and forecast evidence points at them so anyone can replay what a forecast saw.
+
+### Understand
+
+Questions come from scheduled events, such as Commons business, economic release calendars, earnings
+dates, central bank meetings and announced launches. They can also come from recurring templates
+("Does the FTSE 100 close higher tomorrow?") or be written by hand. Every question has written
+resolution criteria, a fixed outcome set and a resolution date before anyone forecasts it.
+
+This is also where a **world model** of entities, events and relationships with time-stamped history
+will grow. It grows only as fast as forecasters need it, not as a project of its own. Forecasters
+always read through an `as_of(cutoff)` view, so the no-leakage rule covers everything they see.
+
+### Predict
+
+Each question gets several independent forecasts, and each forecast records its method:
+
+| Method | What it is | Examples |
+| --- | --- | --- |
+| `baseline` | Statistical models of historical patterns | category base rates for divisions; historical frequency of the FTSE rising; persistence or random-walk models for indicators |
+| `evidence_informed` | Models that also use current information | polling-adjusted election models; models that read market-implied rates and consensus estimates |
+| `reasoned` | LLM research and causal reasoning over the evidence | an analyst model that reads the news and argues through the drivers |
+
+Forecasters are named and versioned. An ensemble is just another forecaster, scored like the rest.
+Forecasts are always published, including uncertain ones. Disagreement between models stays
+visible.
+
+### Ledger
+
+Built. It is append-only, timestamped by the ledger clock, guarded against leakage, and keeps live
+and backtest ledgers in separate files. See [ledger.md](ledger.md).
+
+### Publish
+
+- **Tomorrow's Paper** is a daily front page dated the next day. The editor (an LLM) picks the most
+  newsworthy forecasts and writes headlines and short explainers. It must show each probability as
+  issued and label everything as a forecast. It may not invent events or change numbers. Each
+  edition records the as-of time it was built from, so any past paper can be rebuilt exactly.
+- **Forecast reports** list every open question with its probability, expected outcome, evidence,
+  uncertainty, horizon and method.
+
+### Verify
+
+**Resolvers** are per-domain jobs that settle questions automatically from authoritative sources
+wherever possible, citing the record they used. Everything else is resolved by hand against a cited
+source. Questions whose event didn't happen are annulled. **Reports** show Brier score, log loss and
+calibration by domain, horizon, model and method. Above all they show whether reasoned forecasts beat
+baselines, and whether Tomorrow is getting better over time.
+
+## First release (milestone 1)
+
+Within the first development phase Tomorrow produces:
+
+- a daily newspaper;
+- at least 20 genuine forecasts across several domains, each with resolution criteria;
+- forecasts across several time horizons;
+- explicit probabilities, with evidence and an explanation for each;
+- a permanent prediction ledger;
+- automatic outcome verification where possible;
+- initial accuracy and calibration reports, including a comparison between methods.
+
+The 20 forecasts are a product target, not a statistical threshold. Conclusions about accuracy need
+many more resolved forecasts.
+
+Candidate starting domains, each needing one connector, one question template and at least a
+baseline:
+
+| Domain | Example question | Resolves from |
+| --- | --- | --- |
+| Politics | Does the Government's motion pass? | Commons Votes API |
+| Elections | Which party wins the by-election? | Returning officer declaration |
+| Markets | Does the FTSE 100 close higher tomorrow? | End-of-day index data |
+| Economics | Is CPI inflation above X% in the next ONS release? | ONS |
+| Monetary policy | Does the Bank of England hold Bank Rate? | Bank of England |
+| Companies | Does company X beat consensus EPS? | Earnings release |
+| World events / technology | Does the scheduled summit or launch happen as announced? | Official statements |
 
 ## Status
 
-| Layer | Status |
+| Part | Status |
 | --- | --- |
-| Ledger and scoring | **Built** (`src/tomorrow/ledger.py`, `scoring.py`, see [ledger.md](ledger.md)) |
-| Ingestion: UK Parliament | Phase 0 built (Commons Votes connector, snapshots) |
-| Forecasting: division baseline | Phase 0 built (`base-rate`, `category-rate`) |
-| Resolution: divisions | Phase 0 built (backtest replay) |
-| Normalisation, world model, other domains, editorial, API | Not started |
+| Ledger, scoring, method comparison | **Built** (`src/tomorrow/ledger.py`, `scoring.py`) |
+| Politics: Commons divisions | **Built**: connector, snapshots, baseline forecasters, backtest replay (`src/tomorrow/parliament/`) |
+| Live forecasting run (daily job) | Next |
+| Other domains | Next: markets, economics and monetary policy are the cheapest to verify automatically |
+| Newspaper and reports | Next |
+| Evidence-informed and reasoned forecasters | Next |
+| World model | Grows with need |
 
-## 1. Ingestion
+## The Commons divisions pipeline
 
-Each data source is a **connector** with a fixed interface: fetch records for a time window and
-return them with `source`, `published_at`, `retrieved_at` and the raw payload. Connectors are
-interchangeable. A market-data connector for Alpha Vantage and one for Twelve Data return the same
-shape, so a provider can be swapped without touching forecasters.
+This is the first domain wired end to end, and the template for the others:
 
-Raw payloads are stored as **snapshots** (content-addressed, never overwritten). A forecast's
-evidence points at snapshots, so the exact information it saw can be replayed later.
+1. **Observe**: fetch divisions from the Commons Votes API and keep every raw response as a
+   snapshot.
+2. **Understand**: one question per division, "Do the Ayes win?", with the outcomes `ayes` and
+   `noes`.
+3. **Predict**: two `baseline` forecasters that learn only from the ledger as it stood at forecast
+   time. `base-rate` uses the overall share of divisions the Ayes won. `category-rate` uses the
+   share for the same kind of division, classified from its order-paper title (opposition day,
+   second reading, new clause, Lords amendment and so on), and projects ayes and noes from that
+   category's averages. Per-MP vote prediction, using individual votes and the Members API, comes
+   later as an `evidence_informed` model.
+4. **Verify**: resolve from the recorded division result and score.
 
-Planned domains: UK Parliament (Commons Votes, Members, Bills APIs), elections and polling,
-economics (ONS, Bank of England, FRED), markets (pluggable market-data providers), world events
-(GDELT, official announcements), and prediction markets (Polymarket) as an external benchmark.
-
-## 2. Normalisation and verification
-
-This layer turns raw records into clean facts. It removes duplicates across sources, parses
-structured fields, uses LLMs to extract facts from text (with the source span kept), and gives each
-source a credibility score. Facts keep the timestamps of the snapshot they came from.
-
-## 3. World model
-
-A temporal knowledge graph made of three things:
-
-- **Entities**: people, parties, companies, governments, countries, commodities, institutions.
-- **Events**: divisions, elections, announcements, results, resignations, acquisitions, disasters.
-- **Relationships**: membership, ownership, alliances, competition, dependency, influence.
-
-Every node and edge has a validity interval (`valid_from`, `valid_to`) and a recorded-at time, so the
-graph can be queried as it was known at any past moment. Forecasters read only through an
-`as_of(cutoff)` view, which is how the no-leakage principle reaches beyond the ledger.
-
-The world model is deliberately left until a single domain works from end to end. Phase 0 keeps the
-small amount of state it needs (MPs, parties, past votes) in domain-specific tables shaped so they
-can move into the graph later.
-
-## 4. Forecasting
-
-- **Questions** are generated from scheduled events (the Commons business, economic release
-  calendars, earnings dates) with explicit resolution criteria, or written by hand.
-- **Forecasters** are named, versioned models that read an `as_of` view and issue forecasts to the
-  ledger. Examples include a party-line division model, a rebellion model, a polling aggregator, a
-  volatility model and an LLM analyst.
-- **Ensembles** are forecasters too. They combine other forecasters' ledger entries and are scored
-  like any other model, so the system can find out whether combining actually helps.
-- **Horizons** are derived from lead time (immediate, short, medium, long, strategic) and scored
-  separately.
-- **Chains** (event → reaction → consequence → second-order effect) come later. They are modelled as
-  conditional questions that refer to their parent question.
-
-## 5. Ledger and verification
-
-Built. Questions, forecast versions, evidence and resolutions are append-only, timestamped by the
-ledger clock, and guarded against leakage. Live and backtest ledgers are separate files. See
-[ledger.md](ledger.md).
-
-**Resolvers** are per-domain jobs that settle questions from authoritative sources, citing the
-record they used. A question whose event didn't happen (for example a vote that was pulled) is
-annulled rather than guessed.
-
-## 6. Editorial
-
-The editor reads the latest forecasts, chooses the most newsworthy and writes headlines and short
-explainers. It may describe uncertainty and alternative outcomes. It may not invent events,
-change probabilities or drop the "forecast" label. Each edition is stored with the as-of time it was
-built from, so any past front page can be rebuilt exactly.
-
-## 7. API and products
-
-- **Tomorrow's Paper**: the daily front page for the next day.
-- **The Forecast**: a searchable list of open questions with probabilities, evidence and
-  disagreement between models.
-- **The Track Record**: scores and calibration charts by domain, horizon and model, plus every
-  resolved forecast.
-- **Turn back the clock**: any page rendered as of a past date.
-
-## Phase 0: one complete pipeline
-
-The goal is to prove the loop end to end on real data before broadening: **ingest → question →
-forecast → preserve → resolve → score**.
-
-Domain: House of Commons divisions.
-
-1. **Ingest**: fetch divisions from the Commons Votes API, keeping every raw response as a
-   content-addressed snapshot (`src/tomorrow/parliament/`).
-2. **Question**: one question per division, "Do the Ayes win?", with the outcomes `ayes` and `noes`.
-3. **Forecast**: two transparent baselines that learn only from the ledger as it stood at forecast
-   time. `base-rate` uses the overall share of divisions the Ayes won. `category-rate` uses the share
-   for the same kind of division, classified from its order-paper title (opposition day, second
-   reading, new clause, Lords amendment and so on), and projects ayes and noes from that category's
-   average counts. Per-MP vote prediction, using individual votes and the Members API, is Phase 1.
-4. **Preserve**: write questions and forecasts to the ledger.
-5. **Resolve**: settle each question from the recorded division result.
-6. **Score**: Brier score, log loss and calibration, compared with a naive base-rate model.
-
-Phase 0 runs as a **backtest** (a separate ledger, a simulated clock and data restricted to before
-each division) because it needs many resolved divisions to say anything about calibration. The
-Commons sits rarely over Christmas, so live forecasting starts once the House returns in January.
-Phase 0 is successful when `category-rate` clearly beats `base-rate` on held-out divisions.
-Its weaknesses, such as free votes, rebellions and opposition-day motions, then guide Phase 1.
+It can be replayed over history as a **backtest** in a separate ledger with a simulated clock, so
+there is a calibration baseline before live divisions resume in January. The backtest is never
+counted as live track record.

@@ -27,17 +27,17 @@ def test_log_loss():
 
 
 def _setup(ledger, clock, bill):
-    ledger.issue_forecast(question_id=bill.id, model="party-line", model_version="0.1",
+    ledger.issue_forecast(question_id=bill.id, model="party-line", model_version="0.1", method="baseline",
                           probabilities={"passes": 0.6, "fails": 0.4})
     clock.advance(days=1)
-    ledger.issue_forecast(question_id=bill.id, model="party-line", model_version="0.1",
+    ledger.issue_forecast(question_id=bill.id, model="party-line", model_version="0.1", method="baseline",
                           probabilities={"passes": 0.9, "fails": 0.1})
-    ledger.issue_forecast(question_id=bill.id, model="coin", model_version="0",
+    ledger.issue_forecast(question_id=bill.id, model="coin", model_version="0", method="baseline",
                           probabilities={"passes": 0.5, "fails": 0.5})
     event = clock.advance(days=1)
     clock.advance(hours=2)
     # Issued after the vote but before the result was recorded: must never count.
-    ledger.issue_forecast(question_id=bill.id, model="cheat", model_version="0",
+    ledger.issue_forecast(question_id=bill.id, model="cheat", model_version="0", method="baseline",
                           probabilities={"passes": 1.0, "fails": 0.0})
     ledger.resolve(bill.id, outcome="passes", resolved_at=event, source="Hansard division 123")
     return event
@@ -65,7 +65,7 @@ def test_score_ledger_as_of_and_annulled(ledger, clock, bill):
     assert score_ledger(ledger, as_of=START + timedelta(days=1)) == []
     pulled = ledger.add_question(id="pulled", title="t", resolution_criteria="c", outcomes=("a", "b"),
                                  domain="uk-parliament", resolves_at=clock.now + timedelta(days=1))
-    ledger.issue_forecast(question_id=pulled.id, model="coin", model_version="0",
+    ledger.issue_forecast(question_id=pulled.id, model="coin", model_version="0", method="baseline",
                           probabilities={"a": 0.5, "b": 0.5})
     clock.advance(days=1)
     ledger.resolve(pulled.id, outcome=None, resolved_at=clock.now, source="Order paper", notes="Vote pulled")
@@ -91,3 +91,9 @@ def test_calibration_bins(ledger, clock, bill):
     middle = bins[5]  # both 0.5s from the coin
     assert (middle.count, middle.mean_predicted, middle.observed_rate) == (2, 0.5, 0.5)
     assert bins[3].count == 0 and bins[3].observed_rate is None
+
+
+def test_summarise_by_method(ledger, clock, bill):
+    _setup(ledger, clock, bill)
+    rows = summarise(score_ledger(ledger), by=("method",))
+    assert [(r.group, r.count) for r in rows] == [(("baseline",), 2)]

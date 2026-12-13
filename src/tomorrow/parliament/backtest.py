@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Iterable
 
 from ..ledger import Ledger
-from ..models import Evidence
+from ..models import Evidence, Method
 from ..scoring import calibration, score_ledger, summarise
 from .categories import categorise
 from .commons_votes import BASE_URL, CommonsVotesClient, Division, divisions_from_snapshots
@@ -127,6 +127,7 @@ def _forecast(d: Division, ledger: Ledger, clock: SimClock) -> None:
             question_id=q.id,
             model=model,
             model_version=MODEL_VERSION,
+            method=Method.BASELINE,
             probabilities={"ayes": prediction.p_ayes, "noes": 1.0 - prediction.p_ayes},
             evidence=[title_evidence] if model == "category-rate" else [],
             rationale=prediction.rationale,

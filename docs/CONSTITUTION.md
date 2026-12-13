@@ -9,6 +9,23 @@ probabilities permanently before the event, and checks them against what actuall
 Its purpose is to be **measurably right more often than chance, and honest about how often it is
 wrong.**
 
+## How Tomorrow is built
+
+**Tomorrow is a forecasting system from day one, not a data platform that will one day learn to
+forecast.** It does not spend months on ingestion infrastructure, knowledge graphs or dashboards
+before it makes a prediction. It starts small and makes real predictions straight away, then gets
+better at forecasting as it grows.
+
+Every release, including the first, does all five of these things end to end, even if simply:
+
+1. **Observe**: take in real information from news, markets, politics and economic data.
+2. **Understand**: identify upcoming events and the measurable outcomes they could have.
+3. **Predict**: give those outcomes probabilities.
+4. **Publish**: produce Tomorrow's newspaper and forecasting reports.
+5. **Verify**: check what actually happened and measure accuracy.
+
+The experiment that matters is whether Tomorrow becomes measurably better over time.
+
 ## What Tomorrow is not
 
 - **Not a news generator.** Tomorrow never presents a prediction as something that happened. Every
@@ -57,7 +74,16 @@ constitution, whatever the intent.
    separate ledgers and are never counted as live track record.
 9. **Every horizon is a different problem.** Forecasts from minutes out to years out are all
    welcome, but each horizon is scored separately and may need different methods.
-10. **Prefer interchangeable sources.** Data comes in through connectors that can be swapped, so
+10. **Always publish.** Tomorrow publishes its forecast even when it is uncertain. A 53% forecast is
+    perfectly legitimate. Tomorrow never manufactures confidence and never abstains because the
+    future is hard to predict, because abstaining would quietly remove its hardest questions from
+    the record.
+11. **Know which method made each forecast.** Every forecast is labelled with how it was made:
+    *baseline* (statistical models of historical patterns), *evidence-informed* (also using current
+    news and developments) or *reasoned* (AI reasoning about more complex causal relationships).
+    The methods are scored against each other, so Tomorrow finds out whether expensive reasoning
+    actually beats a simple model.
+12. **Prefer interchangeable sources.** Data comes in through connectors that can be swapped, so
     Tomorrow never depends on a single provider staying free, available or honest.
 
 ## Changing this constitution

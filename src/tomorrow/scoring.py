@@ -131,11 +131,12 @@ _GROUPINGS: dict[str, Callable[[ScoredForecast], object]] = {
     "domain": lambda s: s.domain,
     "horizon": lambda s: s.horizon.value,
     "model_version": lambda s: s.forecast.model_version,
+    "method": lambda s: s.forecast.method.value,
 }
 
 
 def summarise(scored: Iterable[ScoredForecast], by: Sequence[str] = ("model",)) -> list[ScoreSummary]:
-    """Mean scores grouped by any of: model, model_version, domain, horizon."""
+    """Mean scores grouped by any of: model, model_version, method, domain, horizon."""
     unknown = [k for k in by if k not in _GROUPINGS]
     if unknown:
         raise ValidationError(f"cannot group by {unknown}; choose from {sorted(_GROUPINGS)}")

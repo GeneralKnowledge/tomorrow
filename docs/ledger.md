@@ -10,7 +10,7 @@ when, by which model, from what information, and how it turned out.
 | Record | What it holds |
 | --- | --- |
 | **Question** | A forecastable question with fixed wording, explicit resolution criteria, an exhaustive set of mutually exclusive outcomes, a domain (e.g. `uk-parliament`) and an expected resolution time. |
-| **Forecast** | One version of one model's probability distribution over a question's outcomes, with optional point estimates (`quantities`, such as predicted ayes and noes), a rationale, the evidence used, the model name and version, the issue time and the knowledge cutoff. |
+| **Forecast** | One version of one model's probability distribution over a question's outcomes, with optional point estimates (`quantities`, such as predicted ayes and noes), a rationale, the evidence used, the model name and version, the method (`baseline`, `evidence_informed` or `reasoned`), the issue time and the knowledge cutoff. |
 | **Evidence** | A source, summary and optional URL, plus when it was published and when Tomorrow retrieved it. |
 | **Resolution** | The outcome (or `None` if the question was annulled, e.g. a vote pulled from the order paper), when the event happened, when the result was recorded, and the source. |
 
@@ -28,7 +28,8 @@ when, by which model, from what information, and how it turned out.
 5. **Explicit resolution criteria.** A question needs written criteria and a fixed outcome set before
    anyone can forecast it, and a question resolves exactly once.
 6. **Disagreement is kept.** Each model has its own version history per question. Nothing averages
-   models away; an ensemble is just another model with its own name.
+   models away; an ensemble is just another model with its own name. Every forecast records its
+   method, so scores can be compared by approach (`summarise(..., by=("method",))`).
 7. **Live and backtest never mix.** A ledger file is created in `live` or `backtest` mode and refuses
    to open in the other. Backtests that replay history with a simulated clock therefore can't be
    mistaken for real forecasts in the track record.

@@ -8,7 +8,7 @@ scoring that turns resolved forecasts into a track record.
 from .errors import ConflictError, LeakageError, LedgerError, NotFoundError, ValidationError
 from .horizons import Horizon, horizon_for
 from .ledger import Ledger, LedgerSnapshot
-from .models import Evidence, Forecast, Question, Resolution
+from .models import Evidence, Forecast, Method, Question, Resolution
 from .scoring import (
     CalibrationBin,
     ScoredForecast,
@@ -28,6 +28,7 @@ __all__ = [
     "Horizon",
     "LeakageError",
     "Ledger",
+    "Method",
     "LedgerError",
     "LedgerSnapshot",
     "NotFoundError",

@@ -15,6 +15,20 @@ from typing import Mapping
 
 from .errors import ValidationError
 from .horizons import Horizon, horizon_for
+from enum import Enum
+
+
+class Method(str, Enum):
+    """How a forecast was produced. Recorded so the approaches can be compared.
+
+    BASELINE: statistical models of historical patterns.
+    EVIDENCE_INFORMED: models that also use current news and real-world developments.
+    REASONED: LLM forecasts that reason about more complex causal relationships.
+    """
+
+    BASELINE = "baseline"
+    EVIDENCE_INFORMED = "evidence_informed"
+    REASONED = "reasoned"
 
 PROBABILITY_TOLERANCE = 1e-6
 
@@ -109,6 +123,7 @@ class Forecast:
     question_id: str
     model: str
     model_version: str
+    method: Method
     version: int
     issued_at: datetime
     knowledge_cutoff: datetime
