@@ -1,0 +1,140 @@
+{
+ "note": "Drivers are hypotheses about what moves each sensor. Sensors that share a driver must not be counted as independent confirmations; the analysis measures how much they co-move.",
+ "sensors": {
+  "national_poll": {
+   "measures": "stated vote intention when asked by a pollster (prompted list)",
+   "population": "online panel members (mostly), weighted to GB adults; turnout-filtered",
+   "misses": "people outside panels; parties not on the first screen; weak or unstable preferences; people unwilling to name a party",
+   "drivers": [
+    "stated_preference",
+    "national_attention"
+   ],
+   "unit": "% of GB vote intention",
+   "reachable": true,
+   "source": "PR 3 dataset (Wikipedia scrapes to 2024; The Times tracker 2024-26)",
+   "coverage": "1992-2026 toplines; prompt metadata only 2024-26"
+  },
+  "constituency_poll": {
+   "measures": "stated vote intention with every local candidate named",
+   "population": "a few hundred respondents in one seat",
+   "misses": "most contests (only high-profile by-elections are polled); small samples",
+   "drivers": [
+    "stated_preference",
+    "local_campaign"
+   ],
+   "unit": "% in the seat",
+   "reachable": true,
+   "source": "Wikipedia by-election pages (PR 3 wikipedia.py; Restore rows in invisible_vote/)",
+   "coverage": "about 20 by-elections 2010-26"
+  },
+  "news_volume": {
+   "measures": "how often UK online news mentions the party",
+   "population": "UK news outlets in GDELT's crawl",
+   "misses": "tone (praise and attack count the same); TV, radio, print-only; social media; names GDELT cannot search (it drops two-letter words, so \"Reform UK\" is measured as \"Reform party\")",
+   "drivers": [
+    "national_attention",
+    "news_events"
+   ],
+   "unit": "share of all UK articles GDELT monitored, per million: daily mean over the month x 30",
+   "reachable": true,
+   "source": "GDELT DOC 2.0 API (api.gdeltproject.org)",
+   "coverage": "2017-2026"
+  },
+  "wiki_pageviews": {
+   "measures": "people looking the party up (a proxy for search interest)",
+   "population": "English Wikipedia readers worldwide (not only UK voters)",
+   "misses": "people who search elsewhere or never look anything up; curiosity is not support",
+   "drivers": [
+    "national_attention",
+    "news_events",
+    "curiosity"
+   ],
+   "unit": "monthly human pageviews of the party's article",
+   "reachable": true,
+   "source": "Wikimedia pageviews API (wikimedia.org)",
+   "coverage": "July 2015-2026"
+  },
+  "candidates": {
+   "measures": "organisation: whether the party finds a candidate for a contest",
+   "population": "every GB council by-election in Democracy Club's database",
+   "misses": "paper candidates (a name on a ballot is not a campaign); main elections",
+   "drivers": [
+    "organisation",
+    "strategy"
+   ],
+   "unit": "share of that month's council by-elections with a candidate from the party",
+   "reachable": true,
+   "source": "Democracy Club candidates export (candidates.democracyclub.org.uk)",
+   "coverage": "2016-2026"
+  },
+  "council_by_election_share": {
+   "measures": "actual votes where the party stood",
+   "population": "voters in contested wards (turnout about 25-30%)",
+   "misses": "wards the party skipped (selection); low and unrepresentative turnout",
+   "drivers": [
+    "votes",
+    "organisation",
+    "local_campaign",
+    "strategy"
+   ],
+   "unit": "% of valid votes, single-seat contests",
+   "reachable": true,
+   "source": "Democracy Club candidates export (votes cast for every candidate)",
+   "coverage": "2016-2026"
+  },
+  "westminster_result": {
+   "measures": "actual votes at general and parliamentary by-elections",
+   "population": "voters",
+   "misses": "only happens rarely; candidate effects",
+   "drivers": [
+    "votes"
+   ],
+   "unit": "% of valid votes",
+   "reachable": true,
+   "source": "UK Parliament results (ukparliament/psephology, pinned)",
+   "coverage": "2010-2026"
+  },
+  "unprompted_recognition": {
+   "measures": "whether people name the party without a list",
+   "drivers": [
+    "stated_preference"
+   ],
+   "reachable": false,
+   "why_not": "No pollster in The Times tracker publishes an unprompted vote question; YouGov and others run unprompted 'most important issue' questions but not unprompted party choice. Would need a commissioned question."
+  },
+  "search_trends": {
+   "measures": "Google search interest",
+   "drivers": [
+    "national_attention",
+    "curiosity"
+   ],
+   "reachable": false,
+   "why_not": "Google Trends has no official API and blocks automated access; Wikipedia pageviews stand in."
+  },
+  "social_media": {
+   "measures": "discussion and supporter networks online",
+   "drivers": [
+    "national_attention",
+    "organisation"
+   ],
+   "reachable": false,
+   "why_not": "X's API is paid; Reddit and Bluesky are not on the allowed hosts. Even with access, volume measures loudness, not prevalence (PR 3's expression-bias point)."
+  },
+  "donations": {
+   "measures": "money given to the party",
+   "drivers": [
+    "organisation"
+   ],
+   "reachable": false,
+   "why_not": "search.electoralcommission.org.uk is allowed but sits behind a Cloudflare challenge that refuses automated clients (HTTP 403). Quarterly reports could be downloaded by hand."
+  },
+  "volunteering_membership": {
+   "measures": "activists and members",
+   "drivers": [
+    "organisation"
+   ],
+   "reachable": false,
+   "why_not": "No public series. Parties' own membership claims (e.g. Restore 130,000 in June 2026, via Wikipedia) are self-reported and unaudited."
+  }
+ }
+}

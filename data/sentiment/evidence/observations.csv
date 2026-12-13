@@ -1,0 +1,1759 @@
+entity,month,sensor,value,source
+BRX_REF,2019-02,national_poll,0.2353,PR 3 polls.csv / Times tracker
+BRX_REF,2019-03,national_poll,1.4615,PR 3 polls.csv / Times tracker
+BRX_REF,2019-04,national_poll,9.44,PR 3 polls.csv / Times tracker
+BRX_REF,2019-05,national_poll,18.3,PR 3 polls.csv / Times tracker
+BRX_REF,2019-06,national_poll,22.0,PR 3 polls.csv / Times tracker
+BRX_REF,2019-07,national_poll,17.0,PR 3 polls.csv / Times tracker
+BRX_REF,2019-08,national_poll,13.3571,PR 3 polls.csv / Times tracker
+BRX_REF,2019-09,national_poll,12.7917,PR 3 polls.csv / Times tracker
+BRX_REF,2019-10,national_poll,11.24,PR 3 polls.csv / Times tracker
+BRX_REF,2019-11,national_poll,5.68,PR 3 polls.csv / Times tracker
+BRX_REF,2019-12,national_poll,3.12,PR 3 polls.csv / Times tracker
+BRX_REF,2020-01,national_poll,3.0,PR 3 polls.csv / Times tracker
+BRX_REF,2020-02,national_poll,2.1667,PR 3 polls.csv / Times tracker
+BRX_REF,2020-03,national_poll,1.0,PR 3 polls.csv / Times tracker
+BRX_REF,2020-04,national_poll,0.6667,PR 3 polls.csv / Times tracker
+BRX_REF,2020-05,national_poll,1.6364,PR 3 polls.csv / Times tracker
+BRX_REF,2020-06,national_poll,1.8889,PR 3 polls.csv / Times tracker
+BRX_REF,2020-07,national_poll,2.2222,PR 3 polls.csv / Times tracker
+BRX_REF,2020-08,national_poll,2.1111,PR 3 polls.csv / Times tracker
+BRX_REF,2020-09,national_poll,2.3846,PR 3 polls.csv / Times tracker
+BRX_REF,2020-10,national_poll,2.75,PR 3 polls.csv / Times tracker
+BRX_REF,2020-11,national_poll,3.2308,PR 3 polls.csv / Times tracker
+BRX_REF,2020-12,national_poll,2.5,PR 3 polls.csv / Times tracker
+BRX_REF,2021-01,national_poll,2.2143,PR 3 polls.csv / Times tracker
+BRX_REF,2021-02,national_poll,2.3158,PR 3 polls.csv / Times tracker
+BRX_REF,2021-03,national_poll,2.2,PR 3 polls.csv / Times tracker
+BRX_REF,2021-04,national_poll,2.2273,PR 3 polls.csv / Times tracker
+BRX_REF,2021-05,national_poll,2.1176,PR 3 polls.csv / Times tracker
+BRX_REF,2021-06,national_poll,2.2222,PR 3 polls.csv / Times tracker
+BRX_REF,2021-07,national_poll,2.4667,PR 3 polls.csv / Times tracker
+BRX_REF,2021-08,national_poll,2.4375,PR 3 polls.csv / Times tracker
+BRX_REF,2021-09,national_poll,3.125,PR 3 polls.csv / Times tracker
+BRX_REF,2021-10,national_poll,3.2632,PR 3 polls.csv / Times tracker
+BRX_REF,2021-11,national_poll,3.5238,PR 3 polls.csv / Times tracker
+BRX_REF,2021-12,national_poll,4.4074,PR 3 polls.csv / Times tracker
+BRX_REF,2022-01,national_poll,3.25,PR 3 polls.csv / Times tracker
+BRX_REF,2022-02,national_poll,3.4444,PR 3 polls.csv / Times tracker
+BRX_REF,2022-03,national_poll,3.5,PR 3 polls.csv / Times tracker
+BRX_REF,2022-04,national_poll,3.125,PR 3 polls.csv / Times tracker
+BRX_REF,2022-05,national_poll,3.2,PR 3 polls.csv / Times tracker
+BRX_REF,2022-06,national_poll,3.2105,PR 3 polls.csv / Times tracker
+BRX_REF,2022-07,national_poll,3.5,PR 3 polls.csv / Times tracker
+BRX_REF,2022-08,national_poll,3.4211,PR 3 polls.csv / Times tracker
+BRX_REF,2022-09,national_poll,2.9333,PR 3 polls.csv / Times tracker
+BRX_REF,2022-10,national_poll,3.6176,PR 3 polls.csv / Times tracker
+BRX_REF,2022-11,national_poll,5.0968,PR 3 polls.csv / Times tracker
+BRX_REF,2022-12,national_poll,5.9643,PR 3 polls.csv / Times tracker
+BRX_REF,2023-01,national_poll,5.8387,PR 3 polls.csv / Times tracker
+BRX_REF,2023-02,national_poll,5.9714,PR 3 polls.csv / Times tracker
+BRX_REF,2023-03,national_poll,5.7111,PR 3 polls.csv / Times tracker
+BRX_REF,2023-04,national_poll,5.8,PR 3 polls.csv / Times tracker
+BRX_REF,2023-05,national_poll,5.375,PR 3 polls.csv / Times tracker
+BRX_REF,2023-06,national_poll,5.7353,PR 3 polls.csv / Times tracker
+BRX_REF,2023-07,national_poll,6.0,PR 3 polls.csv / Times tracker
+BRX_REF,2023-08,national_poll,6.625,PR 3 polls.csv / Times tracker
+BRX_REF,2023-09,national_poll,6.2581,PR 3 polls.csv / Times tracker
+BRX_REF,2023-10,national_poll,6.6338,PR 3 polls.csv / Times tracker
+BRX_REF,2023-11,national_poll,7.8158,PR 3 polls.csv / Times tracker
+BRX_REF,2023-12,national_poll,9.0,PR 3 polls.csv / Times tracker
+BRX_REF,2024-01,national_poll,9.5649,PR 3 polls.csv / Times tracker
+BRX_REF,2024-02,national_poll,10.2571,PR 3 polls.csv / Times tracker
+BRX_REF,2024-03,national_poll,11.7242,PR 3 polls.csv / Times tracker
+BRX_REF,2024-04,national_poll,12.3846,PR 3 polls.csv / Times tracker
+BRX_REF,2024-05,national_poll,11.4601,PR 3 polls.csv / Times tracker
+BRX_REF,2024-06,national_poll,15.2055,PR 3 polls.csv / Times tracker
+BRX_REF,2024-07,national_poll,16.4795,PR 3 polls.csv / Times tracker
+BRX_REF,2024-08,national_poll,18.085,PR 3 polls.csv / Times tracker
+BRX_REF,2024-09,national_poll,17.98,PR 3 polls.csv / Times tracker
+BRX_REF,2024-10,national_poll,19.5437,PR 3 polls.csv / Times tracker
+BRX_REF,2024-11,national_poll,19.48,PR 3 polls.csv / Times tracker
+BRX_REF,2024-12,national_poll,21.7171,PR 3 polls.csv / Times tracker
+BRX_REF,2025-01,national_poll,25.6565,PR 3 polls.csv / Times tracker
+BRX_REF,2025-02,national_poll,26.1631,PR 3 polls.csv / Times tracker
+BRX_REF,2025-03,national_poll,25.1705,PR 3 polls.csv / Times tracker
+BRX_REF,2025-04,national_poll,25.89,PR 3 polls.csv / Times tracker
+BRX_REF,2025-05,national_poll,29.9981,PR 3 polls.csv / Times tracker
+BRX_REF,2025-06,national_poll,29.08,PR 3 polls.csv / Times tracker
+BRX_REF,2025-07,national_poll,29.735,PR 3 polls.csv / Times tracker
+BRX_REF,2025-08,national_poll,30.89,PR 3 polls.csv / Times tracker
+BRX_REF,2025-09,national_poll,30.8005,PR 3 polls.csv / Times tracker
+BRX_REF,2025-10,national_poll,30.98,PR 3 polls.csv / Times tracker
+BRX_REF,2025-11,national_poll,30.368,PR 3 polls.csv / Times tracker
+BRX_REF,2025-12,national_poll,28.702,PR 3 polls.csv / Times tracker
+BRX_REF,2026-01,national_poll,29.5116,PR 3 polls.csv / Times tracker
+BRX_REF,2026-02,national_poll,28.1812,PR 3 polls.csv / Times tracker
+BRX_REF,2026-03,national_poll,26.3883,PR 3 polls.csv / Times tracker
+BRX_REF,2026-04,national_poll,25.757,PR 3 polls.csv / Times tracker
+BRX_REF,2026-05,national_poll,27.2159,PR 3 polls.csv / Times tracker
+BRX_REF,2026-06,national_poll,26.8641,PR 3 polls.csv / Times tracker
+BRX_REF,2026-07,national_poll,24.5015,PR 3 polls.csv / Times tracker
+BRX_REF,2026-08,national_poll,24.3668,PR 3 polls.csv / Times tracker
+BRX_REF,2026-09,national_poll,23.1567,PR 3 polls.csv / Times tracker
+BRX_REF,2026-10,national_poll,22.2478,PR 3 polls.csv / Times tracker
+BRX_REF,2026-11,national_poll,22.1129,PR 3 polls.csv / Times tracker
+BRX_REF,2026-12,national_poll,20.576,PR 3 polls.csv / Times tracker
+RB,2026-02,national_poll,6.95,PR 3 polls.csv / Times tracker
+RB,2026-04,national_poll,3.474,PR 3 polls.csv / Times tracker
+RB,2026-05,national_poll,3.218,PR 3 polls.csv / Times tracker
+RB,2026-06,national_poll,2.9786,PR 3 polls.csv / Times tracker
+RB,2026-07,national_poll,2.7625,PR 3 polls.csv / Times tracker
+RB,2026-08,national_poll,3.4118,PR 3 polls.csv / Times tracker
+RB,2026-09,national_poll,3.978,PR 3 polls.csv / Times tracker
+RB,2026-10,national_poll,3.9208,PR 3 polls.csv / Times tracker
+RB,2026-11,national_poll,3.3512,PR 3 polls.csv / Times tracker
+RB,2026-12,national_poll,4.265,PR 3 polls.csv / Times tracker
+UKIP,2010-05,national_poll,4.4286,PR 3 polls.csv / Times tracker
+UKIP,2010-06,national_poll,3.6842,PR 3 polls.csv / Times tracker
+UKIP,2010-07,national_poll,3.3846,PR 3 polls.csv / Times tracker
+UKIP,2010-08,national_poll,3.2,PR 3 polls.csv / Times tracker
+UKIP,2010-09,national_poll,3.8214,PR 3 polls.csv / Times tracker
+UKIP,2010-10,national_poll,3.3939,PR 3 polls.csv / Times tracker
+UKIP,2010-11,national_poll,4.5333,PR 3 polls.csv / Times tracker
+UKIP,2010-12,national_poll,5.44,PR 3 polls.csv / Times tracker
+UKIP,2011-01,national_poll,4.25,PR 3 polls.csv / Times tracker
+UKIP,2011-02,national_poll,4.5385,PR 3 polls.csv / Times tracker
+UKIP,2011-03,national_poll,4.963,PR 3 polls.csv / Times tracker
+UKIP,2011-04,national_poll,4.7273,PR 3 polls.csv / Times tracker
+UKIP,2011-05,national_poll,4.3333,PR 3 polls.csv / Times tracker
+UKIP,2011-06,national_poll,4.3462,PR 3 polls.csv / Times tracker
+UKIP,2011-07,national_poll,4.6296,PR 3 polls.csv / Times tracker
+UKIP,2011-08,national_poll,4.6667,PR 3 polls.csv / Times tracker
+UKIP,2011-09,national_poll,4.9032,PR 3 polls.csv / Times tracker
+UKIP,2011-10,national_poll,5.5,PR 3 polls.csv / Times tracker
+UKIP,2011-11,national_poll,5.6774,PR 3 polls.csv / Times tracker
+UKIP,2011-12,national_poll,3.8095,PR 3 polls.csv / Times tracker
+UKIP,2012-01,national_poll,4.5,PR 3 polls.csv / Times tracker
+UKIP,2012-02,national_poll,4.7407,PR 3 polls.csv / Times tracker
+UKIP,2012-03,national_poll,5.3438,PR 3 polls.csv / Times tracker
+UKIP,2012-04,national_poll,7.3793,PR 3 polls.csv / Times tracker
+UKIP,2012-05,national_poll,7.5333,PR 3 polls.csv / Times tracker
+UKIP,2012-06,national_poll,7.28,PR 3 polls.csv / Times tracker
+UKIP,2012-07,national_poll,7.2,PR 3 polls.csv / Times tracker
+UKIP,2012-08,national_poll,7.1923,PR 3 polls.csv / Times tracker
+UKIP,2012-09,national_poll,7.44,PR 3 polls.csv / Times tracker
+UKIP,2012-10,national_poll,7.7097,PR 3 polls.csv / Times tracker
+UKIP,2012-11,national_poll,8.2,PR 3 polls.csv / Times tracker
+UKIP,2012-12,national_poll,10.3846,PR 3 polls.csv / Times tracker
+UKIP,2013-01,national_poll,9.8,PR 3 polls.csv / Times tracker
+UKIP,2013-02,national_poll,9.7241,PR 3 polls.csv / Times tracker
+UKIP,2013-03,national_poll,12.4667,PR 3 polls.csv / Times tracker
+UKIP,2013-04,national_poll,12.5333,PR 3 polls.csv / Times tracker
+UKIP,2013-05,national_poll,16.0588,PR 3 polls.csv / Times tracker
+UKIP,2013-06,national_poll,14.1724,PR 3 polls.csv / Times tracker
+UKIP,2013-07,national_poll,12.4286,PR 3 polls.csv / Times tracker
+UKIP,2013-08,national_poll,12.3056,PR 3 polls.csv / Times tracker
+UKIP,2013-09,national_poll,11.4634,PR 3 polls.csv / Times tracker
+UKIP,2013-10,national_poll,11.5238,PR 3 polls.csv / Times tracker
+UKIP,2013-11,national_poll,11.925,PR 3 polls.csv / Times tracker
+UKIP,2013-12,national_poll,11.0,PR 3 polls.csv / Times tracker
+UKIP,2014-01,national_poll,12.5946,PR 3 polls.csv / Times tracker
+UKIP,2014-02,national_poll,12.5588,PR 3 polls.csv / Times tracker
+UKIP,2014-03,national_poll,12.0256,PR 3 polls.csv / Times tracker
+UKIP,2014-04,national_poll,14.0286,PR 3 polls.csv / Times tracker
+UKIP,2014-05,national_poll,14.8409,PR 3 polls.csv / Times tracker
+UKIP,2014-06,national_poll,14.8864,PR 3 polls.csv / Times tracker
+UKIP,2014-07,national_poll,13.093,PR 3 polls.csv / Times tracker
+UKIP,2014-08,national_poll,13.4054,PR 3 polls.csv / Times tracker
+UKIP,2014-09,national_poll,14.9767,PR 3 polls.csv / Times tracker
+UKIP,2014-10,national_poll,16.2889,PR 3 polls.csv / Times tracker
+UKIP,2014-11,national_poll,16.0652,PR 3 polls.csv / Times tracker
+UKIP,2014-12,national_poll,15.625,PR 3 polls.csv / Times tracker
+UKIP,2015-01,national_poll,15.2093,PR 3 polls.csv / Times tracker
+UKIP,2015-02,national_poll,14.4884,PR 3 polls.csv / Times tracker
+UKIP,2015-03,national_poll,14.0784,PR 3 polls.csv / Times tracker
+UKIP,2015-04,national_poll,13.635,PR 3 polls.csv / Times tracker
+UKIP,2015-05,national_poll,12.9623,PR 3 polls.csv / Times tracker
+UKIP,2015-06,national_poll,10.6667,PR 3 polls.csv / Times tracker
+UKIP,2015-07,national_poll,10.6667,PR 3 polls.csv / Times tracker
+UKIP,2015-08,national_poll,11.75,PR 3 polls.csv / Times tracker
+UKIP,2015-09,national_poll,13.1111,PR 3 polls.csv / Times tracker
+UKIP,2015-10,national_poll,12.6667,PR 3 polls.csv / Times tracker
+UKIP,2015-11,national_poll,13.5,PR 3 polls.csv / Times tracker
+UKIP,2015-12,national_poll,13.5714,PR 3 polls.csv / Times tracker
+UKIP,2016-01,national_poll,13.7143,PR 3 polls.csv / Times tracker
+UKIP,2016-02,national_poll,14.2857,PR 3 polls.csv / Times tracker
+UKIP,2016-03,national_poll,13.1667,PR 3 polls.csv / Times tracker
+UKIP,2016-04,national_poll,15.8889,PR 3 polls.csv / Times tracker
+UKIP,2016-05,national_poll,15.2857,PR 3 polls.csv / Times tracker
+UKIP,2016-06,national_poll,16.6364,PR 3 polls.csv / Times tracker
+UKIP,2016-07,national_poll,13.0,PR 3 polls.csv / Times tracker
+UKIP,2016-08,national_poll,12.2,PR 3 polls.csv / Times tracker
+UKIP,2016-09,national_poll,12.75,PR 3 polls.csv / Times tracker
+UKIP,2016-10,national_poll,10.5,PR 3 polls.csv / Times tracker
+UKIP,2016-11,national_poll,11.4444,PR 3 polls.csv / Times tracker
+UKIP,2016-12,national_poll,12.4,PR 3 polls.csv / Times tracker
+UKIP,2017-01,national_poll,12.3,PR 3 polls.csv / Times tracker
+UKIP,2017-02,national_poll,12.7,PR 3 polls.csv / Times tracker
+UKIP,2017-03,national_poll,10.4,PR 3 polls.csv / Times tracker
+UKIP,2017-04,national_poll,8.32,PR 3 polls.csv / Times tracker
+UKIP,2017-05,national_poll,5.1556,PR 3 polls.csv / Times tracker
+UKIP,2017-06,national_poll,4.1778,PR 3 polls.csv / Times tracker
+UKIP,2017-07,national_poll,3.6667,PR 3 polls.csv / Times tracker
+UKIP,2017-08,national_poll,4.0,PR 3 polls.csv / Times tracker
+UKIP,2017-09,national_poll,4.0833,PR 3 polls.csv / Times tracker
+UKIP,2017-10,national_poll,3.8889,PR 3 polls.csv / Times tracker
+UKIP,2017-11,national_poll,4.2,PR 3 polls.csv / Times tracker
+UKIP,2017-12,national_poll,4.3333,PR 3 polls.csv / Times tracker
+UKIP,2018-01,national_poll,3.4444,PR 3 polls.csv / Times tracker
+UKIP,2018-02,national_poll,3.8889,PR 3 polls.csv / Times tracker
+UKIP,2018-03,national_poll,2.6667,PR 3 polls.csv / Times tracker
+UKIP,2018-04,national_poll,3.6154,PR 3 polls.csv / Times tracker
+UKIP,2018-05,national_poll,2.9167,PR 3 polls.csv / Times tracker
+UKIP,2018-06,national_poll,3.25,PR 3 polls.csv / Times tracker
+UKIP,2018-07,national_poll,5.2857,PR 3 polls.csv / Times tracker
+UKIP,2018-08,national_poll,5.7273,PR 3 polls.csv / Times tracker
+UKIP,2018-09,national_poll,5.0588,PR 3 polls.csv / Times tracker
+UKIP,2018-10,national_poll,4.7692,PR 3 polls.csv / Times tracker
+UKIP,2018-11,national_poll,5.1111,PR 3 polls.csv / Times tracker
+UKIP,2018-12,national_poll,4.6923,PR 3 polls.csv / Times tracker
+UKIP,2019-01,national_poll,2.6923,PR 3 polls.csv / Times tracker
+BRX_REF,2019-01,wiki_pageviews,652.0,Wikimedia pageviews API
+BRX_REF,2019-02,wiki_pageviews,95783.0,Wikimedia pageviews API
+BRX_REF,2019-03,wiki_pageviews,76503.0,Wikimedia pageviews API
+BRX_REF,2019-04,wiki_pageviews,241644.0,Wikimedia pageviews API
+BRX_REF,2019-05,wiki_pageviews,616338.0,Wikimedia pageviews API
+BRX_REF,2019-06,wiki_pageviews,94558.0,Wikimedia pageviews API
+BRX_REF,2019-07,wiki_pageviews,69548.0,Wikimedia pageviews API
+BRX_REF,2019-08,wiki_pageviews,42051.0,Wikimedia pageviews API
+BRX_REF,2019-09,wiki_pageviews,78801.0,Wikimedia pageviews API
+BRX_REF,2019-10,wiki_pageviews,63369.0,Wikimedia pageviews API
+BRX_REF,2019-11,wiki_pageviews,105267.0,Wikimedia pageviews API
+BRX_REF,2019-12,wiki_pageviews,102835.0,Wikimedia pageviews API
+BRX_REF,2020-01,wiki_pageviews,31045.0,Wikimedia pageviews API
+BRX_REF,2020-02,wiki_pageviews,28297.0,Wikimedia pageviews API
+BRX_REF,2020-03,wiki_pageviews,15618.0,Wikimedia pageviews API
+BRX_REF,2020-04,wiki_pageviews,18271.0,Wikimedia pageviews API
+BRX_REF,2020-05,wiki_pageviews,20575.0,Wikimedia pageviews API
+BRX_REF,2020-06,wiki_pageviews,22781.0,Wikimedia pageviews API
+BRX_REF,2020-07,wiki_pageviews,18338.0,Wikimedia pageviews API
+BRX_REF,2020-08,wiki_pageviews,16601.0,Wikimedia pageviews API
+BRX_REF,2020-09,wiki_pageviews,17747.0,Wikimedia pageviews API
+BRX_REF,2020-10,wiki_pageviews,20602.0,Wikimedia pageviews API
+BRX_REF,2020-11,wiki_pageviews,42041.0,Wikimedia pageviews API
+BRX_REF,2020-12,wiki_pageviews,27105.0,Wikimedia pageviews API
+BRX_REF,2021-01,wiki_pageviews,68332.0,Wikimedia pageviews API
+BRX_REF,2021-02,wiki_pageviews,37440.0,Wikimedia pageviews API
+BRX_REF,2021-03,wiki_pageviews,64566.0,Wikimedia pageviews API
+BRX_REF,2021-04,wiki_pageviews,72177.0,Wikimedia pageviews API
+BRX_REF,2021-05,wiki_pageviews,77480.0,Wikimedia pageviews API
+BRX_REF,2021-06,wiki_pageviews,25591.0,Wikimedia pageviews API
+BRX_REF,2021-07,wiki_pageviews,21802.0,Wikimedia pageviews API
+BRX_REF,2021-08,wiki_pageviews,19757.0,Wikimedia pageviews API
+BRX_REF,2021-09,wiki_pageviews,27640.0,Wikimedia pageviews API
+BRX_REF,2021-10,wiki_pageviews,29670.0,Wikimedia pageviews API
+BRX_REF,2021-11,wiki_pageviews,30793.0,Wikimedia pageviews API
+BRX_REF,2021-12,wiki_pageviews,52413.0,Wikimedia pageviews API
+BRX_REF,2022-01,wiki_pageviews,33914.0,Wikimedia pageviews API
+BRX_REF,2022-02,wiki_pageviews,22299.0,Wikimedia pageviews API
+BRX_REF,2022-03,wiki_pageviews,20694.0,Wikimedia pageviews API
+BRX_REF,2022-04,wiki_pageviews,24738.0,Wikimedia pageviews API
+BRX_REF,2022-05,wiki_pageviews,33707.0,Wikimedia pageviews API
+BRX_REF,2022-06,wiki_pageviews,27546.0,Wikimedia pageviews API
+BRX_REF,2022-07,wiki_pageviews,31416.0,Wikimedia pageviews API
+BRX_REF,2022-08,wiki_pageviews,19430.0,Wikimedia pageviews API
+BRX_REF,2022-09,wiki_pageviews,26408.0,Wikimedia pageviews API
+BRX_REF,2022-10,wiki_pageviews,66237.0,Wikimedia pageviews API
+BRX_REF,2022-11,wiki_pageviews,49629.0,Wikimedia pageviews API
+BRX_REF,2022-12,wiki_pageviews,50879.0,Wikimedia pageviews API
+BRX_REF,2023-01,wiki_pageviews,38067.0,Wikimedia pageviews API
+BRX_REF,2023-02,wiki_pageviews,30769.0,Wikimedia pageviews API
+BRX_REF,2023-03,wiki_pageviews,43989.0,Wikimedia pageviews API
+BRX_REF,2023-04,wiki_pageviews,36929.0,Wikimedia pageviews API
+BRX_REF,2023-05,wiki_pageviews,55966.0,Wikimedia pageviews API
+BRX_REF,2023-06,wiki_pageviews,34230.0,Wikimedia pageviews API
+BRX_REF,2023-07,wiki_pageviews,41392.0,Wikimedia pageviews API
+BRX_REF,2023-08,wiki_pageviews,27073.0,Wikimedia pageviews API
+BRX_REF,2023-09,wiki_pageviews,38717.0,Wikimedia pageviews API
+BRX_REF,2023-10,wiki_pageviews,65431.0,Wikimedia pageviews API
+BRX_REF,2023-11,wiki_pageviews,89510.0,Wikimedia pageviews API
+BRX_REF,2023-12,wiki_pageviews,65959.0,Wikimedia pageviews API
+BRX_REF,2024-01,wiki_pageviews,83092.0,Wikimedia pageviews API
+BRX_REF,2024-02,wiki_pageviews,123717.0,Wikimedia pageviews API
+BRX_REF,2024-03,wiki_pageviews,175991.0,Wikimedia pageviews API
+BRX_REF,2024-04,wiki_pageviews,98818.0,Wikimedia pageviews API
+BRX_REF,2024-05,wiki_pageviews,217118.0,Wikimedia pageviews API
+BRX_REF,2024-06,wiki_pageviews,475070.0,Wikimedia pageviews API
+BRX_REF,2024-07,wiki_pageviews,551799.0,Wikimedia pageviews API
+BRX_REF,2024-08,wiki_pageviews,86064.0,Wikimedia pageviews API
+BRX_REF,2024-09,wiki_pageviews,68103.0,Wikimedia pageviews API
+BRX_REF,2024-10,wiki_pageviews,64937.0,Wikimedia pageviews API
+BRX_REF,2024-11,wiki_pageviews,99663.0,Wikimedia pageviews API
+BRX_REF,2024-12,wiki_pageviews,144455.0,Wikimedia pageviews API
+BRX_REF,2025-01,wiki_pageviews,162706.0,Wikimedia pageviews API
+BRX_REF,2025-02,wiki_pageviews,148083.0,Wikimedia pageviews API
+BRX_REF,2025-03,wiki_pageviews,134506.0,Wikimedia pageviews API
+BRX_REF,2025-04,wiki_pageviews,113994.0,Wikimedia pageviews API
+BRX_REF,2025-05,wiki_pageviews,360153.0,Wikimedia pageviews API
+BRX_REF,2025-06,wiki_pageviews,126122.0,Wikimedia pageviews API
+BRX_REF,2025-07,wiki_pageviews,151810.0,Wikimedia pageviews API
+BRX_REF,2025-08,wiki_pageviews,160033.0,Wikimedia pageviews API
+BRX_REF,2025-09,wiki_pageviews,273402.0,Wikimedia pageviews API
+BRX_REF,2025-10,wiki_pageviews,197559.0,Wikimedia pageviews API
+BRX_REF,2025-11,wiki_pageviews,124582.0,Wikimedia pageviews API
+BRX_REF,2025-12,wiki_pageviews,122001.0,Wikimedia pageviews API
+BRX_REF,2026-01,wiki_pageviews,262715.0,Wikimedia pageviews API
+BRX_REF,2026-02,wiki_pageviews,229337.0,Wikimedia pageviews API
+BRX_REF,2026-03,wiki_pageviews,144584.0,Wikimedia pageviews API
+BRX_REF,2026-04,wiki_pageviews,142349.0,Wikimedia pageviews API
+BRX_REF,2026-05,wiki_pageviews,602663.0,Wikimedia pageviews API
+BRX_REF,2026-06,wiki_pageviews,197130.0,Wikimedia pageviews API
+BRX_REF,2026-07,wiki_pageviews,170917.0,Wikimedia pageviews API
+BRX_REF,2026-08,wiki_pageviews,101062.0,Wikimedia pageviews API
+BRX_REF,2026-09,wiki_pageviews,98663.0,Wikimedia pageviews API
+BRX_REF,2026-10,wiki_pageviews,73572.0,Wikimedia pageviews API
+BRX_REF,2026-11,wiki_pageviews,57124.0,Wikimedia pageviews API
+GRN,2015-07,wiki_pageviews,12844.0,Wikimedia pageviews API
+GRN,2015-08,wiki_pageviews,22474.0,Wikimedia pageviews API
+GRN,2015-09,wiki_pageviews,46524.0,Wikimedia pageviews API
+GRN,2015-10,wiki_pageviews,16253.0,Wikimedia pageviews API
+GRN,2015-11,wiki_pageviews,24039.0,Wikimedia pageviews API
+GRN,2015-12,wiki_pageviews,23081.0,Wikimedia pageviews API
+GRN,2016-01,wiki_pageviews,12212.0,Wikimedia pageviews API
+GRN,2016-02,wiki_pageviews,13893.0,Wikimedia pageviews API
+GRN,2016-03,wiki_pageviews,14127.0,Wikimedia pageviews API
+GRN,2016-04,wiki_pageviews,17892.0,Wikimedia pageviews API
+GRN,2016-05,wiki_pageviews,24217.0,Wikimedia pageviews API
+GRN,2016-06,wiki_pageviews,22539.0,Wikimedia pageviews API
+GRN,2016-07,wiki_pageviews,23707.0,Wikimedia pageviews API
+GRN,2016-08,wiki_pageviews,11760.0,Wikimedia pageviews API
+GRN,2016-09,wiki_pageviews,16168.0,Wikimedia pageviews API
+GRN,2016-10,wiki_pageviews,13268.0,Wikimedia pageviews API
+GRN,2016-11,wiki_pageviews,21439.0,Wikimedia pageviews API
+GRN,2016-12,wiki_pageviews,12164.0,Wikimedia pageviews API
+GRN,2017-01,wiki_pageviews,13213.0,Wikimedia pageviews API
+GRN,2017-02,wiki_pageviews,13683.0,Wikimedia pageviews API
+GRN,2017-03,wiki_pageviews,16194.0,Wikimedia pageviews API
+GRN,2017-04,wiki_pageviews,29537.0,Wikimedia pageviews API
+GRN,2017-05,wiki_pageviews,46004.0,Wikimedia pageviews API
+GRN,2017-06,wiki_pageviews,56371.0,Wikimedia pageviews API
+GRN,2017-07,wiki_pageviews,10148.0,Wikimedia pageviews API
+GRN,2017-08,wiki_pageviews,7305.0,Wikimedia pageviews API
+GRN,2017-09,wiki_pageviews,9597.0,Wikimedia pageviews API
+GRN,2017-10,wiki_pageviews,10955.0,Wikimedia pageviews API
+GRN,2017-11,wiki_pageviews,10664.0,Wikimedia pageviews API
+GRN,2017-12,wiki_pageviews,9331.0,Wikimedia pageviews API
+GRN,2018-01,wiki_pageviews,11195.0,Wikimedia pageviews API
+GRN,2018-02,wiki_pageviews,9809.0,Wikimedia pageviews API
+GRN,2018-03,wiki_pageviews,11169.0,Wikimedia pageviews API
+GRN,2018-04,wiki_pageviews,13327.0,Wikimedia pageviews API
+GRN,2018-05,wiki_pageviews,17588.0,Wikimedia pageviews API
+GRN,2018-06,wiki_pageviews,9135.0,Wikimedia pageviews API
+GRN,2018-07,wiki_pageviews,11009.0,Wikimedia pageviews API
+GRN,2018-08,wiki_pageviews,9453.0,Wikimedia pageviews API
+GRN,2018-09,wiki_pageviews,11603.0,Wikimedia pageviews API
+GRN,2018-10,wiki_pageviews,12633.0,Wikimedia pageviews API
+GRN,2018-11,wiki_pageviews,13497.0,Wikimedia pageviews API
+GRN,2018-12,wiki_pageviews,16613.0,Wikimedia pageviews API
+GRN,2019-01,wiki_pageviews,17657.0,Wikimedia pageviews API
+GRN,2019-02,wiki_pageviews,15407.0,Wikimedia pageviews API
+GRN,2019-03,wiki_pageviews,19234.0,Wikimedia pageviews API
+GRN,2019-04,wiki_pageviews,24385.0,Wikimedia pageviews API
+GRN,2019-05,wiki_pageviews,64602.0,Wikimedia pageviews API
+GRN,2019-06,wiki_pageviews,18583.0,Wikimedia pageviews API
+GRN,2019-07,wiki_pageviews,17629.0,Wikimedia pageviews API
+GRN,2019-08,wiki_pageviews,15985.0,Wikimedia pageviews API
+GRN,2019-09,wiki_pageviews,25349.0,Wikimedia pageviews API
+GRN,2019-10,wiki_pageviews,26924.0,Wikimedia pageviews API
+GRN,2019-11,wiki_pageviews,52573.0,Wikimedia pageviews API
+GRN,2019-12,wiki_pageviews,70243.0,Wikimedia pageviews API
+GRN,2020-01,wiki_pageviews,15350.0,Wikimedia pageviews API
+GRN,2020-02,wiki_pageviews,15658.0,Wikimedia pageviews API
+GRN,2020-03,wiki_pageviews,13641.0,Wikimedia pageviews API
+GRN,2020-04,wiki_pageviews,15382.0,Wikimedia pageviews API
+GRN,2020-05,wiki_pageviews,15363.0,Wikimedia pageviews API
+GRN,2020-06,wiki_pageviews,14284.0,Wikimedia pageviews API
+GRN,2020-07,wiki_pageviews,13526.0,Wikimedia pageviews API
+GRN,2020-08,wiki_pageviews,13047.0,Wikimedia pageviews API
+GRN,2020-09,wiki_pageviews,14163.0,Wikimedia pageviews API
+GRN,2020-10,wiki_pageviews,17794.0,Wikimedia pageviews API
+GRN,2020-11,wiki_pageviews,20971.0,Wikimedia pageviews API
+GRN,2020-12,wiki_pageviews,14530.0,Wikimedia pageviews API
+GRN,2021-01,wiki_pageviews,19457.0,Wikimedia pageviews API
+GRN,2021-02,wiki_pageviews,17462.0,Wikimedia pageviews API
+GRN,2021-03,wiki_pageviews,31408.0,Wikimedia pageviews API
+GRN,2021-04,wiki_pageviews,25124.0,Wikimedia pageviews API
+GRN,2021-05,wiki_pageviews,46093.0,Wikimedia pageviews API
+GRN,2021-06,wiki_pageviews,14855.0,Wikimedia pageviews API
+GRN,2021-07,wiki_pageviews,14874.0,Wikimedia pageviews API
+GRN,2021-08,wiki_pageviews,14592.0,Wikimedia pageviews API
+GRN,2021-09,wiki_pageviews,17634.0,Wikimedia pageviews API
+GRN,2021-10,wiki_pageviews,21934.0,Wikimedia pageviews API
+GRN,2021-11,wiki_pageviews,17072.0,Wikimedia pageviews API
+GRN,2021-12,wiki_pageviews,17153.0,Wikimedia pageviews API
+GRN,2022-01,wiki_pageviews,17852.0,Wikimedia pageviews API
+GRN,2022-02,wiki_pageviews,14076.0,Wikimedia pageviews API
+GRN,2022-03,wiki_pageviews,12511.0,Wikimedia pageviews API
+GRN,2022-04,wiki_pageviews,17240.0,Wikimedia pageviews API
+GRN,2022-05,wiki_pageviews,27598.0,Wikimedia pageviews API
+GRN,2022-06,wiki_pageviews,14537.0,Wikimedia pageviews API
+GRN,2022-07,wiki_pageviews,18801.0,Wikimedia pageviews API
+GRN,2022-08,wiki_pageviews,12199.0,Wikimedia pageviews API
+GRN,2022-09,wiki_pageviews,19145.0,Wikimedia pageviews API
+GRN,2022-10,wiki_pageviews,25939.0,Wikimedia pageviews API
+GRN,2022-11,wiki_pageviews,16561.0,Wikimedia pageviews API
+GRN,2022-12,wiki_pageviews,13269.0,Wikimedia pageviews API
+GRN,2023-01,wiki_pageviews,13975.0,Wikimedia pageviews API
+GRN,2023-02,wiki_pageviews,14100.0,Wikimedia pageviews API
+GRN,2023-03,wiki_pageviews,16792.0,Wikimedia pageviews API
+GRN,2023-04,wiki_pageviews,19238.0,Wikimedia pageviews API
+GRN,2023-05,wiki_pageviews,33478.0,Wikimedia pageviews API
+GRN,2023-06,wiki_pageviews,16365.0,Wikimedia pageviews API
+GRN,2023-07,wiki_pageviews,17004.0,Wikimedia pageviews API
+GRN,2023-08,wiki_pageviews,14222.0,Wikimedia pageviews API
+GRN,2023-09,wiki_pageviews,14286.0,Wikimedia pageviews API
+GRN,2023-10,wiki_pageviews,18873.0,Wikimedia pageviews API
+GRN,2023-11,wiki_pageviews,18537.0,Wikimedia pageviews API
+GRN,2023-12,wiki_pageviews,16263.0,Wikimedia pageviews API
+GRN,2024-01,wiki_pageviews,20765.0,Wikimedia pageviews API
+GRN,2024-02,wiki_pageviews,20024.0,Wikimedia pageviews API
+GRN,2024-03,wiki_pageviews,25284.0,Wikimedia pageviews API
+GRN,2024-04,wiki_pageviews,26733.0,Wikimedia pageviews API
+GRN,2024-05,wiki_pageviews,61351.0,Wikimedia pageviews API
+GRN,2024-06,wiki_pageviews,85479.0,Wikimedia pageviews API
+GRN,2024-07,wiki_pageviews,135429.0,Wikimedia pageviews API
+GRN,2024-08,wiki_pageviews,18040.0,Wikimedia pageviews API
+GRN,2024-09,wiki_pageviews,18732.0,Wikimedia pageviews API
+GRN,2024-10,wiki_pageviews,17570.0,Wikimedia pageviews API
+GRN,2024-11,wiki_pageviews,22780.0,Wikimedia pageviews API
+GRN,2024-12,wiki_pageviews,19005.0,Wikimedia pageviews API
+GRN,2025-01,wiki_pageviews,20784.0,Wikimedia pageviews API
+GRN,2025-02,wiki_pageviews,20008.0,Wikimedia pageviews API
+GRN,2025-03,wiki_pageviews,22243.0,Wikimedia pageviews API
+GRN,2025-04,wiki_pageviews,25890.0,Wikimedia pageviews API
+GRN,2025-05,wiki_pageviews,40369.0,Wikimedia pageviews API
+GRN,2025-06,wiki_pageviews,19441.0,Wikimedia pageviews API
+GRN,2025-07,wiki_pageviews,28136.0,Wikimedia pageviews API
+GRN,2025-08,wiki_pageviews,24547.0,Wikimedia pageviews API
+GRN,2025-09,wiki_pageviews,65150.0,Wikimedia pageviews API
+GRN,2025-10,wiki_pageviews,106140.0,Wikimedia pageviews API
+GRN,2025-11,wiki_pageviews,68264.0,Wikimedia pageviews API
+GRN,2025-12,wiki_pageviews,44726.0,Wikimedia pageviews API
+GRN,2026-01,wiki_pageviews,49491.0,Wikimedia pageviews API
+GRN,2026-02,wiki_pageviews,151793.0,Wikimedia pageviews API
+GRN,2026-03,wiki_pageviews,101081.0,Wikimedia pageviews API
+GRN,2026-04,wiki_pageviews,75538.0,Wikimedia pageviews API
+GRN,2026-05,wiki_pageviews,145077.0,Wikimedia pageviews API
+GRN,2026-06,wiki_pageviews,42173.0,Wikimedia pageviews API
+GRN,2026-07,wiki_pageviews,37314.0,Wikimedia pageviews API
+GRN,2026-08,wiki_pageviews,24779.0,Wikimedia pageviews API
+GRN,2026-09,wiki_pageviews,27357.0,Wikimedia pageviews API
+GRN,2026-10,wiki_pageviews,47310.0,Wikimedia pageviews API
+GRN,2026-11,wiki_pageviews,20340.0,Wikimedia pageviews API
+LD,2015-07,wiki_pageviews,2324.0,Wikimedia pageviews API
+LD,2015-08,wiki_pageviews,1998.0,Wikimedia pageviews API
+LD,2015-09,wiki_pageviews,2379.0,Wikimedia pageviews API
+LD,2015-10,wiki_pageviews,2154.0,Wikimedia pageviews API
+LD,2015-11,wiki_pageviews,2161.0,Wikimedia pageviews API
+LD,2015-12,wiki_pageviews,2277.0,Wikimedia pageviews API
+LD,2016-01,wiki_pageviews,1938.0,Wikimedia pageviews API
+LD,2016-02,wiki_pageviews,1918.0,Wikimedia pageviews API
+LD,2016-03,wiki_pageviews,2031.0,Wikimedia pageviews API
+LD,2016-04,wiki_pageviews,2290.0,Wikimedia pageviews API
+LD,2016-05,wiki_pageviews,2978.0,Wikimedia pageviews API
+LD,2016-06,wiki_pageviews,2818.0,Wikimedia pageviews API
+LD,2016-07,wiki_pageviews,3015.0,Wikimedia pageviews API
+LD,2016-08,wiki_pageviews,1691.0,Wikimedia pageviews API
+LD,2016-09,wiki_pageviews,1894.0,Wikimedia pageviews API
+LD,2016-10,wiki_pageviews,2046.0,Wikimedia pageviews API
+LD,2016-11,wiki_pageviews,2080.0,Wikimedia pageviews API
+LD,2016-12,wiki_pageviews,2143.0,Wikimedia pageviews API
+LD,2017-01,wiki_pageviews,2158.0,Wikimedia pageviews API
+LD,2017-02,wiki_pageviews,2270.0,Wikimedia pageviews API
+LD,2017-03,wiki_pageviews,2726.0,Wikimedia pageviews API
+LD,2017-04,wiki_pageviews,86927.0,Wikimedia pageviews API
+LD,2017-05,wiki_pageviews,111915.0,Wikimedia pageviews API
+LD,2017-06,wiki_pageviews,218000.0,Wikimedia pageviews API
+LD,2017-07,wiki_pageviews,36997.0,Wikimedia pageviews API
+LD,2017-08,wiki_pageviews,25533.0,Wikimedia pageviews API
+LD,2017-09,wiki_pageviews,33584.0,Wikimedia pageviews API
+LD,2017-10,wiki_pageviews,35270.0,Wikimedia pageviews API
+LD,2017-11,wiki_pageviews,33860.0,Wikimedia pageviews API
+LD,2017-12,wiki_pageviews,33481.0,Wikimedia pageviews API
+LD,2018-01,wiki_pageviews,39117.0,Wikimedia pageviews API
+LD,2018-02,wiki_pageviews,32828.0,Wikimedia pageviews API
+LD,2018-03,wiki_pageviews,39863.0,Wikimedia pageviews API
+LD,2018-04,wiki_pageviews,41046.0,Wikimedia pageviews API
+LD,2018-05,wiki_pageviews,53529.0,Wikimedia pageviews API
+LD,2018-06,wiki_pageviews,35147.0,Wikimedia pageviews API
+LD,2018-07,wiki_pageviews,35720.0,Wikimedia pageviews API
+LD,2018-08,wiki_pageviews,30616.0,Wikimedia pageviews API
+LD,2018-09,wiki_pageviews,41445.0,Wikimedia pageviews API
+LD,2018-10,wiki_pageviews,39396.0,Wikimedia pageviews API
+LD,2018-11,wiki_pageviews,45312.0,Wikimedia pageviews API
+LD,2018-12,wiki_pageviews,59805.0,Wikimedia pageviews API
+LD,2019-01,wiki_pageviews,58121.0,Wikimedia pageviews API
+LD,2019-02,wiki_pageviews,59139.0,Wikimedia pageviews API
+LD,2019-03,wiki_pageviews,55022.0,Wikimedia pageviews API
+LD,2019-04,wiki_pageviews,55992.0,Wikimedia pageviews API
+LD,2019-05,wiki_pageviews,193047.0,Wikimedia pageviews API
+LD,2019-06,wiki_pageviews,79583.0,Wikimedia pageviews API
+LD,2019-07,wiki_pageviews,84307.0,Wikimedia pageviews API
+LD,2019-08,wiki_pageviews,75386.0,Wikimedia pageviews API
+LD,2019-09,wiki_pageviews,187039.0,Wikimedia pageviews API
+LD,2019-10,wiki_pageviews,107238.0,Wikimedia pageviews API
+LD,2019-11,wiki_pageviews,176799.0,Wikimedia pageviews API
+LD,2019-12,wiki_pageviews,253704.0,Wikimedia pageviews API
+LD,2020-01,wiki_pageviews,53146.0,Wikimedia pageviews API
+LD,2020-02,wiki_pageviews,41988.0,Wikimedia pageviews API
+LD,2020-03,wiki_pageviews,38764.0,Wikimedia pageviews API
+LD,2020-04,wiki_pageviews,53210.0,Wikimedia pageviews API
+LD,2020-05,wiki_pageviews,53573.0,Wikimedia pageviews API
+LD,2020-06,wiki_pageviews,50924.0,Wikimedia pageviews API
+LD,2020-07,wiki_pageviews,45146.0,Wikimedia pageviews API
+LD,2020-08,wiki_pageviews,51190.0,Wikimedia pageviews API
+LD,2020-09,wiki_pageviews,46924.0,Wikimedia pageviews API
+LD,2020-10,wiki_pageviews,51333.0,Wikimedia pageviews API
+LD,2020-11,wiki_pageviews,65750.0,Wikimedia pageviews API
+LD,2020-12,wiki_pageviews,49204.0,Wikimedia pageviews API
+LD,2021-01,wiki_pageviews,55315.0,Wikimedia pageviews API
+LD,2021-02,wiki_pageviews,46383.0,Wikimedia pageviews API
+LD,2021-03,wiki_pageviews,64843.0,Wikimedia pageviews API
+LD,2021-04,wiki_pageviews,66851.0,Wikimedia pageviews API
+LD,2021-05,wiki_pageviews,85675.0,Wikimedia pageviews API
+LD,2021-06,wiki_pageviews,58647.0,Wikimedia pageviews API
+LD,2021-07,wiki_pageviews,41254.0,Wikimedia pageviews API
+LD,2021-08,wiki_pageviews,35657.0,Wikimedia pageviews API
+LD,2021-09,wiki_pageviews,45624.0,Wikimedia pageviews API
+LD,2021-10,wiki_pageviews,48279.0,Wikimedia pageviews API
+LD,2021-11,wiki_pageviews,43194.0,Wikimedia pageviews API
+LD,2021-12,wiki_pageviews,92579.0,Wikimedia pageviews API
+LD,2022-01,wiki_pageviews,59107.0,Wikimedia pageviews API
+LD,2022-02,wiki_pageviews,42626.0,Wikimedia pageviews API
+LD,2022-03,wiki_pageviews,36829.0,Wikimedia pageviews API
+LD,2022-04,wiki_pageviews,52022.0,Wikimedia pageviews API
+LD,2022-05,wiki_pageviews,88070.0,Wikimedia pageviews API
+LD,2022-06,wiki_pageviews,62241.0,Wikimedia pageviews API
+LD,2022-07,wiki_pageviews,81898.0,Wikimedia pageviews API
+LD,2022-08,wiki_pageviews,39645.0,Wikimedia pageviews API
+LD,2022-09,wiki_pageviews,81691.0,Wikimedia pageviews API
+LD,2022-10,wiki_pageviews,104417.0,Wikimedia pageviews API
+LD,2022-11,wiki_pageviews,47787.0,Wikimedia pageviews API
+LD,2022-12,wiki_pageviews,34154.0,Wikimedia pageviews API
+LD,2023-01,wiki_pageviews,39075.0,Wikimedia pageviews API
+LD,2023-02,wiki_pageviews,37775.0,Wikimedia pageviews API
+LD,2023-03,wiki_pageviews,42996.0,Wikimedia pageviews API
+LD,2023-04,wiki_pageviews,45460.0,Wikimedia pageviews API
+LD,2023-05,wiki_pageviews,80150.0,Wikimedia pageviews API
+LD,2023-06,wiki_pageviews,38876.0,Wikimedia pageviews API
+LD,2023-07,wiki_pageviews,51100.0,Wikimedia pageviews API
+LD,2023-08,wiki_pageviews,35462.0,Wikimedia pageviews API
+LD,2023-09,wiki_pageviews,42806.0,Wikimedia pageviews API
+LD,2023-10,wiki_pageviews,47477.0,Wikimedia pageviews API
+LD,2023-11,wiki_pageviews,50034.0,Wikimedia pageviews API
+LD,2023-12,wiki_pageviews,41611.0,Wikimedia pageviews API
+LD,2024-01,wiki_pageviews,50378.0,Wikimedia pageviews API
+LD,2024-02,wiki_pageviews,47235.0,Wikimedia pageviews API
+LD,2024-03,wiki_pageviews,53518.0,Wikimedia pageviews API
+LD,2024-04,wiki_pageviews,51593.0,Wikimedia pageviews API
+LD,2024-05,wiki_pageviews,119784.0,Wikimedia pageviews API
+LD,2024-06,wiki_pageviews,173918.0,Wikimedia pageviews API
+LD,2024-07,wiki_pageviews,368331.0,Wikimedia pageviews API
+LD,2024-08,wiki_pageviews,41601.0,Wikimedia pageviews API
+LD,2024-09,wiki_pageviews,44719.0,Wikimedia pageviews API
+LD,2024-10,wiki_pageviews,41448.0,Wikimedia pageviews API
+LD,2024-11,wiki_pageviews,57013.0,Wikimedia pageviews API
+LD,2024-12,wiki_pageviews,46458.0,Wikimedia pageviews API
+LD,2025-01,wiki_pageviews,52580.0,Wikimedia pageviews API
+LD,2025-02,wiki_pageviews,47983.0,Wikimedia pageviews API
+LD,2025-03,wiki_pageviews,54763.0,Wikimedia pageviews API
+LD,2025-04,wiki_pageviews,55402.0,Wikimedia pageviews API
+LD,2025-05,wiki_pageviews,86900.0,Wikimedia pageviews API
+LD,2025-06,wiki_pageviews,39865.0,Wikimedia pageviews API
+LD,2025-07,wiki_pageviews,56405.0,Wikimedia pageviews API
+LD,2025-08,wiki_pageviews,50200.0,Wikimedia pageviews API
+LD,2025-09,wiki_pageviews,83541.0,Wikimedia pageviews API
+LD,2025-10,wiki_pageviews,69567.0,Wikimedia pageviews API
+LD,2025-11,wiki_pageviews,51247.0,Wikimedia pageviews API
+LD,2025-12,wiki_pageviews,40465.0,Wikimedia pageviews API
+LD,2026-01,wiki_pageviews,47489.0,Wikimedia pageviews API
+LD,2026-02,wiki_pageviews,53651.0,Wikimedia pageviews API
+LD,2026-03,wiki_pageviews,47708.0,Wikimedia pageviews API
+LD,2026-04,wiki_pageviews,49845.0,Wikimedia pageviews API
+LD,2026-05,wiki_pageviews,124590.0,Wikimedia pageviews API
+LD,2026-06,wiki_pageviews,48064.0,Wikimedia pageviews API
+LD,2026-07,wiki_pageviews,47302.0,Wikimedia pageviews API
+LD,2026-08,wiki_pageviews,34102.0,Wikimedia pageviews API
+LD,2026-09,wiki_pageviews,37846.0,Wikimedia pageviews API
+LD,2026-10,wiki_pageviews,36003.0,Wikimedia pageviews API
+LD,2026-11,wiki_pageviews,30241.0,Wikimedia pageviews API
+RB,2025-06,wiki_pageviews,990.0,Wikimedia pageviews API
+RB,2025-07,wiki_pageviews,25963.0,Wikimedia pageviews API
+RB,2025-08,wiki_pageviews,21433.0,Wikimedia pageviews API
+RB,2025-09,wiki_pageviews,17495.0,Wikimedia pageviews API
+RB,2025-10,wiki_pageviews,9189.0,Wikimedia pageviews API
+RB,2025-11,wiki_pageviews,13194.0,Wikimedia pageviews API
+RB,2025-12,wiki_pageviews,12839.0,Wikimedia pageviews API
+RB,2026-01,wiki_pageviews,15193.0,Wikimedia pageviews API
+RB,2026-02,wiki_pageviews,331392.0,Wikimedia pageviews API
+RB,2026-03,wiki_pageviews,199499.0,Wikimedia pageviews API
+RB,2026-04,wiki_pageviews,164227.0,Wikimedia pageviews API
+RB,2026-05,wiki_pageviews,292666.0,Wikimedia pageviews API
+RB,2026-06,wiki_pageviews,282549.0,Wikimedia pageviews API
+RB,2026-07,wiki_pageviews,153851.0,Wikimedia pageviews API
+RB,2026-08,wiki_pageviews,96794.0,Wikimedia pageviews API
+RB,2026-09,wiki_pageviews,80409.0,Wikimedia pageviews API
+RB,2026-10,wiki_pageviews,78285.0,Wikimedia pageviews API
+RB,2026-11,wiki_pageviews,59826.0,Wikimedia pageviews API
+UKIP,2015-07,wiki_pageviews,31384.0,Wikimedia pageviews API
+UKIP,2015-08,wiki_pageviews,30602.0,Wikimedia pageviews API
+UKIP,2015-09,wiki_pageviews,40933.0,Wikimedia pageviews API
+UKIP,2015-10,wiki_pageviews,35568.0,Wikimedia pageviews API
+UKIP,2015-11,wiki_pageviews,36804.0,Wikimedia pageviews API
+UKIP,2015-12,wiki_pageviews,36467.0,Wikimedia pageviews API
+UKIP,2016-01,wiki_pageviews,38347.0,Wikimedia pageviews API
+UKIP,2016-02,wiki_pageviews,44480.0,Wikimedia pageviews API
+UKIP,2016-03,wiki_pageviews,40255.0,Wikimedia pageviews API
+UKIP,2016-04,wiki_pageviews,43566.0,Wikimedia pageviews API
+UKIP,2016-05,wiki_pageviews,63673.0,Wikimedia pageviews API
+UKIP,2016-06,wiki_pageviews,243244.0,Wikimedia pageviews API
+UKIP,2016-07,wiki_pageviews,97744.0,Wikimedia pageviews API
+UKIP,2016-08,wiki_pageviews,32998.0,Wikimedia pageviews API
+UKIP,2016-09,wiki_pageviews,46711.0,Wikimedia pageviews API
+UKIP,2016-10,wiki_pageviews,72970.0,Wikimedia pageviews API
+UKIP,2016-11,wiki_pageviews,80810.0,Wikimedia pageviews API
+UKIP,2016-12,wiki_pageviews,47975.0,Wikimedia pageviews API
+UKIP,2017-01,wiki_pageviews,48635.0,Wikimedia pageviews API
+UKIP,2017-02,wiki_pageviews,55271.0,Wikimedia pageviews API
+UKIP,2017-03,wiki_pageviews,54280.0,Wikimedia pageviews API
+UKIP,2017-04,wiki_pageviews,61230.0,Wikimedia pageviews API
+UKIP,2017-05,wiki_pageviews,87628.0,Wikimedia pageviews API
+UKIP,2017-06,wiki_pageviews,142344.0,Wikimedia pageviews API
+UKIP,2017-07,wiki_pageviews,26577.0,Wikimedia pageviews API
+UKIP,2017-08,wiki_pageviews,22811.0,Wikimedia pageviews API
+UKIP,2017-09,wiki_pageviews,38392.0,Wikimedia pageviews API
+UKIP,2017-10,wiki_pageviews,36557.0,Wikimedia pageviews API
+UKIP,2017-11,wiki_pageviews,30163.0,Wikimedia pageviews API
+UKIP,2017-12,wiki_pageviews,29815.0,Wikimedia pageviews API
+UKIP,2018-01,wiki_pageviews,63398.0,Wikimedia pageviews API
+UKIP,2018-02,wiki_pageviews,37445.0,Wikimedia pageviews API
+UKIP,2018-03,wiki_pageviews,36702.0,Wikimedia pageviews API
+UKIP,2018-04,wiki_pageviews,34993.0,Wikimedia pageviews API
+UKIP,2018-05,wiki_pageviews,44448.0,Wikimedia pageviews API
+UKIP,2018-06,wiki_pageviews,49400.0,Wikimedia pageviews API
+UKIP,2018-07,wiki_pageviews,50817.0,Wikimedia pageviews API
+UKIP,2018-08,wiki_pageviews,32769.0,Wikimedia pageviews API
+UKIP,2018-09,wiki_pageviews,42089.0,Wikimedia pageviews API
+UKIP,2018-10,wiki_pageviews,37066.0,Wikimedia pageviews API
+UKIP,2018-11,wiki_pageviews,44449.0,Wikimedia pageviews API
+UKIP,2018-12,wiki_pageviews,57439.0,Wikimedia pageviews API
+UKIP,2019-01,wiki_pageviews,56716.0,Wikimedia pageviews API
+UKIP,2019-02,wiki_pageviews,48764.0,Wikimedia pageviews API
+UKIP,2019-03,wiki_pageviews,69744.0,Wikimedia pageviews API
+UKIP,2019-04,wiki_pageviews,93492.0,Wikimedia pageviews API
+UKIP,2019-05,wiki_pageviews,136957.0,Wikimedia pageviews API
+UKIP,2019-06,wiki_pageviews,39516.0,Wikimedia pageviews API
+UKIP,2019-07,wiki_pageviews,38824.0,Wikimedia pageviews API
+UKIP,2019-08,wiki_pageviews,38222.0,Wikimedia pageviews API
+UKIP,2019-09,wiki_pageviews,44725.0,Wikimedia pageviews API
+UKIP,2019-10,wiki_pageviews,43184.0,Wikimedia pageviews API
+UKIP,2019-11,wiki_pageviews,72868.0,Wikimedia pageviews API
+UKIP,2019-12,wiki_pageviews,83632.0,Wikimedia pageviews API
+UKIP,2020-01,wiki_pageviews,31468.0,Wikimedia pageviews API
+UKIP,2020-02,wiki_pageviews,29268.0,Wikimedia pageviews API
+UKIP,2020-03,wiki_pageviews,21719.0,Wikimedia pageviews API
+UKIP,2020-04,wiki_pageviews,27077.0,Wikimedia pageviews API
+UKIP,2020-05,wiki_pageviews,28422.0,Wikimedia pageviews API
+UKIP,2020-06,wiki_pageviews,32750.0,Wikimedia pageviews API
+UKIP,2020-07,wiki_pageviews,25798.0,Wikimedia pageviews API
+UKIP,2020-08,wiki_pageviews,23831.0,Wikimedia pageviews API
+UKIP,2020-09,wiki_pageviews,27243.0,Wikimedia pageviews API
+UKIP,2020-10,wiki_pageviews,30596.0,Wikimedia pageviews API
+UKIP,2020-11,wiki_pageviews,42942.0,Wikimedia pageviews API
+UKIP,2020-12,wiki_pageviews,32833.0,Wikimedia pageviews API
+UKIP,2021-01,wiki_pageviews,40406.0,Wikimedia pageviews API
+UKIP,2021-02,wiki_pageviews,29622.0,Wikimedia pageviews API
+UKIP,2021-03,wiki_pageviews,39650.0,Wikimedia pageviews API
+UKIP,2021-04,wiki_pageviews,39840.0,Wikimedia pageviews API
+UKIP,2021-05,wiki_pageviews,49336.0,Wikimedia pageviews API
+UKIP,2021-06,wiki_pageviews,23665.0,Wikimedia pageviews API
+UKIP,2021-07,wiki_pageviews,25823.0,Wikimedia pageviews API
+UKIP,2021-08,wiki_pageviews,20759.0,Wikimedia pageviews API
+UKIP,2021-09,wiki_pageviews,22993.0,Wikimedia pageviews API
+UKIP,2021-10,wiki_pageviews,30174.0,Wikimedia pageviews API
+UKIP,2021-11,wiki_pageviews,26513.0,Wikimedia pageviews API
+UKIP,2021-12,wiki_pageviews,30980.0,Wikimedia pageviews API
+UKIP,2022-01,wiki_pageviews,28482.0,Wikimedia pageviews API
+UKIP,2022-02,wiki_pageviews,23525.0,Wikimedia pageviews API
+UKIP,2022-03,wiki_pageviews,23570.0,Wikimedia pageviews API
+UKIP,2022-04,wiki_pageviews,26043.0,Wikimedia pageviews API
+UKIP,2022-05,wiki_pageviews,32521.0,Wikimedia pageviews API
+UKIP,2022-06,wiki_pageviews,25626.0,Wikimedia pageviews API
+UKIP,2022-07,wiki_pageviews,31906.0,Wikimedia pageviews API
+UKIP,2022-08,wiki_pageviews,20499.0,Wikimedia pageviews API
+UKIP,2022-09,wiki_pageviews,27974.0,Wikimedia pageviews API
+UKIP,2022-10,wiki_pageviews,40508.0,Wikimedia pageviews API
+UKIP,2022-11,wiki_pageviews,27931.0,Wikimedia pageviews API
+UKIP,2022-12,wiki_pageviews,22325.0,Wikimedia pageviews API
+UKIP,2023-01,wiki_pageviews,22344.0,Wikimedia pageviews API
+UKIP,2023-02,wiki_pageviews,20230.0,Wikimedia pageviews API
+UKIP,2023-03,wiki_pageviews,23324.0,Wikimedia pageviews API
+UKIP,2023-04,wiki_pageviews,25058.0,Wikimedia pageviews API
+UKIP,2023-05,wiki_pageviews,40482.0,Wikimedia pageviews API
+UKIP,2023-06,wiki_pageviews,22261.0,Wikimedia pageviews API
+UKIP,2023-07,wiki_pageviews,31629.0,Wikimedia pageviews API
+UKIP,2023-08,wiki_pageviews,20247.0,Wikimedia pageviews API
+UKIP,2023-09,wiki_pageviews,21916.0,Wikimedia pageviews API
+UKIP,2023-10,wiki_pageviews,28481.0,Wikimedia pageviews API
+UKIP,2023-11,wiki_pageviews,41037.0,Wikimedia pageviews API
+UKIP,2023-12,wiki_pageviews,28555.0,Wikimedia pageviews API
+UKIP,2024-01,wiki_pageviews,29635.0,Wikimedia pageviews API
+UKIP,2024-02,wiki_pageviews,29024.0,Wikimedia pageviews API
+UKIP,2024-03,wiki_pageviews,35693.0,Wikimedia pageviews API
+UKIP,2024-04,wiki_pageviews,28170.0,Wikimedia pageviews API
+UKIP,2024-05,wiki_pageviews,54306.0,Wikimedia pageviews API
+UKIP,2024-06,wiki_pageviews,113378.0,Wikimedia pageviews API
+UKIP,2024-07,wiki_pageviews,129283.0,Wikimedia pageviews API
+UKIP,2024-08,wiki_pageviews,29777.0,Wikimedia pageviews API
+UKIP,2024-09,wiki_pageviews,21317.0,Wikimedia pageviews API
+UKIP,2024-10,wiki_pageviews,25525.0,Wikimedia pageviews API
+UKIP,2024-11,wiki_pageviews,28575.0,Wikimedia pageviews API
+UKIP,2024-12,wiki_pageviews,29666.0,Wikimedia pageviews API
+UKIP,2025-01,wiki_pageviews,36782.0,Wikimedia pageviews API
+UKIP,2025-02,wiki_pageviews,31255.0,Wikimedia pageviews API
+UKIP,2025-03,wiki_pageviews,36371.0,Wikimedia pageviews API
+UKIP,2025-04,wiki_pageviews,28885.0,Wikimedia pageviews API
+UKIP,2025-05,wiki_pageviews,49746.0,Wikimedia pageviews API
+UKIP,2025-06,wiki_pageviews,27674.0,Wikimedia pageviews API
+UKIP,2025-07,wiki_pageviews,29020.0,Wikimedia pageviews API
+UKIP,2025-08,wiki_pageviews,42736.0,Wikimedia pageviews API
+UKIP,2025-09,wiki_pageviews,51761.0,Wikimedia pageviews API
+UKIP,2025-10,wiki_pageviews,53461.0,Wikimedia pageviews API
+UKIP,2025-11,wiki_pageviews,35712.0,Wikimedia pageviews API
+UKIP,2025-12,wiki_pageviews,28644.0,Wikimedia pageviews API
+UKIP,2026-01,wiki_pageviews,61265.0,Wikimedia pageviews API
+UKIP,2026-02,wiki_pageviews,38828.0,Wikimedia pageviews API
+UKIP,2026-03,wiki_pageviews,31924.0,Wikimedia pageviews API
+UKIP,2026-04,wiki_pageviews,29261.0,Wikimedia pageviews API
+UKIP,2026-05,wiki_pageviews,78753.0,Wikimedia pageviews API
+UKIP,2026-06,wiki_pageviews,37342.0,Wikimedia pageviews API
+UKIP,2026-07,wiki_pageviews,47441.0,Wikimedia pageviews API
+UKIP,2026-08,wiki_pageviews,29432.0,Wikimedia pageviews API
+UKIP,2026-09,wiki_pageviews,23458.0,Wikimedia pageviews API
+UKIP,2026-10,wiki_pageviews,21217.0,Wikimedia pageviews API
+UKIP,2026-11,wiki_pageviews,17797.0,Wikimedia pageviews API
+BRX,2017-01,news_volume,178.1092,GDELT DOC 2.0
+BRX,2017-02,news_volume,105.3131,GDELT DOC 2.0
+BRX,2017-03,news_volume,265.6907,GDELT DOC 2.0
+BRX,2017-04,news_volume,410.4413,GDELT DOC 2.0
+BRX,2017-05,news_volume,164.4051,GDELT DOC 2.0
+BRX,2017-06,news_volume,266.2554,GDELT DOC 2.0
+BRX,2017-07,news_volume,63.2596,GDELT DOC 2.0
+BRX,2017-08,news_volume,370.2358,GDELT DOC 2.0
+BRX,2017-09,news_volume,115.0408,GDELT DOC 2.0
+BRX,2017-10,news_volume,74.0207,GDELT DOC 2.0
+BRX,2017-11,news_volume,29.3726,GDELT DOC 2.0
+BRX,2017-12,news_volume,504.5947,GDELT DOC 2.0
+BRX,2018-01,news_volume,75.7944,GDELT DOC 2.0
+BRX,2018-02,news_volume,536.2297,GDELT DOC 2.0
+BRX,2018-03,news_volume,45.9513,GDELT DOC 2.0
+BRX,2018-04,news_volume,50.3383,GDELT DOC 2.0
+BRX,2018-05,news_volume,434.8041,GDELT DOC 2.0
+BRX,2018-06,news_volume,41.4234,GDELT DOC 2.0
+BRX,2018-07,news_volume,551.2407,GDELT DOC 2.0
+BRX,2018-08,news_volume,134.3909,GDELT DOC 2.0
+BRX,2018-09,news_volume,1883.3836,GDELT DOC 2.0
+BRX,2018-10,news_volume,89.1787,GDELT DOC 2.0
+BRX,2018-11,news_volume,517.7203,GDELT DOC 2.0
+BRX,2018-12,news_volume,305.8141,GDELT DOC 2.0
+BRX,2019-01,news_volume,720.1243,GDELT DOC 2.0
+BRX,2019-02,news_volume,1994.122,GDELT DOC 2.0
+BRX,2019-03,news_volume,1791.8872,GDELT DOC 2.0
+BRX,2019-04,news_volume,12742.857,GDELT DOC 2.0
+BRX,2019-05,news_volume,37286.0309,GDELT DOC 2.0
+BRX,2019-06,news_volume,20451.2533,GDELT DOC 2.0
+BRX,2019-07,news_volume,12016.2315,GDELT DOC 2.0
+BRX,2019-08,news_volume,5944.6357,GDELT DOC 2.0
+BRX,2019-09,news_volume,13512.7459,GDELT DOC 2.0
+BRX,2019-10,news_volume,11186.2886,GDELT DOC 2.0
+BRX,2019-11,news_volume,39364.5116,GDELT DOC 2.0
+BRX,2019-12,news_volume,18352.0474,GDELT DOC 2.0
+BRX,2020-01,news_volume,5457.9693,GDELT DOC 2.0
+BRX,2020-02,news_volume,2439.41,GDELT DOC 2.0
+BRX,2020-03,news_volume,276.9988,GDELT DOC 2.0
+BRX,2020-04,news_volume,558.1225,GDELT DOC 2.0
+BRX,2020-05,news_volume,474.3987,GDELT DOC 2.0
+BRX,2020-06,news_volume,938.8798,GDELT DOC 2.0
+BRX,2020-07,news_volume,724.3952,GDELT DOC 2.0
+BRX,2020-08,news_volume,881.5717,GDELT DOC 2.0
+BRX,2020-09,news_volume,601.0716,GDELT DOC 2.0
+BRX,2020-10,news_volume,1260.0474,GDELT DOC 2.0
+BRX,2020-11,news_volume,1188.1642,GDELT DOC 2.0
+BRX,2020-12,news_volume,3798.9879,GDELT DOC 2.0
+BRX,2021-01,news_volume,1818.2798,GDELT DOC 2.0
+BRX,2021-02,news_volume,2061.7357,GDELT DOC 2.0
+BRX,2021-03,news_volume,1071.917,GDELT DOC 2.0
+BRX,2021-04,news_volume,821.0766,GDELT DOC 2.0
+BRX,2021-05,news_volume,3297.5572,GDELT DOC 2.0
+BRX,2021-06,news_volume,1231.6511,GDELT DOC 2.0
+BRX,2021-07,news_volume,236.8589,GDELT DOC 2.0
+BRX,2021-08,news_volume,190.6871,GDELT DOC 2.0
+BRX,2021-09,news_volume,133.0068,GDELT DOC 2.0
+BRX,2021-10,news_volume,152.0955,GDELT DOC 2.0
+BRX,2021-11,news_volume,283.4297,GDELT DOC 2.0
+BRX,2021-12,news_volume,1031.9233,GDELT DOC 2.0
+BRX,2022-01,news_volume,103.8917,GDELT DOC 2.0
+BRX,2022-02,news_volume,135.4528,GDELT DOC 2.0
+BRX,2022-03,news_volume,451.369,GDELT DOC 2.0
+BRX,2022-04,news_volume,962.8511,GDELT DOC 2.0
+BRX,2022-05,news_volume,177.7769,GDELT DOC 2.0
+BRX,2022-06,news_volume,205.4049,GDELT DOC 2.0
+BRX,2022-07,news_volume,1234.4184,GDELT DOC 2.0
+BRX,2022-08,news_volume,39.5464,GDELT DOC 2.0
+BRX,2022-09,news_volume,306.0941,GDELT DOC 2.0
+BRX,2022-10,news_volume,827.6151,GDELT DOC 2.0
+BRX,2022-11,news_volume,169.7427,GDELT DOC 2.0
+BRX,2022-12,news_volume,2443.2037,GDELT DOC 2.0
+RB,2025-01,news_volume,11.9199,GDELT DOC 2.0
+RB,2025-02,news_volume,0.0,GDELT DOC 2.0
+RB,2025-03,news_volume,6.4411,GDELT DOC 2.0
+RB,2025-04,news_volume,0.0,GDELT DOC 2.0
+RB,2025-05,news_volume,5.1914,GDELT DOC 2.0
+RB,2025-06,news_volume,44.625,GDELT DOC 2.0
+RB,2025-07,news_volume,72.7664,GDELT DOC 2.0
+RB,2025-08,news_volume,19.5671,GDELT DOC 2.0
+RB,2025-09,news_volume,22.9175,GDELT DOC 2.0
+RB,2025-10,news_volume,562.4269,GDELT DOC 2.0
+RB,2025-11,news_volume,29.5458,GDELT DOC 2.0
+RB,2025-12,news_volume,5.0034,GDELT DOC 2.0
+RB,2026-01,news_volume,33.2097,GDELT DOC 2.0
+RB,2026-02,news_volume,305.7934,GDELT DOC 2.0
+RB,2026-03,news_volume,299.2463,GDELT DOC 2.0
+RB,2026-04,news_volume,492.2198,GDELT DOC 2.0
+RB,2026-05,news_volume,1116.2987,GDELT DOC 2.0
+RB,2026-06,news_volume,6270.9374,GDELT DOC 2.0
+RB,2026-07,news_volume,4730.4657,GDELT DOC 2.0
+RB,2026-08,news_volume,850.7647,GDELT DOC 2.0
+RB,2026-09,news_volume,634.287,GDELT DOC 2.0
+RB,2026-10,news_volume,350.3625,GDELT DOC 2.0
+RB,2026-11,news_volume,291.3683,GDELT DOC 2.0
+RB,2026-12,news_volume,153.2434,GDELT DOC 2.0
+REF,2020-01,news_volume,4.5236,GDELT DOC 2.0
+REF,2020-02,news_volume,3.7778,GDELT DOC 2.0
+REF,2020-03,news_volume,1.8135,GDELT DOC 2.0
+REF,2020-04,news_volume,4.4728,GDELT DOC 2.0
+REF,2020-05,news_volume,2.0948,GDELT DOC 2.0
+REF,2020-06,news_volume,4.3344,GDELT DOC 2.0
+REF,2020-07,news_volume,2.1182,GDELT DOC 2.0
+REF,2020-08,news_volume,8.2194,GDELT DOC 2.0
+REF,2020-09,news_volume,0.0,GDELT DOC 2.0
+REF,2020-10,news_volume,0.0,GDELT DOC 2.0
+REF,2020-11,news_volume,0.0,GDELT DOC 2.0
+REF,2020-12,news_volume,0.0,GDELT DOC 2.0
+REF,2021-01,news_volume,0.0,GDELT DOC 2.0
+REF,2021-02,news_volume,3.9509,GDELT DOC 2.0
+REF,2021-03,news_volume,0.0,GDELT DOC 2.0
+REF,2021-04,news_volume,0.0,GDELT DOC 2.0
+REF,2021-05,news_volume,4.458,GDELT DOC 2.0
+REF,2021-06,news_volume,0.0,GDELT DOC 2.0
+REF,2021-07,news_volume,0.0,GDELT DOC 2.0
+REF,2021-08,news_volume,0.0,GDELT DOC 2.0
+REF,2021-09,news_volume,5.5936,GDELT DOC 2.0
+REF,2021-10,news_volume,0.0,GDELT DOC 2.0
+REF,2021-11,news_volume,2.8548,GDELT DOC 2.0
+REF,2021-12,news_volume,0.0,GDELT DOC 2.0
+REF,2022-01,news_volume,2.9139,GDELT DOC 2.0
+REF,2022-02,news_volume,0.0,GDELT DOC 2.0
+REF,2022-03,news_volume,0.0,GDELT DOC 2.0
+REF,2022-04,news_volume,4.8178,GDELT DOC 2.0
+REF,2022-05,news_volume,0.0,GDELT DOC 2.0
+REF,2022-06,news_volume,0.0,GDELT DOC 2.0
+REF,2022-07,news_volume,2.9679,GDELT DOC 2.0
+REF,2022-08,news_volume,0.0,GDELT DOC 2.0
+REF,2022-09,news_volume,0.0,GDELT DOC 2.0
+REF,2022-10,news_volume,0.0,GDELT DOC 2.0
+REF,2022-11,news_volume,0.0,GDELT DOC 2.0
+REF,2022-12,news_volume,6.5624,GDELT DOC 2.0
+REF,2023-01,news_volume,0.0,GDELT DOC 2.0
+REF,2023-02,news_volume,3.272,GDELT DOC 2.0
+REF,2023-03,news_volume,15.04,GDELT DOC 2.0
+REF,2023-04,news_volume,0.0,GDELT DOC 2.0
+REF,2023-05,news_volume,0.0,GDELT DOC 2.0
+REF,2023-06,news_volume,5.2279,GDELT DOC 2.0
+REF,2023-07,news_volume,0.0,GDELT DOC 2.0
+REF,2023-08,news_volume,0.0,GDELT DOC 2.0
+REF,2023-09,news_volume,0.0,GDELT DOC 2.0
+REF,2023-10,news_volume,0.0,GDELT DOC 2.0
+REF,2023-11,news_volume,0.0,GDELT DOC 2.0
+REF,2023-12,news_volume,0.0,GDELT DOC 2.0
+REF,2024-01,news_volume,0.0,GDELT DOC 2.0
+REF,2024-02,news_volume,0.0,GDELT DOC 2.0
+REF,2024-03,news_volume,6.0408,GDELT DOC 2.0
+REF,2024-04,news_volume,0.0,GDELT DOC 2.0
+REF,2024-05,news_volume,0.0,GDELT DOC 2.0
+REF,2024-06,news_volume,16.1813,GDELT DOC 2.0
+REF,2024-07,news_volume,19.8754,GDELT DOC 2.0
+REF,2024-08,news_volume,0.0,GDELT DOC 2.0
+REF,2024-09,news_volume,17.5321,GDELT DOC 2.0
+REF,2024-10,news_volume,0.0,GDELT DOC 2.0
+REF,2024-11,news_volume,0.0,GDELT DOC 2.0
+REF,2024-12,news_volume,0.0,GDELT DOC 2.0
+REF,2025-01,news_volume,5.813,GDELT DOC 2.0
+REF,2025-02,news_volume,0.0,GDELT DOC 2.0
+REF,2025-03,news_volume,0.0,GDELT DOC 2.0
+REF,2025-04,news_volume,0.0,GDELT DOC 2.0
+REF,2025-05,news_volume,5.4687,GDELT DOC 2.0
+REF,2025-06,news_volume,0.0,GDELT DOC 2.0
+REF,2025-07,news_volume,0.0,GDELT DOC 2.0
+REF,2025-08,news_volume,0.0,GDELT DOC 2.0
+REF,2025-09,news_volume,11.5925,GDELT DOC 2.0
+REF,2025-10,news_volume,0.0,GDELT DOC 2.0
+REF,2025-11,news_volume,6.2642,GDELT DOC 2.0
+REF,2025-12,news_volume,0.0,GDELT DOC 2.0
+REF,2026-01,news_volume,41.9308,GDELT DOC 2.0
+REF,2026-02,news_volume,24.1322,GDELT DOC 2.0
+REF,2026-03,news_volume,11.3957,GDELT DOC 2.0
+REF,2026-04,news_volume,22.0766,GDELT DOC 2.0
+REF,2026-05,news_volume,14.9629,GDELT DOC 2.0
+REF,2026-06,news_volume,43.5983,GDELT DOC 2.0
+REF,2026-07,news_volume,100.7366,GDELT DOC 2.0
+REF,2026-08,news_volume,0.0,GDELT DOC 2.0
+REF,2026-09,news_volume,0.0,GDELT DOC 2.0
+REF,2026-10,news_volume,0.0,GDELT DOC 2.0
+REF,2026-11,news_volume,0.0,GDELT DOC 2.0
+REF,2026-12,news_volume,0.0,GDELT DOC 2.0
+REFP,2020-01,news_volume,25.0761,GDELT DOC 2.0
+REFP,2020-02,news_volume,66.8983,GDELT DOC 2.0
+REFP,2020-03,news_volume,14.4259,GDELT DOC 2.0
+REFP,2020-04,news_volume,9.6782,GDELT DOC 2.0
+REFP,2020-05,news_volume,11.4286,GDELT DOC 2.0
+REFP,2020-06,news_volume,31.7607,GDELT DOC 2.0
+REFP,2020-07,news_volume,233.1817,GDELT DOC 2.0
+REFP,2020-08,news_volume,10.1795,GDELT DOC 2.0
+REFP,2020-09,news_volume,17.8335,GDELT DOC 2.0
+REFP,2020-10,news_volume,29.122,GDELT DOC 2.0
+REFP,2020-11,news_volume,191.2111,GDELT DOC 2.0
+REFP,2020-12,news_volume,40.8451,GDELT DOC 2.0
+REFP,2021-01,news_volume,672.7716,GDELT DOC 2.0
+REFP,2021-02,news_volume,52.9469,GDELT DOC 2.0
+REFP,2021-03,news_volume,170.2788,GDELT DOC 2.0
+REFP,2021-04,news_volume,47.1745,GDELT DOC 2.0
+REFP,2021-05,news_volume,746.0536,GDELT DOC 2.0
+REFP,2021-06,news_volume,28.8359,GDELT DOC 2.0
+REFP,2021-07,news_volume,29.5091,GDELT DOC 2.0
+REFP,2021-08,news_volume,22.351,GDELT DOC 2.0
+REFP,2021-09,news_volume,52.5348,GDELT DOC 2.0
+REFP,2021-10,news_volume,48.8032,GDELT DOC 2.0
+REFP,2021-11,news_volume,43.2296,GDELT DOC 2.0
+REFP,2021-12,news_volume,936.8169,GDELT DOC 2.0
+REFP,2022-01,news_volume,21.3816,GDELT DOC 2.0
+REFP,2022-02,news_volume,42.8215,GDELT DOC 2.0
+REFP,2022-03,news_volume,20.8957,GDELT DOC 2.0
+REFP,2022-04,news_volume,36.2032,GDELT DOC 2.0
+REFP,2022-05,news_volume,62.7815,GDELT DOC 2.0
+REFP,2022-06,news_volume,47.9933,GDELT DOC 2.0
+REFP,2022-07,news_volume,328.848,GDELT DOC 2.0
+REFP,2022-08,news_volume,34.9678,GDELT DOC 2.0
+REFP,2022-09,news_volume,26.7158,GDELT DOC 2.0
+REFP,2022-10,news_volume,37.5841,GDELT DOC 2.0
+REFP,2022-11,news_volume,72.8182,GDELT DOC 2.0
+REFP,2022-12,news_volume,48.0354,GDELT DOC 2.0
+REFP,2023-01,news_volume,76.1729,GDELT DOC 2.0
+REFP,2023-02,news_volume,30.9534,GDELT DOC 2.0
+REFP,2023-03,news_volume,1428.9386,GDELT DOC 2.0
+REFP,2023-04,news_volume,788.5947,GDELT DOC 2.0
+REFP,2023-05,news_volume,618.0802,GDELT DOC 2.0
+REFP,2023-06,news_volume,70.9426,GDELT DOC 2.0
+REFP,2023-07,news_volume,56.9567,GDELT DOC 2.0
+REFP,2023-08,news_volume,62.6529,GDELT DOC 2.0
+REFP,2023-09,news_volume,10.4933,GDELT DOC 2.0
+REFP,2023-10,news_volume,445.9491,GDELT DOC 2.0
+REFP,2023-11,news_volume,942.4223,GDELT DOC 2.0
+REFP,2023-12,news_volume,165.0701,GDELT DOC 2.0
+REFP,2024-01,news_volume,559.7996,GDELT DOC 2.0
+REFP,2024-02,news_volume,5174.3125,GDELT DOC 2.0
+REFP,2024-03,news_volume,838.8887,GDELT DOC 2.0
+REFP,2024-04,news_volume,734.1742,GDELT DOC 2.0
+REFP,2024-05,news_volume,1963.2048,GDELT DOC 2.0
+REFP,2024-06,news_volume,8154.115,GDELT DOC 2.0
+REFP,2024-07,news_volume,4142.9257,GDELT DOC 2.0
+REFP,2024-08,news_volume,261.3179,GDELT DOC 2.0
+REFP,2024-09,news_volume,344.5682,GDELT DOC 2.0
+REFP,2024-10,news_volume,321.2303,GDELT DOC 2.0
+REFP,2024-11,news_volume,699.9497,GDELT DOC 2.0
+REFP,2024-12,news_volume,1488.5227,GDELT DOC 2.0
+REFP,2025-01,news_volume,2405.7334,GDELT DOC 2.0
+REFP,2025-02,news_volume,861.6363,GDELT DOC 2.0
+REFP,2025-03,news_volume,459.1742,GDELT DOC 2.0
+REFP,2025-04,news_volume,878.5424,GDELT DOC 2.0
+REFP,2025-05,news_volume,968.034,GDELT DOC 2.0
+REFP,2025-06,news_volume,2138.1431,GDELT DOC 2.0
+REFP,2025-07,news_volume,730.8992,GDELT DOC 2.0
+REFP,2025-08,news_volume,1284.5047,GDELT DOC 2.0
+REFP,2025-09,news_volume,3998.339,GDELT DOC 2.0
+REFP,2025-10,news_volume,702.3943,GDELT DOC 2.0
+REFP,2025-11,news_volume,1203.4911,GDELT DOC 2.0
+REFP,2025-12,news_volume,2707.3877,GDELT DOC 2.0
+REFP,2026-01,news_volume,2656.9508,GDELT DOC 2.0
+REFP,2026-02,news_volume,1128.8913,GDELT DOC 2.0
+REFP,2026-03,news_volume,1101.1284,GDELT DOC 2.0
+REFP,2026-04,news_volume,1538.8012,GDELT DOC 2.0
+REFP,2026-05,news_volume,734.8821,GDELT DOC 2.0
+REFP,2026-06,news_volume,816.488,GDELT DOC 2.0
+REFP,2026-07,news_volume,640.5968,GDELT DOC 2.0
+REFP,2026-08,news_volume,278.4255,GDELT DOC 2.0
+REFP,2026-09,news_volume,3351.0198,GDELT DOC 2.0
+REFP,2026-10,news_volume,2226.1056,GDELT DOC 2.0
+REFP,2026-11,news_volume,66.1142,GDELT DOC 2.0
+REFP,2026-12,news_volume,547.7551,GDELT DOC 2.0
+UKIP,2017-01,news_volume,8698.9552,GDELT DOC 2.0
+UKIP,2017-02,news_volume,12549.1338,GDELT DOC 2.0
+UKIP,2017-03,news_volume,8150.2529,GDELT DOC 2.0
+UKIP,2017-04,news_volume,10031.1779,GDELT DOC 2.0
+UKIP,2017-05,news_volume,22127.8478,GDELT DOC 2.0
+UKIP,2017-06,news_volume,12608.0391,GDELT DOC 2.0
+UKIP,2017-07,news_volume,2048.841,GDELT DOC 2.0
+UKIP,2017-08,news_volume,2232.2333,GDELT DOC 2.0
+UKIP,2017-09,news_volume,3742.1169,GDELT DOC 2.0
+UKIP,2017-10,news_volume,1919.1196,GDELT DOC 2.0
+UKIP,2017-11,news_volume,1759.2507,GDELT DOC 2.0
+UKIP,2017-12,news_volume,4510.4291,GDELT DOC 2.0
+UKIP,2018-01,news_volume,7918.4603,GDELT DOC 2.0
+UKIP,2018-02,news_volume,4724.9336,GDELT DOC 2.0
+UKIP,2018-03,news_volume,1934.2792,GDELT DOC 2.0
+UKIP,2018-04,news_volume,2200.6277,GDELT DOC 2.0
+UKIP,2018-05,news_volume,4452.7737,GDELT DOC 2.0
+UKIP,2018-06,news_volume,2730.3978,GDELT DOC 2.0
+UKIP,2018-07,news_volume,3056.2787,GDELT DOC 2.0
+UKIP,2018-08,news_volume,3561.6626,GDELT DOC 2.0
+UKIP,2018-09,news_volume,5381.4953,GDELT DOC 2.0
+UKIP,2018-10,news_volume,3619.1924,GDELT DOC 2.0
+UKIP,2018-11,news_volume,3397.4346,GDELT DOC 2.0
+UKIP,2018-12,news_volume,4960.4697,GDELT DOC 2.0
+UKIP,2019-01,news_volume,2665.0089,GDELT DOC 2.0
+UKIP,2019-02,news_volume,4127.3424,GDELT DOC 2.0
+UKIP,2019-03,news_volume,7363.2737,GDELT DOC 2.0
+UKIP,2019-04,news_volume,8687.7179,GDELT DOC 2.0
+UKIP,2019-05,news_volume,15101.1511,GDELT DOC 2.0
+UKIP,2019-06,news_volume,2313.8189,GDELT DOC 2.0
+UKIP,2019-07,news_volume,1321.4233,GDELT DOC 2.0
+UKIP,2019-08,news_volume,1823.4205,GDELT DOC 2.0
+UKIP,2019-09,news_volume,2756.8042,GDELT DOC 2.0
+UKIP,2019-10,news_volume,1079.8612,GDELT DOC 2.0
+UKIP,2019-11,news_volume,4600.8338,GDELT DOC 2.0
+UKIP,2019-12,news_volume,3139.9836,GDELT DOC 2.0
+UKIP,2020-01,news_volume,1068.1173,GDELT DOC 2.0
+UKIP,2020-02,news_volume,715.0836,GDELT DOC 2.0
+UKIP,2020-03,news_volume,219.4779,GDELT DOC 2.0
+UKIP,2020-04,news_volume,249.9406,GDELT DOC 2.0
+UKIP,2020-05,news_volume,283.9107,GDELT DOC 2.0
+UKIP,2020-06,news_volume,476.2813,GDELT DOC 2.0
+UKIP,2020-07,news_volume,275.982,GDELT DOC 2.0
+UKIP,2020-08,news_volume,352.8718,GDELT DOC 2.0
+UKIP,2020-09,news_volume,681.5749,GDELT DOC 2.0
+UKIP,2020-10,news_volume,551.8527,GDELT DOC 2.0
+UKIP,2020-11,news_volume,510.7708,GDELT DOC 2.0
+UKIP,2020-12,news_volume,2079.401,GDELT DOC 2.0
+UKIP,2021-01,news_volume,1665.2581,GDELT DOC 2.0
+UKIP,2021-02,news_volume,252.1529,GDELT DOC 2.0
+UKIP,2021-03,news_volume,692.9136,GDELT DOC 2.0
+UKIP,2021-04,news_volume,1240.8932,GDELT DOC 2.0
+UKIP,2021-05,news_volume,1976.4968,GDELT DOC 2.0
+UKIP,2021-06,news_volume,684.5215,GDELT DOC 2.0
+UKIP,2021-07,news_volume,778.3657,GDELT DOC 2.0
+UKIP,2021-08,news_volume,530.3108,GDELT DOC 2.0
+UKIP,2021-09,news_volume,453.901,GDELT DOC 2.0
+UKIP,2021-10,news_volume,453.4139,GDELT DOC 2.0
+UKIP,2021-11,news_volume,371.2607,GDELT DOC 2.0
+UKIP,2021-12,news_volume,1003.6627,GDELT DOC 2.0
+UKIP,2022-01,news_volume,357.5188,GDELT DOC 2.0
+UKIP,2022-02,news_volume,639.4611,GDELT DOC 2.0
+UKIP,2022-03,news_volume,398.8156,GDELT DOC 2.0
+UKIP,2022-04,news_volume,251.9757,GDELT DOC 2.0
+UKIP,2022-05,news_volume,413.61,GDELT DOC 2.0
+UKIP,2022-06,news_volume,467.6203,GDELT DOC 2.0
+UKIP,2022-07,news_volume,166.9267,GDELT DOC 2.0
+UKIP,2022-08,news_volume,208.7872,GDELT DOC 2.0
+UKIP,2022-09,news_volume,176.6838,GDELT DOC 2.0
+UKIP,2022-10,news_volume,519.1973,GDELT DOC 2.0
+UKIP,2022-11,news_volume,482.2375,GDELT DOC 2.0
+UKIP,2022-12,news_volume,842.6045,GDELT DOC 2.0
+UKIP,2023-01,news_volume,1661.5115,GDELT DOC 2.0
+UKIP,2023-02,news_volume,232.2113,GDELT DOC 2.0
+UKIP,2023-03,news_volume,438.3124,GDELT DOC 2.0
+UKIP,2023-04,news_volume,231.2073,GDELT DOC 2.0
+UKIP,2023-05,news_volume,773.4763,GDELT DOC 2.0
+UKIP,2023-06,news_volume,923.4163,GDELT DOC 2.0
+UKIP,2023-07,news_volume,6389.94,GDELT DOC 2.0
+UKIP,2023-08,news_volume,838.9899,GDELT DOC 2.0
+UKIP,2023-09,news_volume,1386.1631,GDELT DOC 2.0
+UKIP,2023-10,news_volume,2499.2339,GDELT DOC 2.0
+UKIP,2023-11,news_volume,6974.328,GDELT DOC 2.0
+UKIP,2023-12,news_volume,3506.5696,GDELT DOC 2.0
+UKIP,2024-01,news_volume,660.1483,GDELT DOC 2.0
+UKIP,2024-02,news_volume,2903.4541,GDELT DOC 2.0
+UKIP,2024-03,news_volume,789.4874,GDELT DOC 2.0
+UKIP,2024-04,news_volume,412.1449,GDELT DOC 2.0
+UKIP,2024-05,news_volume,2050.4443,GDELT DOC 2.0
+UKIP,2024-06,news_volume,5194.9968,GDELT DOC 2.0
+UKIP,2024-07,news_volume,653.4849,GDELT DOC 2.0
+UKIP,2024-08,news_volume,159.5852,GDELT DOC 2.0
+UKIP,2024-09,news_volume,616.9969,GDELT DOC 2.0
+UKIP,2024-10,news_volume,593.5772,GDELT DOC 2.0
+UKIP,2024-11,news_volume,434.3278,GDELT DOC 2.0
+UKIP,2024-12,news_volume,317.8399,GDELT DOC 2.0
+ALL,2016-05,council_by_elections_held,50,Democracy Club
+UKIP,2016-05,candidates,74.0,Democracy Club
+BRX_REF,2016-05,candidates,0.0,Democracy Club
+RB,2016-05,candidates,0.0,Democracy Club
+ALL,2017-05,council_by_elections_held,106,Democracy Club
+UKIP,2017-05,candidates,40.566,Democracy Club
+BRX_REF,2017-05,candidates,0.0,Democracy Club
+RB,2017-05,candidates,0.0,Democracy Club
+ALL,2017-06,council_by_elections_held,10,Democracy Club
+UKIP,2017-06,candidates,50.0,Democracy Club
+BRX_REF,2017-06,candidates,0.0,Democracy Club
+RB,2017-06,candidates,0.0,Democracy Club
+ALL,2017-07,council_by_elections_held,1,Democracy Club
+UKIP,2017-07,candidates,100.0,Democracy Club
+BRX_REF,2017-07,candidates,0.0,Democracy Club
+RB,2017-07,candidates,0.0,Democracy Club
+ALL,2017-08,council_by_elections_held,10,Democracy Club
+UKIP,2017-08,candidates,50.0,Democracy Club
+BRX_REF,2017-08,candidates,0.0,Democracy Club
+RB,2017-08,candidates,0.0,Democracy Club
+ALL,2017-09,council_by_elections_held,34,Democracy Club
+UKIP,2017-09,candidates,38.2353,Democracy Club
+BRX_REF,2017-09,candidates,0.0,Democracy Club
+RB,2017-09,candidates,0.0,Democracy Club
+ALL,2017-10,council_by_elections_held,31,Democracy Club
+UKIP,2017-10,candidates,48.3871,Democracy Club
+BRX_REF,2017-10,candidates,0.0,Democracy Club
+RB,2017-10,candidates,0.0,Democracy Club
+ALL,2017-11,council_by_elections_held,36,Democracy Club
+UKIP,2017-11,candidates,25.0,Democracy Club
+BRX_REF,2017-11,candidates,0.0,Democracy Club
+RB,2017-11,candidates,0.0,Democracy Club
+ALL,2017-12,council_by_elections_held,13,Democracy Club
+UKIP,2017-12,candidates,15.3846,Democracy Club
+BRX_REF,2017-12,candidates,0.0,Democracy Club
+RB,2017-12,candidates,0.0,Democracy Club
+ALL,2018-01,council_by_elections_held,10,Democracy Club
+UKIP,2018-01,candidates,40.0,Democracy Club
+BRX_REF,2018-01,candidates,0.0,Democracy Club
+RB,2018-01,candidates,0.0,Democracy Club
+ALL,2018-02,council_by_elections_held,34,Democracy Club
+UKIP,2018-02,candidates,20.5882,Democracy Club
+BRX_REF,2018-02,candidates,0.0,Democracy Club
+RB,2018-02,candidates,0.0,Democracy Club
+ALL,2018-03,council_by_elections_held,25,Democracy Club
+UKIP,2018-03,candidates,20.0,Democracy Club
+BRX_REF,2018-03,candidates,0.0,Democracy Club
+RB,2018-03,candidates,0.0,Democracy Club
+ALL,2018-04,council_by_elections_held,10,Democracy Club
+UKIP,2018-04,candidates,20.0,Democracy Club
+BRX_REF,2018-04,candidates,0.0,Democracy Club
+RB,2018-04,candidates,0.0,Democracy Club
+ALL,2018-05,council_by_elections_held,23,Democracy Club
+UKIP,2018-05,candidates,8.6957,Democracy Club
+BRX_REF,2018-05,candidates,0.0,Democracy Club
+RB,2018-05,candidates,0.0,Democracy Club
+ALL,2018-06,council_by_elections_held,18,Democracy Club
+UKIP,2018-06,candidates,22.2222,Democracy Club
+BRX_REF,2018-06,candidates,0.0,Democracy Club
+RB,2018-06,candidates,0.0,Democracy Club
+ALL,2018-07,council_by_elections_held,30,Democracy Club
+UKIP,2018-07,candidates,23.3333,Democracy Club
+BRX_REF,2018-07,candidates,0.0,Democracy Club
+RB,2018-07,candidates,0.0,Democracy Club
+ALL,2018-08,council_by_elections_held,15,Democracy Club
+UKIP,2018-08,candidates,20.0,Democracy Club
+BRX_REF,2018-08,candidates,0.0,Democracy Club
+RB,2018-08,candidates,0.0,Democracy Club
+ALL,2018-09,council_by_elections_held,19,Democracy Club
+UKIP,2018-09,candidates,26.3158,Democracy Club
+BRX_REF,2018-09,candidates,0.0,Democracy Club
+RB,2018-09,candidates,0.0,Democracy Club
+ALL,2018-10,council_by_elections_held,22,Democracy Club
+UKIP,2018-10,candidates,31.8182,Democracy Club
+BRX_REF,2018-10,candidates,0.0,Democracy Club
+RB,2018-10,candidates,0.0,Democracy Club
+ALL,2018-11,council_by_elections_held,22,Democracy Club
+UKIP,2018-11,candidates,22.7273,Democracy Club
+BRX_REF,2018-11,candidates,0.0,Democracy Club
+RB,2018-11,candidates,0.0,Democracy Club
+ALL,2018-12,council_by_elections_held,13,Democracy Club
+UKIP,2018-12,candidates,38.4615,Democracy Club
+BRX_REF,2018-12,candidates,0.0,Democracy Club
+RB,2018-12,candidates,0.0,Democracy Club
+ALL,2019-01,council_by_elections_held,4,Democracy Club
+UKIP,2019-01,candidates,75.0,Democracy Club
+BRX_REF,2019-01,candidates,0.0,Democracy Club
+RB,2019-01,candidates,0.0,Democracy Club
+ALL,2019-02,council_by_elections_held,10,Democracy Club
+UKIP,2019-02,candidates,30.0,Democracy Club
+BRX_REF,2019-02,candidates,0.0,Democracy Club
+RB,2019-02,candidates,0.0,Democracy Club
+ALL,2019-03,council_by_elections_held,12,Democracy Club
+UKIP,2019-03,candidates,50.0,Democracy Club
+BRX_REF,2019-03,candidates,0.0,Democracy Club
+RB,2019-03,candidates,0.0,Democracy Club
+ALL,2019-04,council_by_elections_held,8,Democracy Club
+UKIP,2019-04,candidates,37.5,Democracy Club
+BRX_REF,2019-04,candidates,0.0,Democracy Club
+RB,2019-04,candidates,0.0,Democracy Club
+ALL,2019-05,council_by_elections_held,21,Democracy Club
+UKIP,2019-05,candidates,33.3333,Democracy Club
+BRX_REF,2019-05,candidates,0.0,Democracy Club
+RB,2019-05,candidates,0.0,Democracy Club
+ALL,2019-06,council_by_elections_held,7,Democracy Club
+UKIP,2019-06,candidates,57.1429,Democracy Club
+BRX_REF,2019-06,candidates,0.0,Democracy Club
+RB,2019-06,candidates,0.0,Democracy Club
+ALL,2019-07,council_by_elections_held,17,Democracy Club
+UKIP,2019-07,candidates,29.4118,Democracy Club
+BRX_REF,2019-07,candidates,11.7647,Democracy Club
+RB,2019-07,candidates,0.0,Democracy Club
+ALL,2019-08,council_by_elections_held,9,Democracy Club
+UKIP,2019-08,candidates,22.2222,Democracy Club
+BRX_REF,2019-08,candidates,11.1111,Democracy Club
+RB,2019-08,candidates,0.0,Democracy Club
+ALL,2019-09,council_by_elections_held,19,Democracy Club
+UKIP,2019-09,candidates,0.0,Democracy Club
+BRX_REF,2019-09,candidates,5.2632,Democracy Club
+RB,2019-09,candidates,0.0,Democracy Club
+ALL,2019-10,council_by_elections_held,24,Democracy Club
+UKIP,2019-10,candidates,8.3333,Democracy Club
+BRX_REF,2019-10,candidates,4.1667,Democracy Club
+RB,2019-10,candidates,0.0,Democracy Club
+ALL,2019-11,council_by_elections_held,24,Democracy Club
+UKIP,2019-11,candidates,4.1667,Democracy Club
+BRX_REF,2019-11,candidates,4.1667,Democracy Club
+RB,2019-11,candidates,0.0,Democracy Club
+ALL,2019-12,council_by_elections_held,39,Democracy Club
+UKIP,2019-12,candidates,0.0,Democracy Club
+BRX_REF,2019-12,candidates,0.0,Democracy Club
+RB,2019-12,candidates,0.0,Democracy Club
+ALL,2020-01,council_by_elections_held,7,Democracy Club
+UKIP,2020-01,candidates,0.0,Democracy Club
+BRX_REF,2020-01,candidates,0.0,Democracy Club
+RB,2020-01,candidates,0.0,Democracy Club
+ALL,2020-02,council_by_elections_held,15,Democracy Club
+UKIP,2020-02,candidates,6.6667,Democracy Club
+BRX_REF,2020-02,candidates,0.0,Democracy Club
+RB,2020-02,candidates,0.0,Democracy Club
+ALL,2020-03,council_by_elections_held,6,Democracy Club
+UKIP,2020-03,candidates,0.0,Democracy Club
+BRX_REF,2020-03,candidates,0.0,Democracy Club
+RB,2020-03,candidates,0.0,Democracy Club
+ALL,2020-10,council_by_elections_held,3,Democracy Club
+UKIP,2020-10,candidates,0.0,Democracy Club
+BRX_REF,2020-10,candidates,0.0,Democracy Club
+RB,2020-10,candidates,0.0,Democracy Club
+ALL,2020-11,council_by_elections_held,5,Democracy Club
+UKIP,2020-11,candidates,20.0,Democracy Club
+BRX_REF,2020-11,candidates,0.0,Democracy Club
+RB,2020-11,candidates,0.0,Democracy Club
+ALL,2021-03,council_by_elections_held,15,Democracy Club
+UKIP,2021-03,candidates,33.3333,Democracy Club
+BRX_REF,2021-03,candidates,0.0,Democracy Club
+RB,2021-03,candidates,0.0,Democracy Club
+ALL,2021-04,council_by_elections_held,4,Democracy Club
+UKIP,2021-04,candidates,0.0,Democracy Club
+BRX_REF,2021-04,candidates,0.0,Democracy Club
+RB,2021-04,candidates,0.0,Democracy Club
+ALL,2021-05,council_by_elections_held,263,Democracy Club
+UKIP,2021-05,candidates,3.0418,Democracy Club
+BRX_REF,2021-05,candidates,4.1825,Democracy Club
+RB,2021-05,candidates,0.0,Democracy Club
+ALL,2021-06,council_by_elections_held,12,Democracy Club
+UKIP,2021-06,candidates,0.0,Democracy Club
+BRX_REF,2021-06,candidates,8.3333,Democracy Club
+RB,2021-06,candidates,0.0,Democracy Club
+ALL,2021-07,council_by_elections_held,27,Democracy Club
+UKIP,2021-07,candidates,7.4074,Democracy Club
+BRX_REF,2021-07,candidates,14.8148,Democracy Club
+RB,2021-07,candidates,0.0,Democracy Club
+ALL,2021-08,council_by_elections_held,18,Democracy Club
+UKIP,2021-08,candidates,0.0,Democracy Club
+BRX_REF,2021-08,candidates,0.0,Democracy Club
+RB,2021-08,candidates,0.0,Democracy Club
+ALL,2021-09,council_by_elections_held,27,Democracy Club
+UKIP,2021-09,candidates,0.0,Democracy Club
+BRX_REF,2021-09,candidates,0.0,Democracy Club
+RB,2021-09,candidates,0.0,Democracy Club
+ALL,2021-10,council_by_elections_held,22,Democracy Club
+UKIP,2021-10,candidates,0.0,Democracy Club
+BRX_REF,2021-10,candidates,4.5455,Democracy Club
+RB,2021-10,candidates,0.0,Democracy Club
+ALL,2021-11,council_by_elections_held,35,Democracy Club
+UKIP,2021-11,candidates,0.0,Democracy Club
+BRX_REF,2021-11,candidates,2.8571,Democracy Club
+RB,2021-11,candidates,0.0,Democracy Club
+ALL,2021-12,council_by_elections_held,30,Democracy Club
+UKIP,2021-12,candidates,0.0,Democracy Club
+BRX_REF,2021-12,candidates,0.0,Democracy Club
+RB,2021-12,candidates,0.0,Democracy Club
+ALL,2022-01,council_by_elections_held,9,Democracy Club
+UKIP,2022-01,candidates,0.0,Democracy Club
+BRX_REF,2022-01,candidates,0.0,Democracy Club
+RB,2022-01,candidates,0.0,Democracy Club
+ALL,2022-02,council_by_elections_held,25,Democracy Club
+UKIP,2022-02,candidates,0.0,Democracy Club
+BRX_REF,2022-02,candidates,4.0,Democracy Club
+RB,2022-02,candidates,0.0,Democracy Club
+ALL,2022-03,council_by_elections_held,19,Democracy Club
+UKIP,2022-03,candidates,5.2632,Democracy Club
+BRX_REF,2022-03,candidates,0.0,Democracy Club
+RB,2022-03,candidates,0.0,Democracy Club
+ALL,2022-04,council_by_elections_held,13,Democracy Club
+UKIP,2022-04,candidates,0.0,Democracy Club
+BRX_REF,2022-04,candidates,0.0,Democracy Club
+RB,2022-04,candidates,0.0,Democracy Club
+ALL,2022-05,council_by_elections_held,20,Democracy Club
+UKIP,2022-05,candidates,0.0,Democracy Club
+BRX_REF,2022-05,candidates,10.0,Democracy Club
+RB,2022-05,candidates,0.0,Democracy Club
+ALL,2022-06,council_by_elections_held,17,Democracy Club
+UKIP,2022-06,candidates,11.7647,Democracy Club
+BRX_REF,2022-06,candidates,0.0,Democracy Club
+RB,2022-06,candidates,0.0,Democracy Club
+ALL,2022-07,council_by_elections_held,23,Democracy Club
+UKIP,2022-07,candidates,4.3478,Democracy Club
+BRX_REF,2022-07,candidates,8.6957,Democracy Club
+RB,2022-07,candidates,0.0,Democracy Club
+ALL,2022-08,council_by_elections_held,8,Democracy Club
+UKIP,2022-08,candidates,0.0,Democracy Club
+BRX_REF,2022-08,candidates,0.0,Democracy Club
+RB,2022-08,candidates,0.0,Democracy Club
+ALL,2022-09,council_by_elections_held,25,Democracy Club
+UKIP,2022-09,candidates,0.0,Democracy Club
+BRX_REF,2022-09,candidates,4.0,Democracy Club
+RB,2022-09,candidates,0.0,Democracy Club
+ALL,2022-10,council_by_elections_held,18,Democracy Club
+UKIP,2022-10,candidates,5.5556,Democracy Club
+BRX_REF,2022-10,candidates,0.0,Democracy Club
+RB,2022-10,candidates,0.0,Democracy Club
+ALL,2022-11,council_by_elections_held,30,Democracy Club
+UKIP,2022-11,candidates,3.3333,Democracy Club
+BRX_REF,2022-11,candidates,3.3333,Democracy Club
+RB,2022-11,candidates,0.0,Democracy Club
+ALL,2022-12,council_by_elections_held,19,Democracy Club
+UKIP,2022-12,candidates,5.2632,Democracy Club
+BRX_REF,2022-12,candidates,0.0,Democracy Club
+RB,2022-12,candidates,0.0,Democracy Club
+ALL,2023-01,council_by_elections_held,8,Democracy Club
+UKIP,2023-01,candidates,0.0,Democracy Club
+BRX_REF,2023-01,candidates,0.0,Democracy Club
+RB,2023-01,candidates,0.0,Democracy Club
+ALL,2023-02,council_by_elections_held,14,Democracy Club
+UKIP,2023-02,candidates,0.0,Democracy Club
+BRX_REF,2023-02,candidates,7.1429,Democracy Club
+RB,2023-02,candidates,0.0,Democracy Club
+ALL,2023-03,council_by_elections_held,17,Democracy Club
+UKIP,2023-03,candidates,0.0,Democracy Club
+BRX_REF,2023-03,candidates,17.6471,Democracy Club
+RB,2023-03,candidates,0.0,Democracy Club
+ALL,2023-04,council_by_elections_held,3,Democracy Club
+UKIP,2023-04,candidates,0.0,Democracy Club
+BRX_REF,2023-04,candidates,0.0,Democracy Club
+RB,2023-04,candidates,0.0,Democracy Club
+ALL,2023-05,council_by_elections_held,21,Democracy Club
+UKIP,2023-05,candidates,4.7619,Democracy Club
+BRX_REF,2023-05,candidates,4.7619,Democracy Club
+RB,2023-05,candidates,0.0,Democracy Club
+ALL,2023-06,council_by_elections_held,11,Democracy Club
+UKIP,2023-06,candidates,9.0909,Democracy Club
+BRX_REF,2023-06,candidates,0.0,Democracy Club
+RB,2023-06,candidates,0.0,Democracy Club
+ALL,2023-07,council_by_elections_held,16,Democracy Club
+UKIP,2023-07,candidates,0.0,Democracy Club
+BRX_REF,2023-07,candidates,31.25,Democracy Club
+RB,2023-07,candidates,0.0,Democracy Club
+ALL,2023-08,council_by_elections_held,15,Democracy Club
+UKIP,2023-08,candidates,0.0,Democracy Club
+BRX_REF,2023-08,candidates,0.0,Democracy Club
+RB,2023-08,candidates,0.0,Democracy Club
+ALL,2023-09,council_by_elections_held,21,Democracy Club
+UKIP,2023-09,candidates,0.0,Democracy Club
+BRX_REF,2023-09,candidates,14.2857,Democracy Club
+RB,2023-09,candidates,0.0,Democracy Club
+ALL,2023-10,council_by_elections_held,15,Democracy Club
+UKIP,2023-10,candidates,6.6667,Democracy Club
+BRX_REF,2023-10,candidates,13.3333,Democracy Club
+RB,2023-10,candidates,0.0,Democracy Club
+ALL,2023-11,council_by_elections_held,25,Democracy Club
+UKIP,2023-11,candidates,4.0,Democracy Club
+BRX_REF,2023-11,candidates,20.0,Democracy Club
+RB,2023-11,candidates,0.0,Democracy Club
+ALL,2023-12,council_by_elections_held,14,Democracy Club
+UKIP,2023-12,candidates,0.0,Democracy Club
+BRX_REF,2023-12,candidates,7.1429,Democracy Club
+RB,2023-12,candidates,0.0,Democracy Club
+ALL,2024-01,council_by_elections_held,11,Democracy Club
+UKIP,2024-01,candidates,9.0909,Democracy Club
+BRX_REF,2024-01,candidates,9.0909,Democracy Club
+RB,2024-01,candidates,0.0,Democracy Club
+ALL,2024-02,council_by_elections_held,22,Democracy Club
+UKIP,2024-02,candidates,0.0,Democracy Club
+BRX_REF,2024-02,candidates,9.0909,Democracy Club
+RB,2024-02,candidates,0.0,Democracy Club
+ALL,2024-03,council_by_elections_held,13,Democracy Club
+UKIP,2024-03,candidates,7.6923,Democracy Club
+BRX_REF,2024-03,candidates,0.0,Democracy Club
+RB,2024-03,candidates,0.0,Democracy Club
+ALL,2024-04,council_by_elections_held,10,Democracy Club
+UKIP,2024-04,candidates,0.0,Democracy Club
+BRX_REF,2024-04,candidates,10.0,Democracy Club
+RB,2024-04,candidates,0.0,Democracy Club
+ALL,2024-05,council_by_elections_held,51,Democracy Club
+UKIP,2024-05,candidates,3.9216,Democracy Club
+BRX_REF,2024-05,candidates,7.8431,Democracy Club
+RB,2024-05,candidates,0.0,Democracy Club
+ALL,2024-06,council_by_elections_held,16,Democracy Club
+UKIP,2024-06,candidates,0.0,Democracy Club
+BRX_REF,2024-06,candidates,18.75,Democracy Club
+RB,2024-06,candidates,0.0,Democracy Club
+ALL,2024-07,council_by_elections_held,63,Democracy Club
+UKIP,2024-07,candidates,1.5873,Democracy Club
+BRX_REF,2024-07,candidates,6.3492,Democracy Club
+RB,2024-07,candidates,0.0,Democracy Club
+ALL,2024-08,council_by_elections_held,9,Democracy Club
+UKIP,2024-08,candidates,0.0,Democracy Club
+BRX_REF,2024-08,candidates,33.3333,Democracy Club
+RB,2024-08,candidates,0.0,Democracy Club
+ALL,2024-09,council_by_elections_held,38,Democracy Club
+UKIP,2024-09,candidates,0.0,Democracy Club
+BRX_REF,2024-09,candidates,36.8421,Democracy Club
+RB,2024-09,candidates,0.0,Democracy Club
+ALL,2024-10,council_by_elections_held,61,Democracy Club
+UKIP,2024-10,candidates,3.2787,Democracy Club
+BRX_REF,2024-10,candidates,34.4262,Democracy Club
+RB,2024-10,candidates,0.0,Democracy Club
+ALL,2024-11,council_by_elections_held,45,Democracy Club
+UKIP,2024-11,candidates,0.0,Democracy Club
+BRX_REF,2024-11,candidates,68.8889,Democracy Club
+RB,2024-11,candidates,0.0,Democracy Club
+ALL,2024-12,council_by_elections_held,15,Democracy Club
+UKIP,2024-12,candidates,0.0,Democracy Club
+BRX_REF,2024-12,candidates,73.3333,Democracy Club
+RB,2024-12,candidates,0.0,Democracy Club
+ALL,2025-01,council_by_elections_held,8,Democracy Club
+UKIP,2025-01,candidates,0.0,Democracy Club
+BRX_REF,2025-01,candidates,87.5,Democracy Club
+RB,2025-01,candidates,0.0,Democracy Club
+ALL,2025-02,council_by_elections_held,23,Democracy Club
+UKIP,2025-02,candidates,0.0,Democracy Club
+BRX_REF,2025-02,candidates,86.9565,Democracy Club
+RB,2025-02,candidates,0.0,Democracy Club
+ALL,2025-03,council_by_elections_held,20,Democracy Club
+UKIP,2025-03,candidates,10.0,Democracy Club
+BRX_REF,2025-03,candidates,95.0,Democracy Club
+RB,2025-03,candidates,0.0,Democracy Club
+ALL,2025-04,council_by_elections_held,13,Democracy Club
+UKIP,2025-04,candidates,0.0,Democracy Club
+BRX_REF,2025-04,candidates,84.6154,Democracy Club
+RB,2025-04,candidates,0.0,Democracy Club
+ALL,2025-05,council_by_elections_held,106,Democracy Club
+UKIP,2025-05,candidates,3.7736,Democracy Club
+BRX_REF,2025-05,candidates,82.0755,Democracy Club
+RB,2025-05,candidates,0.0,Democracy Club
+ALL,2025-06,council_by_elections_held,27,Democracy Club
+UKIP,2025-06,candidates,3.7037,Democracy Club
+BRX_REF,2025-06,candidates,96.2963,Democracy Club
+RB,2025-06,candidates,0.0,Democracy Club
+ALL,2025-07,council_by_elections_held,38,Democracy Club
+UKIP,2025-07,candidates,0.0,Democracy Club
+BRX_REF,2025-07,candidates,94.7368,Democracy Club
+RB,2025-07,candidates,0.0,Democracy Club
+ALL,2025-08,council_by_elections_held,15,Democracy Club
+UKIP,2025-08,candidates,6.6667,Democracy Club
+BRX_REF,2025-08,candidates,100.0,Democracy Club
+RB,2025-08,candidates,0.0,Democracy Club
+ALL,2025-09,council_by_elections_held,17,Democracy Club
+UKIP,2025-09,candidates,0.0,Democracy Club
+BRX_REF,2025-09,candidates,100.0,Democracy Club
+RB,2025-09,candidates,0.0,Democracy Club
+ALL,2025-10,council_by_elections_held,35,Democracy Club
+UKIP,2025-10,candidates,0.0,Democracy Club
+BRX_REF,2025-10,candidates,100.0,Democracy Club
+RB,2025-10,candidates,0.0,Democracy Club
+ALL,2025-11,council_by_elections_held,25,Democracy Club
+UKIP,2025-11,candidates,0.0,Democracy Club
+BRX_REF,2025-11,candidates,96.0,Democracy Club
+RB,2025-11,candidates,0.0,Democracy Club
+ALL,2025-12,council_by_elections_held,20,Democracy Club
+UKIP,2025-12,candidates,0.0,Democracy Club
+BRX_REF,2025-12,candidates,100.0,Democracy Club
+RB,2025-12,candidates,0.0,Democracy Club
+ALL,2026-01,council_by_elections_held,10,Democracy Club
+UKIP,2026-01,candidates,0.0,Democracy Club
+BRX_REF,2026-01,candidates,100.0,Democracy Club
+RB,2026-01,candidates,0.0,Democracy Club
+ALL,2026-02,council_by_elections_held,9,Democracy Club
+UKIP,2026-02,candidates,0.0,Democracy Club
+BRX_REF,2026-02,candidates,100.0,Democracy Club
+RB,2026-02,candidates,0.0,Democracy Club
+ALL,2026-03,council_by_elections_held,15,Democracy Club
+UKIP,2026-03,candidates,6.6667,Democracy Club
+BRX_REF,2026-03,candidates,100.0,Democracy Club
+RB,2026-03,candidates,0.0,Democracy Club
+ALL,2026-04,council_by_elections_held,10,Democracy Club
+UKIP,2026-04,candidates,0.0,Democracy Club
+BRX_REF,2026-04,candidates,100.0,Democracy Club
+RB,2026-04,candidates,0.0,Democracy Club
+ALL,2026-05,council_by_elections_held,25,Democracy Club
+UKIP,2026-05,candidates,0.0,Democracy Club
+BRX_REF,2026-05,candidates,100.0,Democracy Club
+RB,2026-05,candidates,0.0,Democracy Club
+ALL,2026-06,council_by_elections_held,37,Democracy Club
+UKIP,2026-06,candidates,0.0,Democracy Club
+BRX_REF,2026-06,candidates,97.2973,Democracy Club
+RB,2026-06,candidates,0.0,Democracy Club
+ALL,2026-07,council_by_elections_held,46,Democracy Club
+UKIP,2026-07,candidates,0.0,Democracy Club
+BRX_REF,2026-07,candidates,100.0,Democracy Club
+RB,2026-07,candidates,2.1739,Democracy Club
+ALL,2026-08,council_by_elections_held,16,Democracy Club
+UKIP,2026-08,candidates,0.0,Democracy Club
+BRX_REF,2026-08,candidates,100.0,Democracy Club
+RB,2026-08,candidates,12.5,Democracy Club
+ALL,2026-09,council_by_elections_held,20,Democracy Club
+UKIP,2026-09,candidates,0.0,Democracy Club
+BRX_REF,2026-09,candidates,100.0,Democracy Club
+RB,2026-09,candidates,0.0,Democracy Club
+ALL,2026-10,council_by_elections_held,26,Democracy Club
+UKIP,2026-10,candidates,0.0,Democracy Club
+BRX_REF,2026-10,candidates,100.0,Democracy Club
+RB,2026-10,candidates,42.3077,Democracy Club
+ALL,2026-11,council_by_elections_held,22,Democracy Club
+UKIP,2026-11,candidates,0.0,Democracy Club
+BRX_REF,2026-11,candidates,100.0,Democracy Club
+RB,2026-11,candidates,81.8182,Democracy Club
+ALL,2026-12,council_by_elections_held,17,Democracy Club
+UKIP,2026-12,candidates,0.0,Democracy Club
+BRX_REF,2026-12,candidates,100.0,Democracy Club
+RB,2026-12,candidates,70.5882,Democracy Club
+ALL,2027-01,council_by_elections_held,4,Democracy Club
+UKIP,2027-01,candidates,0.0,Democracy Club
+BRX_REF,2027-01,candidates,50.0,Democracy Club
+RB,2027-01,candidates,25.0,Democracy Club
+BRX_REF,2019-07,council_by_election_share,13.4406,Democracy Club
+BRX_REF,2019-07,council_by_elections_contested,2,Democracy Club
+BRX_REF,2019-08,council_by_election_share,9.4988,Democracy Club
+BRX_REF,2019-08,council_by_elections_contested,1,Democracy Club
+BRX_REF,2019-09,council_by_election_share,6.5848,Democracy Club
+BRX_REF,2019-09,council_by_elections_contested,1,Democracy Club
+BRX_REF,2019-10,council_by_election_share,28.2075,Democracy Club
+BRX_REF,2019-10,council_by_elections_contested,1,Democracy Club
+BRX_REF,2019-11,council_by_election_share,9.292,Democracy Club
+BRX_REF,2019-11,council_by_elections_contested,1,Democracy Club
+BRX_REF,2021-05,council_by_election_share,3.1645,Democracy Club
+BRX_REF,2021-05,council_by_elections_contested,10,Democracy Club
+BRX_REF,2021-07,council_by_election_share,1.5538,Democracy Club
+BRX_REF,2021-07,council_by_elections_contested,4,Democracy Club
+BRX_REF,2021-10,council_by_election_share,0.7299,Democracy Club
+BRX_REF,2021-10,council_by_elections_contested,1,Democracy Club
+BRX_REF,2021-11,council_by_election_share,8.642,Democracy Club
+BRX_REF,2021-11,council_by_elections_contested,1,Democracy Club
+BRX_REF,2022-02,council_by_election_share,3.5536,Democracy Club
+BRX_REF,2022-02,council_by_elections_contested,1,Democracy Club
+BRX_REF,2022-05,council_by_election_share,3.3333,Democracy Club
+BRX_REF,2022-05,council_by_elections_contested,2,Democracy Club
+BRX_REF,2022-07,council_by_election_share,2.4921,Democracy Club
+BRX_REF,2022-07,council_by_elections_contested,2,Democracy Club
+BRX_REF,2022-09,council_by_election_share,0.7858,Democracy Club
+BRX_REF,2022-09,council_by_elections_contested,1,Democracy Club
+BRX_REF,2022-11,council_by_election_share,7.0416,Democracy Club
+BRX_REF,2022-11,council_by_elections_contested,1,Democracy Club
+BRX_REF,2023-02,council_by_election_share,3.1458,Democracy Club
+BRX_REF,2023-02,council_by_elections_contested,1,Democracy Club
+BRX_REF,2023-03,council_by_election_share,4.1693,Democracy Club
+BRX_REF,2023-03,council_by_elections_contested,3,Democracy Club
+BRX_REF,2023-05,council_by_election_share,3.2147,Democracy Club
+BRX_REF,2023-05,council_by_elections_contested,1,Democracy Club
+BRX_REF,2023-07,council_by_election_share,3.422,Democracy Club
+BRX_REF,2023-07,council_by_elections_contested,5,Democracy Club
+BRX_REF,2023-09,council_by_election_share,4.9123,Democracy Club
+BRX_REF,2023-09,council_by_elections_contested,3,Democracy Club
+BRX_REF,2023-10,council_by_election_share,4.2033,Democracy Club
+BRX_REF,2023-10,council_by_elections_contested,2,Democracy Club
+BRX_REF,2023-11,council_by_election_share,5.8601,Democracy Club
+BRX_REF,2023-11,council_by_elections_contested,5,Democracy Club
+BRX_REF,2023-12,council_by_election_share,3.7113,Democracy Club
+BRX_REF,2023-12,council_by_elections_contested,1,Democracy Club
+BRX_REF,2024-01,council_by_election_share,9.0604,Democracy Club
+BRX_REF,2024-01,council_by_elections_contested,1,Democracy Club
+BRX_REF,2024-02,council_by_election_share,9.6679,Democracy Club
+BRX_REF,2024-02,council_by_elections_contested,2,Democracy Club
+BRX_REF,2024-04,council_by_election_share,5.6513,Democracy Club
+BRX_REF,2024-04,council_by_elections_contested,1,Democracy Club
+BRX_REF,2024-05,council_by_election_share,6.6652,Democracy Club
+BRX_REF,2024-05,council_by_elections_contested,4,Democracy Club
+BRX_REF,2024-06,council_by_election_share,6.1893,Democracy Club
+BRX_REF,2024-06,council_by_elections_contested,3,Democracy Club
+BRX_REF,2024-07,council_by_election_share,21.2764,Democracy Club
+BRX_REF,2024-07,council_by_elections_contested,4,Democracy Club
+BRX_REF,2024-08,council_by_election_share,16.0875,Democracy Club
+BRX_REF,2024-08,council_by_elections_contested,2,Democracy Club
+BRX_REF,2024-09,council_by_election_share,18.4352,Democracy Club
+BRX_REF,2024-09,council_by_elections_contested,8,Democracy Club
+BRX_REF,2024-10,council_by_election_share,15.5746,Democracy Club
+BRX_REF,2024-10,council_by_elections_contested,19,Democracy Club
+BRX_REF,2024-11,council_by_election_share,17.106,Democracy Club
+BRX_REF,2024-11,council_by_elections_contested,21,Democracy Club
+BRX_REF,2024-12,council_by_election_share,24.6283,Democracy Club
+BRX_REF,2024-12,council_by_elections_contested,10,Democracy Club
+BRX_REF,2025-01,council_by_election_share,16.975,Democracy Club
+BRX_REF,2025-01,council_by_elections_contested,5,Democracy Club
+BRX_REF,2025-02,council_by_election_share,24.0303,Democracy Club
+BRX_REF,2025-02,council_by_elections_contested,17,Democracy Club
+BRX_REF,2025-03,council_by_election_share,19.2467,Democracy Club
+BRX_REF,2025-03,council_by_elections_contested,16,Democracy Club
+BRX_REF,2025-04,council_by_election_share,22.0119,Democracy Club
+BRX_REF,2025-04,council_by_elections_contested,10,Democracy Club
+BRX_REF,2025-05,council_by_election_share,29.8414,Democracy Club
+BRX_REF,2025-05,council_by_elections_contested,84,Democracy Club
+BRX_REF,2025-06,council_by_election_share,33.5416,Democracy Club
+BRX_REF,2025-06,council_by_elections_contested,23,Democracy Club
+BRX_REF,2025-07,council_by_election_share,29.3813,Democracy Club
+BRX_REF,2025-07,council_by_elections_contested,36,Democracy Club
+BRX_REF,2025-08,council_by_election_share,27.1849,Democracy Club
+BRX_REF,2025-08,council_by_elections_contested,13,Democracy Club
+BRX_REF,2025-09,council_by_election_share,28.8791,Democracy Club
+BRX_REF,2025-09,council_by_elections_contested,15,Democracy Club
+BRX_REF,2025-10,council_by_election_share,30.3178,Democracy Club
+BRX_REF,2025-10,council_by_elections_contested,32,Democracy Club
+BRX_REF,2025-11,council_by_election_share,28.8594,Democracy Club
+BRX_REF,2025-11,council_by_elections_contested,22,Democracy Club
+BRX_REF,2025-12,council_by_election_share,31.0968,Democracy Club
+BRX_REF,2025-12,council_by_elections_contested,18,Democracy Club
+BRX_REF,2026-01,council_by_election_share,28.583,Democracy Club
+BRX_REF,2026-01,council_by_elections_contested,8,Democracy Club
+BRX_REF,2026-02,council_by_election_share,22.6189,Democracy Club
+BRX_REF,2026-02,council_by_elections_contested,9,Democracy Club
+BRX_REF,2026-03,council_by_election_share,29.5092,Democracy Club
+BRX_REF,2026-03,council_by_elections_contested,15,Democracy Club
+BRX_REF,2026-04,council_by_election_share,34.216,Democracy Club
+BRX_REF,2026-04,council_by_elections_contested,10,Democracy Club
+BRX_REF,2026-05,council_by_election_share,24.1543,Democracy Club
+BRX_REF,2026-05,council_by_elections_contested,23,Democracy Club
+BRX_REF,2026-06,council_by_election_share,24.0312,Democracy Club
+BRX_REF,2026-06,council_by_elections_contested,34,Democracy Club
+BRX_REF,2026-07,council_by_election_share,24.1425,Democracy Club
+BRX_REF,2026-07,council_by_elections_contested,44,Democracy Club
+BRX_REF,2026-08,council_by_election_share,30.386,Democracy Club
+BRX_REF,2026-08,council_by_elections_contested,16,Democracy Club
+BRX_REF,2026-09,council_by_election_share,22.4615,Democracy Club
+BRX_REF,2026-09,council_by_elections_contested,17,Democracy Club
+BRX_REF,2026-10,council_by_election_share,24.9238,Democracy Club
+BRX_REF,2026-10,council_by_elections_contested,22,Democracy Club
+BRX_REF,2026-11,council_by_election_share,28.4429,Democracy Club
+BRX_REF,2026-11,council_by_elections_contested,21,Democracy Club
+BRX_REF,2026-12,council_by_election_share,26.222,Democracy Club
+BRX_REF,2026-12,council_by_elections_contested,11,Democracy Club
+RB,2026-07,council_by_election_share,3.4838,Democracy Club
+RB,2026-07,council_by_elections_contested,1,Democracy Club
+RB,2026-08,council_by_election_share,8.588,Democracy Club
+RB,2026-08,council_by_elections_contested,2,Democracy Club
+RB,2026-10,council_by_election_share,6.9497,Democracy Club
+RB,2026-10,council_by_elections_contested,10,Democracy Club
+RB,2026-11,council_by_election_share,7.4094,Democracy Club
+RB,2026-11,council_by_elections_contested,17,Democracy Club
+RB,2026-12,council_by_election_share,6.3952,Democracy Club
+RB,2026-12,council_by_elections_contested,8,Democracy Club
+UKIP,2016-05,council_by_election_share,19.3156,Democracy Club
+UKIP,2016-05,council_by_elections_contested,34,Democracy Club
+UKIP,2017-05,council_by_election_share,9.4496,Democracy Club
+UKIP,2017-05,council_by_elections_contested,43,Democracy Club
+UKIP,2017-06,council_by_election_share,7.9282,Democracy Club
+UKIP,2017-06,council_by_elections_contested,5,Democracy Club
+UKIP,2017-07,council_by_election_share,2.457,Democracy Club
+UKIP,2017-07,council_by_elections_contested,1,Democracy Club
+UKIP,2017-08,council_by_election_share,4.7844,Democracy Club
+UKIP,2017-08,council_by_elections_contested,5,Democracy Club
+UKIP,2017-09,council_by_election_share,5.9756,Democracy Club
+UKIP,2017-09,council_by_elections_contested,12,Democracy Club
+UKIP,2017-10,council_by_election_share,6.3624,Democracy Club
+UKIP,2017-10,council_by_elections_contested,16,Democracy Club
+UKIP,2017-11,council_by_election_share,9.7639,Democracy Club
+UKIP,2017-11,council_by_elections_contested,8,Democracy Club
+UKIP,2017-12,council_by_election_share,7.625,Democracy Club
+UKIP,2017-12,council_by_elections_contested,2,Democracy Club
+UKIP,2018-01,council_by_election_share,5.355,Democracy Club
+UKIP,2018-01,council_by_elections_contested,4,Democracy Club
+UKIP,2018-02,council_by_election_share,4.0252,Democracy Club
+UKIP,2018-02,council_by_elections_contested,5,Democracy Club
+UKIP,2018-03,council_by_election_share,5.4457,Democracy Club
+UKIP,2018-03,council_by_elections_contested,5,Democracy Club
+UKIP,2018-04,council_by_election_share,3.3823,Democracy Club
+UKIP,2018-04,council_by_elections_contested,2,Democracy Club
+UKIP,2018-05,council_by_election_share,13.5543,Democracy Club
+UKIP,2018-05,council_by_elections_contested,2,Democracy Club
+UKIP,2018-06,council_by_election_share,8.8792,Democracy Club
+UKIP,2018-06,council_by_elections_contested,4,Democracy Club
+UKIP,2018-07,council_by_election_share,4.0531,Democracy Club
+UKIP,2018-07,council_by_elections_contested,7,Democracy Club
+UKIP,2018-08,council_by_election_share,6.078,Democracy Club
+UKIP,2018-08,council_by_elections_contested,3,Democracy Club
+UKIP,2018-09,council_by_election_share,4.0881,Democracy Club
+UKIP,2018-09,council_by_elections_contested,5,Democracy Club
+UKIP,2018-10,council_by_election_share,6.8544,Democracy Club
+UKIP,2018-10,council_by_elections_contested,7,Democracy Club
+UKIP,2018-11,council_by_election_share,6.2032,Democracy Club
+UKIP,2018-11,council_by_elections_contested,5,Democracy Club
+UKIP,2018-12,council_by_election_share,3.3992,Democracy Club
+UKIP,2018-12,council_by_elections_contested,5,Democracy Club
+UKIP,2019-01,council_by_election_share,4.3172,Democracy Club
+UKIP,2019-01,council_by_elections_contested,3,Democracy Club
+UKIP,2019-02,council_by_election_share,3.1124,Democracy Club
+UKIP,2019-02,council_by_elections_contested,3,Democracy Club
+UKIP,2019-03,council_by_election_share,5.2215,Democracy Club
+UKIP,2019-03,council_by_elections_contested,6,Democracy Club
+UKIP,2019-04,council_by_election_share,2.4394,Democracy Club
+UKIP,2019-04,council_by_elections_contested,3,Democracy Club
+UKIP,2019-05,council_by_election_share,8.94,Democracy Club
+UKIP,2019-05,council_by_elections_contested,7,Democracy Club
+UKIP,2019-06,council_by_election_share,6.1511,Democracy Club
+UKIP,2019-06,council_by_elections_contested,4,Democracy Club
+UKIP,2019-07,council_by_election_share,4.3072,Democracy Club
+UKIP,2019-07,council_by_elections_contested,5,Democracy Club
+UKIP,2019-08,council_by_election_share,1.9687,Democracy Club
+UKIP,2019-08,council_by_elections_contested,2,Democracy Club
+UKIP,2019-10,council_by_election_share,11.8126,Democracy Club
+UKIP,2019-10,council_by_elections_contested,1,Democracy Club
+UKIP,2019-11,council_by_election_share,1.4164,Democracy Club
+UKIP,2019-11,council_by_elections_contested,1,Democracy Club
+UKIP,2020-02,council_by_election_share,0.7696,Democracy Club
+UKIP,2020-02,council_by_elections_contested,1,Democracy Club
+UKIP,2020-11,council_by_election_share,0.2603,Democracy Club
+UKIP,2020-11,council_by_elections_contested,1,Democracy Club
+UKIP,2021-03,council_by_election_share,0.6427,Democracy Club
+UKIP,2021-03,council_by_elections_contested,5,Democracy Club
+UKIP,2021-05,council_by_election_share,2.7156,Democracy Club
+UKIP,2021-05,council_by_elections_contested,8,Democracy Club
+UKIP,2021-07,council_by_election_share,1.3391,Democracy Club
+UKIP,2021-07,council_by_elections_contested,2,Democracy Club
+UKIP,2022-03,council_by_election_share,6.0241,Democracy Club
+UKIP,2022-03,council_by_elections_contested,1,Democracy Club
+UKIP,2022-06,council_by_election_share,0.9635,Democracy Club
+UKIP,2022-06,council_by_elections_contested,2,Democracy Club
+UKIP,2022-07,council_by_election_share,2.4341,Democracy Club
+UKIP,2022-07,council_by_elections_contested,1,Democracy Club
+UKIP,2022-10,council_by_election_share,2.8061,Democracy Club
+UKIP,2022-10,council_by_elections_contested,1,Democracy Club
+UKIP,2022-12,council_by_election_share,1.3102,Democracy Club
+UKIP,2022-12,council_by_elections_contested,1,Democracy Club
+UKIP,2023-05,council_by_election_share,2.327,Democracy Club
+UKIP,2023-05,council_by_elections_contested,1,Democracy Club
+UKIP,2023-10,council_by_election_share,1.6026,Democracy Club
+UKIP,2023-10,council_by_elections_contested,1,Democracy Club
+UKIP,2024-01,council_by_election_share,6.3758,Democracy Club
+UKIP,2024-01,council_by_elections_contested,1,Democracy Club
+UKIP,2024-03,council_by_election_share,4.3339,Democracy Club
+UKIP,2024-03,council_by_elections_contested,1,Democracy Club
+UKIP,2024-05,council_by_election_share,4.1556,Democracy Club
+UKIP,2024-05,council_by_elections_contested,2,Democracy Club
+UKIP,2024-07,council_by_election_share,3.594,Democracy Club
+UKIP,2024-07,council_by_elections_contested,1,Democracy Club
+UKIP,2024-10,council_by_election_share,2.2549,Democracy Club
+UKIP,2024-10,council_by_elections_contested,1,Democracy Club
+UKIP,2025-05,council_by_election_share,0.9564,Democracy Club
+UKIP,2025-05,council_by_elections_contested,4,Democracy Club
+UKIP,2025-06,council_by_election_share,0.3167,Democracy Club
+UKIP,2025-06,council_by_elections_contested,1,Democracy Club
+UKIP,2025-08,council_by_election_share,0.4907,Democracy Club
+UKIP,2025-08,council_by_elections_contested,1,Democracy Club
+UKIP,2026-03,council_by_election_share,0.25,Democracy Club
+UKIP,2026-03,council_by_elections_contested,1,Democracy Club

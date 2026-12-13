@@ -1,0 +1,5 @@
+series,class_agreed,first_reported,pre_polls,post_polls,rb_post,out_pre,out_post,out_change,out_control_change,out_did,ref_pre,ref_post,ref_change,ref_control_change,ref_did,right_pre,right_post,right_change,right_control_change,right_did,control_pollsters
+bmg,first,2026-08-26,2,2,6.24,3.96,8.22,4.27,0.07,4.2,24.63,22.73,-1.89,-2.45,0.56,24.63,28.98,4.35,-2.45,6.8,3
+moreincommon,first,2026-08-23,9,9,5.0,3.3,6.42,3.12,0.04,3.08,25.81,22.29,-3.52,-2.26,-1.26,25.81,27.29,1.48,-2.26,3.74,3
+trajectory,first,2026-09-16,2,3,4.59,5.81,6.22,0.4,0.07,0.33,21.84,21.18,-0.65,-2.45,1.79,21.84,25.77,3.94,-2.45,6.38,3
+yougov,second,2026-04-07,8,10,3.4,4.0,5.6,1.6,0.83,0.77,24.0,25.5,1.5,-2.12,3.62,24.0,28.9,4.9,-2.12,7.01,2
