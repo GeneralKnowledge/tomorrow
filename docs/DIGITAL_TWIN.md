@@ -100,7 +100,7 @@ forward. Report every window, not just the best.
 
 | System | Description | Method label |
 | --- | --- | --- |
-| S1: voting history | Party line plus each MP's historical rebellion rate (by policy area where there's enough data). Division outcome by summing over MPs. Also the existing `category-rate` division model. | `baseline` |
+| S1: voting history | Party line plus each MP's historical rebellion rate (by policy area where there's enough data). Division outcome by summing over MPs. Also the existing division models (`category-rate`, the hierarchical category model and the party-level `party-bloc` model in `parliament/phase01.py`). | `baseline` |
 | S2: individual twins | S1's inputs plus each MP's speeches, questions, interests, roles and constituency context, combined by structured models and/or an LLM, with each MP predicted independently. | `evidence_informed` / `reasoned` |
 | S3: full simulation | S2 twins plus interacting party, whip and government actors, procedure and rebellion dynamics, run as Monte Carlo. | `reasoned` |
 
@@ -108,7 +108,7 @@ forward. Report every window, not just the best.
 
 | Measurement | Metric | What it tells us |
 | --- | --- | --- |
-| Overall division result | Brier and log loss on "Ayes win". **Bar to beat: `category-rate` at about 0.06 Brier over 628 divisions.** | Whether the system predicts results |
+| Overall division result | Brier and log loss on "Ayes win". **Bar to beat: the best Phase 0.1 baseline, `party-bloc` at 0.0536 Brier over 605 divisions in 2025–26 (`category-rate`: 0.0587).** | Whether the system predicts results |
 | Individual votes | Brier and log loss per MP-vote (aye, no or not voting). Accuracy and calibration. | Whether MP models work |
 | Party-level votes | Error in each party's aye/no split | Whether party dynamics are captured |
 | Rebellions | Precision, recall and AUC for MPs voting against their party majority. Reported separately because party line is a strong baseline. | Whether unusual behaviour is detected (the main reason to build twins) |
@@ -149,8 +149,10 @@ separately.
 
 ## Smallest useful first step
 
-Build **S1 at MP level**. Pull individual votes from Commons Votes and party membership over time
-from the Members API. Predict each MP's vote as party line (pre-vote whip estimated as described
+Build **S1 at MP level**. Individual member votes are already fetched and snapshotted
+(`parse_member_votes`, `details_from_snapshots`), and the party-level `party-bloc` model already
+learns each party's side, turnout and loyalty from them. The remaining work is per-MP: add party
+membership over time from the Members API. Predict each MP's vote as party line (pre-vote whip estimated as described
 above) adjusted by their rebellion rate as of the cutoff. Score per-MP votes and rebellions in the
 same chronological backtest as the existing pipeline. This gives the per-MP and rebellion baselines
 S2 and S3 must beat. It is a modest extension of `src/tomorrow/parliament/`, and it is useful on its
