@@ -1,0 +1,67 @@
+{
+ "manifest_version": 1,
+ "recorded_at": "2026-12-13T20:15:00Z",
+ "note": "Extra pinned sources for The Invisible Vote. Same rules as data/sentiment/sources.json; the poll toplines and metadata themselves come from that manifest (times-headlines-wide, times-polls-meta).",
+ "sources": [
+  {
+   "id": "tpt-registry-pollsters",
+   "url": "https://raw.githubusercontent.com/times/times-poll-tracker/ff06f156fbdaf956afc94fe4fe24a37e6da5aa29/registry/pollsters.json",
+   "repo": "times/times-poll-tracker",
+   "commit": "ff06f156fbdaf956afc94fe4fe24a37e6da5aa29",
+   "path": "registry/pollsters.json",
+   "sha256": "eb487dca21b4bc705a2700755effa77175e774478f7d728ae29e0ee3650d62d7",
+   "bytes": 43119,
+   "licence": "No licence file (The Times); facts extracted from pollsters published tables",
+   "upstream": "Pollsters' published data tables (BPC members), collected by The Times poll tracker",
+   "note": "Pollster registry: how each pollster shows Restore Britain (restore_britain_prompt), audited from published tables and method notes"
+  },
+  {
+   "id": "tpt-options",
+   "url": "https://raw.githubusercontent.com/times/times-poll-tracker/ff06f156fbdaf956afc94fe4fe24a37e6da5aa29/outputs/options.csv",
+   "repo": "times/times-poll-tracker",
+   "commit": "ff06f156fbdaf956afc94fe4fe24a37e6da5aa29",
+   "path": "outputs/options.csv",
+   "sha256": "e0ae5df25fada87ca70a78fae97bf5a2926a279a228efd439950686f9e39523f",
+   "bytes": 864919,
+   "licence": "No licence file (The Times); facts extracted from pollsters published tables",
+   "upstream": "Pollsters' published data tables (BPC members), collected by The Times poll tracker",
+   "note": "Answer options per poll and question, in table order"
+  },
+  {
+   "id": "tpt-questions",
+   "url": "https://raw.githubusercontent.com/times/times-poll-tracker/ff06f156fbdaf956afc94fe4fe24a37e6da5aa29/outputs/questions.csv",
+   "repo": "times/times-poll-tracker",
+   "commit": "ff06f156fbdaf956afc94fe4fe24a37e6da5aa29",
+   "path": "outputs/questions.csv",
+   "sha256": "5d5e44a83576f3e2aee23cc3c1676066887943b6f13e46e94e8931f1d2f4fbc8",
+   "bytes": 276864,
+   "licence": "No licence file (The Times); facts extracted from pollsters published tables",
+   "upstream": "Pollsters' published data tables (BPC members), collected by The Times poll tracker",
+   "note": "Questions per poll with stage (vi_first, vi_second_screen, turnout...)"
+  },
+  {
+   "id": "tpt-crosstabs-bmg-2026",
+   "url": "https://raw.githubusercontent.com/times/times-poll-tracker/ff06f156fbdaf956afc94fe4fe24a37e6da5aa29/outputs/crosstabs/bmg_2026.csv",
+   "repo": "times/times-poll-tracker",
+   "commit": "ff06f156fbdaf956afc94fe4fe24a37e6da5aa29",
+   "path": "outputs/crosstabs/bmg_2026.csv",
+   "sha256": "7db030402df63c6662c814b3c9c6a7f634e16531ddc959f2d743fb6a4764f1e2",
+   "bytes": 16073039,
+   "licence": "No licence file (The Times); facts extracted from pollsters published tables",
+   "upstream": "Pollsters' published data tables (BPC members), collected by The Times poll tracker",
+   "note": "BMG 2026 crosstabs incl. likelihood to vote by current voting intention"
+  },
+  {
+   "id": "tpt-crosstabs-moreincommon-2026",
+   "url": "https://raw.githubusercontent.com/times/times-poll-tracker/ff06f156fbdaf956afc94fe4fe24a37e6da5aa29/outputs/crosstabs/moreincommon_2026.csv",
+   "repo": "times/times-poll-tracker",
+   "commit": "ff06f156fbdaf956afc94fe4fe24a37e6da5aa29",
+   "path": "outputs/crosstabs/moreincommon_2026.csv",
+   "sha256": "95e935ce5e9368f4f01d328f525ebdd7a14cbd9acb2961bd9043d05383f9e7e5",
+   "bytes": 6642695,
+   "licence": "No licence file (The Times); facts extracted from pollsters published tables",
+   "upstream": "Pollsters' published data tables (BPC members), collected by The Times poll tracker",
+   "note": "More in Common 2026 crosstabs incl. region and turnout-filtered tables"
+  }
+ ]
+}
