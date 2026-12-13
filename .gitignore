@@ -10,3 +10,4 @@ dist/
 runs/
 data/sentiment/raw/
 data/sentiment/invisible_vote/raw/
+data/sentiment/evidence/raw/dc_by_elections.csv

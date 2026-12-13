@@ -582,37 +582,37 @@
   "note": "Each poll has 55-200 respondents per region; differences under about 3 points are noise. BMG's design effect is ignored, so the chi-square overstates the evidence for real spread."
  },
  "contests_summary": {
-  "council_26aug_10nov_scraped": {
-   "contests": 8,
-   "mean_rb_share": 6.88,
-   "median_rb_share": 7.0,
-   "mean_natl_first_screen": 5.61,
-   "mean_natl_second_screen": 3.0,
-   "sd_log_share": 0.199,
-   "mean_log": 1.9098978175131887
+  "council_26aug_10nov": {
+   "contests": 12,
+   "mean_rb_share": 6.98,
+   "median_rb_share": 6.81,
+   "mean_natl_first_screen": 5.7,
+   "mean_natl_second_screen": 3.07,
+   "sd_log_share": 0.422,
+   "mean_log": 1.870082216074216
   },
   "council_26aug_10nov_pollcheck_aggregate": {
    "contests": 13,
    "of_contests_held": 52,
    "mean_rb_share": 7.0
   },
-  "council_11nov_12dec_scraped": {
-   "contests": 17,
-   "mean_rb_share": 9.7,
-   "median_rb_share": 8.0,
-   "mean_natl_first_screen": 5.01,
-   "mean_natl_second_screen": 3.23,
-   "sd_log_share": 0.541,
-   "mean_log": 2.1247492002188086
+  "council_11nov_12dec": {
+   "contests": 26,
+   "mean_rb_share": 7.55,
+   "median_rb_share": 5.55,
+   "mean_natl_first_screen": 5.08,
+   "mean_natl_second_screen": 3.21,
+   "sd_log_share": 0.623,
+   "mean_log": 1.8175130804310187
   },
   "council_last_12_weeks": {
-   "contests": 25,
-   "mean_rb_share": 8.8,
-   "median_rb_share": 8.0,
-   "mean_natl_first_screen": 5.21,
-   "mean_natl_second_screen": 3.16,
-   "sd_log_share": 0.466,
-   "mean_log": 2.05599675775301
+   "contests": 37,
+   "mean_rb_share": 7.28,
+   "median_rb_share": 6.43,
+   "mean_natl_first_screen": 5.27,
+   "mean_natl_second_screen": 3.15,
+   "sd_log_share": 0.563,
+   "mean_log": 1.8197250882529563
   },
   "westminster_and_mayoral": [
    {
@@ -671,7 +671,7 @@
     "local_poll_reform_error": -0.33
    }
   ],
-  "note": "Council rows were read from PollCheck's weekly pages; that reading missed about 5 of the 13 Restore contests PollCheck counts for 26 Aug-10 Nov, so the scraped list is a subset. Its mean (above) is compared with PollCheck's own aggregate."
+  "note": "Council rows (v1.1) are every single-seat GB council by-election with a Restore candidate in Democracy Club's export, with all candidates' votes, plus two Scottish STV contests from PollCheck that Democracy Club has no votes for. v1.0 used rows read from PollCheck's weekly pages through a summariser, which dropped many low Restore results and overstated the recent mean (8.8 vs 7.0)."
  },
  "popr_backtest": {
   "by_elections": 55,
@@ -806,13 +806,13 @@
    "sd_log_halfyear_translation": 0.593,
    "sd_log_drift_3m": 0.336,
    "council_recent": {
-    "contests": 25,
-    "mean_rb_share": 8.8,
-    "median_rb_share": 8.0,
-    "mean_natl_first_screen": 5.21,
-    "mean_natl_second_screen": 3.16,
-    "sd_log_share": 0.466,
-    "mean_log": 2.05599675775301
+    "contests": 37,
+    "mean_rb_share": 7.28,
+    "median_rb_share": 6.43,
+    "mean_natl_first_screen": 5.27,
+    "mean_natl_second_screen": 3.15,
+    "sd_log_share": 0.563,
+    "mean_log": 1.8197250882529563
    }
   },
   "questions": {
@@ -872,40 +872,40 @@
      "rationale": "First-screen level x turnout factor 0.903 (BMG certainty to vote; More in Common's own turnout filter). Below 1 means Restore supporters are no more likely to vote."
     },
     "geographic": {
-     "median": 8.8,
-     "sd_log": 0.369,
+     "median": 7.28,
+     "sd_log": 0.378,
      "interval_80": [
-      5.5,
-      14.1
+      4.5,
+      11.8
      ],
      "method": "evidence_informed",
      "probabilities": {
-      "<4": 0.0163,
-      "4-6": 0.1333,
-      "6-8": 0.2485,
-      "8-10": 0.2374,
-      "10-13": 0.2194,
-      ">=13": 0.1451
+      "<4": 0.0564,
+      "4-6": 0.2479,
+      "6-8": 0.2943,
+      "8-10": 0.2011,
+      "10-13": 0.1379,
+      ">=13": 0.0624
      },
-     "rationale": "Restore's own council by-election record: mean share in the 25 contests it stood in over the last 12 weeks = 8.8% (median 8.0%)."
+     "rationale": "Restore's own council by-election record: mean share in the 37 contests it stood in over the last 12 weeks = 7.28% (median 6.43%)."
     },
     "combined": {
-     "median": 8.43,
-     "sd_log": 0.367,
+     "median": 7.0,
+     "sd_log": 0.375,
      "interval_80": [
-      5.3,
-      13.5
+      4.3,
+      11.3
      ],
      "method": "evidence_informed",
      "probabilities": {
-      "<4": 0.0211,
-      "4-6": 0.1559,
-      "6-8": 0.266,
-      "8-10": 0.2359,
-      "10-13": 0.202,
-      ">=13": 0.1191
+      "<4": 0.0676,
+      "4-6": 0.2727,
+      "6-8": 0.2987,
+      "8-10": 0.1903,
+      "10-13": 0.1214,
+      ">=13": 0.0493
      },
-     "rationale": "Precision-weighted mix of the poll family (counted once: its three variants reuse the same polls) and Restore's own council results. Future national movement is common to both, so it is added once after weighting rather than averaged away. Weights: polls 0.06, local results 0.94."
+     "rationale": "Precision-weighted mix of the poll family (counted once: its three variants reuse the same polls) and Restore's own council results. Future national movement is common to both, so it is added once after weighting rather than averaged away. Weights: polls 0.08, local results 0.92."
     }
    },
    "iv-rb-next-westminster-byelection": {

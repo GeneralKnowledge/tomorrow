@@ -426,14 +426,15 @@ def contests(polls, iv_dir: Path = IV_DIR) -> dict:
                 "sd_log_share": round(st.stdev(math.log(c["rb_share"]) for c in cs), 3) if len(cs) > 2 else None,
                 "mean_log": st.fmean(math.log(c["rb_share"]) for c in cs)}
     summary = {
-        "council_26aug_10nov_scraped": summ([c for c in council if "2026-08-26" <= c["date"] <= "2026-11-10"]),
+        "council_26aug_10nov": summ([c for c in council if "2026-08-26" <= c["date"] <= "2026-11-10"]),
         "council_26aug_10nov_pollcheck_aggregate": {"contests": 13, "of_contests_held": 52, "mean_rb_share": 7.0},
-        "council_11nov_12dec_scraped": summ([c for c in council if "2026-11-11" <= c["date"] <= "2026-12-12"]),
+        "council_11nov_12dec": summ([c for c in council if "2026-11-11" <= c["date"] <= "2026-12-12"]),
         "council_last_12_weeks": summ([c for c in council if c["date"] >= (CUTOFF - timedelta(weeks=12)).isoformat()]),
         "westminster_and_mayoral": [c for c in out if c["level"] != "council_by_election"],
-        "note": "Council rows were read from PollCheck's weekly pages; that reading missed about 5 of the 13 "
-                "Restore contests PollCheck counts for 26 Aug-10 Nov, so the scraped list is a subset. "
-                "Its mean (above) is compared with PollCheck's own aggregate.",
+        "note": "Council rows (v1.1) are every single-seat GB council by-election with a Restore candidate in "
+                "Democracy Club's export, with all candidates' votes, plus two Scottish STV contests from PollCheck "
+                "that Democracy Club has no votes for. v1.0 used rows read from PollCheck's weekly pages through a "
+                "summariser, which dropped many low Restore results and overstated the recent mean (8.8 vs 7.0).",
     }
     return {"contests": out, "summary": summary}
 
@@ -810,7 +811,13 @@ def run(data_dir: Path = DEFAULT_DATA_DIR, iv_dir: Path = IV_DIR) -> dict:
 
 # ------------------------------------------------------------------ freeze into the live ledger
 
-def freeze(result: dict, ledger_path: Path, export_path: Path) -> list[dict]:
+MODEL_VERSION = "1.1"
+REVISION_NOTE = ("input correction: v1.0 read Restore's council by-election results from PollCheck through a "
+                 "summariser that dropped many low results; v1.1 uses Democracy Club's complete export")
+
+
+def freeze(result: dict, ledger_path: Path, export_path: Path, model_version: str = MODEL_VERSION,
+           revision_note: str = REVISION_NOTE) -> list[dict]:
     """Register the questions and issue every variant's forecast, once, in a live ledger."""
     from ..ledger import Ledger
     from ..models import Evidence
@@ -822,9 +829,15 @@ def freeze(result: dict, ledger_path: Path, export_path: Path) -> list[dict]:
                         published_at=SNAPSHOT_PUBLIC_DT, retrieved_at=datetime(2026, 12, 13, 19, 38, tzinfo=timezone.utc),
                         url="https://github.com/times/times-poll-tracker/tree/ff06f156fbdaf956afc94fe4fe24a37e6da5aa29")
     ev_council = Evidence(source="PollCheck council by-election pages",
-                          summary="Restore Britain shares in council by-elections, Aug-Dec 2026 (subset read)",
+                          summary="Restore Britain shares in council by-elections, Aug-Dec 2026",
                           published_at=datetime(2026, 12, 11, 12, tzinfo=timezone.utc), retrieved_at=retrieved,
                           url="https://www.pollcheck.co.uk/by-elections/council/")
+    if model_version != "1.0":
+        retrieved = datetime(2026, 12, 13, 20, 11, 27, tzinfo=timezone.utc)
+        ev_council = Evidence(source="Democracy Club candidates export (by-elections, all candidates with votes)",
+                              summary="Every single-seat council by-election with a Restore candidate, 2026",
+                              published_at=datetime(2026, 12, 11, 12, tzinfo=timezone.utc), retrieved_at=retrieved,
+                              url="https://candidates.democracyclub.org.uk/data/")
     ev_prompt = Evidence(source="PollCheck, 'Restore or Others?'",
                          summary="Main-list 4.97% vs second-screen 2.83% over 18 weeks; pollster groupings",
                          published_at=datetime(2026, 12, 6, tzinfo=timezone.utc), retrieved_at=retrieved,
@@ -855,15 +868,20 @@ def freeze(result: dict, ledger_path: Path, export_path: Path) -> list[dict]:
                                  outcomes=spec["outcomes"], domain="uk-elections", resolves_at=spec["resolves_at"],
                                  tags=spec["tags"])
             for variant, f in fc[qid].items():
-                if led.forecasts(question_id=qid, model=f"invisible-vote/{variant}"):
-                    continue  # already frozen; a new view would be a new version, issued deliberately
+                prior = led.forecasts(question_id=qid, model=f"invisible-vote/{variant}")
+                if prior and dict(prior[-1].probabilities) == f["probabilities"]:
+                    continue  # already frozen and unchanged
+                rationale = f["rationale"]
+                if prior:  # a deliberate new version; the earlier one stays in the ledger
+                    rationale = f"REVISION ({revision_note}) {rationale}"
                 quantities = {k: v for k, v in f.items() if k in ("median", "sd_log", "sd", "median_gap")}
                 if "interval_80" in f:
                     quantities["p10"], quantities["p90"] = f["interval_80"]
-                fo = led.issue_forecast(question_id=qid, model=f"invisible-vote/{variant}", model_version="1.0",
+                fo = led.issue_forecast(question_id=qid, model=f"invisible-vote/{variant}",
+                                        model_version=model_version,
                                         method=f["method"], probabilities=f["probabilities"],
                                         knowledge_cutoff=retrieved,
-                                        evidence=evidence[variant], rationale=f["rationale"], quantities=quantities)
+                                        evidence=evidence[variant], rationale=rationale, quantities=quantities)
                 issued.append(fo)
         rows = []
         for q in led.questions():

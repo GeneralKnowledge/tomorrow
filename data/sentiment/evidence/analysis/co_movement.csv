@@ -1,0 +1,51 @@
+case,sensor_a,sensor_b,months,spearman_change,beyond_noise_95
+UKIP after the referendum,national_poll,news_volume,24,-0.03,no
+UKIP after the referendum,national_poll,wiki_pageviews,31,-0.26,no
+UKIP after the referendum,national_poll,candidates,20,-0.36,no
+UKIP after the referendum,national_poll,council_by_election_share,20,-0.2,no
+UKIP after the referendum,news_volume,wiki_pageviews,24,0.58,yes
+UKIP after the referendum,news_volume,candidates,20,-0.27,no
+UKIP after the referendum,news_volume,council_by_election_share,20,0.02,no
+UKIP after the referendum,wiki_pageviews,candidates,20,0.27,no
+UKIP after the referendum,wiki_pageviews,council_by_election_share,20,-0.18,no
+UKIP after the referendum,candidates,council_by_election_share,20,-0.58,yes
+Brexit Party,national_poll,news_volume,0,,
+Brexit Party,national_poll,wiki_pageviews,22,0.24,no
+Brexit Party,national_poll,candidates,4,,
+Brexit Party,national_poll,council_by_election_share,4,,
+Brexit Party,news_volume,wiki_pageviews,0,,
+Brexit Party,news_volume,candidates,0,,
+Brexit Party,news_volume,council_by_election_share,0,,
+Brexit Party,wiki_pageviews,candidates,4,,
+Brexit Party,wiki_pageviews,council_by_election_share,4,,
+Brexit Party,candidates,council_by_election_share,4,,
+"Reform UK, emergence to GE2024",national_poll,news_volume,0,,
+"Reform UK, emergence to GE2024",national_poll,wiki_pageviews,43,-0.03,no
+"Reform UK, emergence to GE2024",national_poll,candidates,12,-0.06,no
+"Reform UK, emergence to GE2024",national_poll,council_by_election_share,10,-0.04,no
+"Reform UK, emergence to GE2024",news_volume,wiki_pageviews,0,,
+"Reform UK, emergence to GE2024",news_volume,candidates,0,,
+"Reform UK, emergence to GE2024",news_volume,council_by_election_share,0,,
+"Reform UK, emergence to GE2024",wiki_pageviews,candidates,12,0.34,no
+"Reform UK, emergence to GE2024",wiki_pageviews,council_by_election_share,10,-0.2,no
+"Reform UK, emergence to GE2024",candidates,council_by_election_share,10,-0.1,no
+Reform UK after GE2024,national_poll,news_volume,0,,
+Reform UK after GE2024,national_poll,wiki_pageviews,29,0.31,no
+Reform UK after GE2024,national_poll,candidates,29,-0.11,no
+Reform UK after GE2024,national_poll,council_by_election_share,29,-0.05,no
+Reform UK after GE2024,news_volume,wiki_pageviews,0,,
+Reform UK after GE2024,news_volume,candidates,0,,
+Reform UK after GE2024,news_volume,council_by_election_share,0,,
+Reform UK after GE2024,wiki_pageviews,candidates,29,-0.04,no
+Reform UK after GE2024,wiki_pageviews,council_by_election_share,29,-0.25,no
+Reform UK after GE2024,candidates,council_by_election_share,29,-0.11,no
+Restore Britain,national_poll,news_volume,0,,
+Restore Britain,national_poll,wiki_pageviews,0,,
+Restore Britain,national_poll,candidates,3,,
+Restore Britain,national_poll,council_by_election_share,3,,
+Restore Britain,news_volume,wiki_pageviews,0,,
+Restore Britain,news_volume,candidates,0,,
+Restore Britain,news_volume,council_by_election_share,0,,
+Restore Britain,wiki_pageviews,candidates,0,,
+Restore Britain,wiki_pageviews,council_by_election_share,0,,
+Restore Britain,candidates,council_by_election_share,3,,

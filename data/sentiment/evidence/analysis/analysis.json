@@ -1,0 +1,1480 @@
+{
+ "cases": [
+  [
+   "UKIP",
+   "UKIP after the referendum",
+   "2016-07",
+   "2019-01"
+  ],
+  [
+   "BRX_REF",
+   "Brexit Party",
+   "2019-02",
+   "2020-12"
+  ],
+  [
+   "BRX_REF",
+   "Reform UK, emergence to GE2024",
+   "2021-01",
+   "2024-07"
+  ],
+  [
+   "BRX_REF",
+   "Reform UK after GE2024",
+   "2024-08",
+   "2026-12"
+  ],
+  [
+   "RB",
+   "Restore Britain",
+   "2026-02",
+   "2026-12"
+  ]
+ ],
+ "co_movement": [
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "national_poll",
+   "sensor_b": "news_volume",
+   "months": 24,
+   "spearman_change": -0.03,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "national_poll",
+   "sensor_b": "wiki_pageviews",
+   "months": 31,
+   "spearman_change": -0.26,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "national_poll",
+   "sensor_b": "candidates",
+   "months": 20,
+   "spearman_change": -0.36,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "national_poll",
+   "sensor_b": "council_by_election_share",
+   "months": 20,
+   "spearman_change": -0.2,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "news_volume",
+   "sensor_b": "wiki_pageviews",
+   "months": 24,
+   "spearman_change": 0.58,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "news_volume",
+   "sensor_b": "candidates",
+   "months": 20,
+   "spearman_change": -0.27,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "news_volume",
+   "sensor_b": "council_by_election_share",
+   "months": 20,
+   "spearman_change": 0.02,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "candidates",
+   "months": 20,
+   "spearman_change": 0.27,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "council_by_election_share",
+   "months": 20,
+   "spearman_change": -0.18,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor_a": "candidates",
+   "sensor_b": "council_by_election_share",
+   "months": 20,
+   "spearman_change": -0.58,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "national_poll",
+   "sensor_b": "news_volume",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "national_poll",
+   "sensor_b": "wiki_pageviews",
+   "months": 22,
+   "spearman_change": 0.24,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "national_poll",
+   "sensor_b": "candidates",
+   "months": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "national_poll",
+   "sensor_b": "council_by_election_share",
+   "months": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "news_volume",
+   "sensor_b": "wiki_pageviews",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "news_volume",
+   "sensor_b": "candidates",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "news_volume",
+   "sensor_b": "council_by_election_share",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "candidates",
+   "months": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "council_by_election_share",
+   "months": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor_a": "candidates",
+   "sensor_b": "council_by_election_share",
+   "months": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "news_volume",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "wiki_pageviews",
+   "months": 43,
+   "spearman_change": -0.03,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "candidates",
+   "months": 12,
+   "spearman_change": -0.06,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "council_by_election_share",
+   "months": 10,
+   "spearman_change": -0.04,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "news_volume",
+   "sensor_b": "wiki_pageviews",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "news_volume",
+   "sensor_b": "candidates",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "news_volume",
+   "sensor_b": "council_by_election_share",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "candidates",
+   "months": 12,
+   "spearman_change": 0.34,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "council_by_election_share",
+   "months": 10,
+   "spearman_change": -0.2,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor_a": "candidates",
+   "sensor_b": "council_by_election_share",
+   "months": 10,
+   "spearman_change": -0.1,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "news_volume",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "wiki_pageviews",
+   "months": 29,
+   "spearman_change": 0.31,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "candidates",
+   "months": 29,
+   "spearman_change": -0.11,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "national_poll",
+   "sensor_b": "council_by_election_share",
+   "months": 29,
+   "spearman_change": -0.05,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "news_volume",
+   "sensor_b": "wiki_pageviews",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "news_volume",
+   "sensor_b": "candidates",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "news_volume",
+   "sensor_b": "council_by_election_share",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "candidates",
+   "months": 29,
+   "spearman_change": -0.04,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "council_by_election_share",
+   "months": 29,
+   "spearman_change": -0.25,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor_a": "candidates",
+   "sensor_b": "council_by_election_share",
+   "months": 29,
+   "spearman_change": -0.11,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "national_poll",
+   "sensor_b": "news_volume",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "national_poll",
+   "sensor_b": "wiki_pageviews",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "national_poll",
+   "sensor_b": "candidates",
+   "months": 3,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "national_poll",
+   "sensor_b": "council_by_election_share",
+   "months": 3,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "news_volume",
+   "sensor_b": "wiki_pageviews",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "news_volume",
+   "sensor_b": "candidates",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "news_volume",
+   "sensor_b": "council_by_election_share",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "candidates",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "wiki_pageviews",
+   "sensor_b": "council_by_election_share",
+   "months": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor_a": "candidates",
+   "sensor_b": "council_by_election_share",
+   "months": 3,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  }
+ ],
+ "lead_lag": [
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -2,
+   "n": 24,
+   "spearman_change": 0.061,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -1,
+   "n": 24,
+   "spearman_change": 0.341,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 0,
+   "n": 24,
+   "spearman_change": -0.033,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 1,
+   "n": 23,
+   "spearman_change": -0.286,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 2,
+   "n": 22,
+   "spearman_change": 0.057,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -2,
+   "n": 31,
+   "spearman_change": -0.157,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -1,
+   "n": 31,
+   "spearman_change": 0.08,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 0,
+   "n": 31,
+   "spearman_change": -0.258,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 1,
+   "n": 30,
+   "spearman_change": -0.05,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 2,
+   "n": 29,
+   "spearman_change": 0.045,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -2,
+   "n": 20,
+   "spearman_change": 0.322,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -1,
+   "n": 20,
+   "spearman_change": -0.202,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 0,
+   "n": 20,
+   "spearman_change": -0.364,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 1,
+   "n": 19,
+   "spearman_change": 0.275,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "UKIP after the referendum",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 2,
+   "n": 18,
+   "spearman_change": -0.207,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 0,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -2,
+   "n": 20,
+   "spearman_change": -0.209,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -1,
+   "n": 21,
+   "spearman_change": 0.139,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 0,
+   "n": 22,
+   "spearman_change": 0.243,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 1,
+   "n": 23,
+   "spearman_change": 0.467,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 2,
+   "n": 23,
+   "spearman_change": 0.143,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -2,
+   "n": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -1,
+   "n": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 0,
+   "n": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 1,
+   "n": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Brexit Party",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 2,
+   "n": 4,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 0,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -2,
+   "n": 43,
+   "spearman_change": 0.084,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -1,
+   "n": 43,
+   "spearman_change": -0.2,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 0,
+   "n": 43,
+   "spearman_change": -0.031,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 1,
+   "n": 43,
+   "spearman_change": 0.35,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 2,
+   "n": 43,
+   "spearman_change": 0.072,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -2,
+   "n": 12,
+   "spearman_change": -0.252,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -1,
+   "n": 12,
+   "spearman_change": -0.622,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 0,
+   "n": 12,
+   "spearman_change": -0.056,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 1,
+   "n": 12,
+   "spearman_change": -0.406,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 2,
+   "n": 12,
+   "spearman_change": 0.07,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 0,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -2,
+   "n": 29,
+   "spearman_change": -0.111,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -1,
+   "n": 29,
+   "spearman_change": -0.004,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 0,
+   "n": 29,
+   "spearman_change": 0.308,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 1,
+   "n": 28,
+   "spearman_change": 0.205,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 2,
+   "n": 27,
+   "spearman_change": -0.226,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -2,
+   "n": 29,
+   "spearman_change": 0.101,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -1,
+   "n": 29,
+   "spearman_change": 0.277,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 0,
+   "n": 29,
+   "spearman_change": -0.114,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 1,
+   "n": 28,
+   "spearman_change": 0.367,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 2,
+   "n": 27,
+   "spearman_change": 0.116,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 0,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 0,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 1,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 2,
+   "n": 0,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -2,
+   "n": 3,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -1,
+   "n": 3,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 0,
+   "n": 3,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 1,
+   "n": 2,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "Restore Britain",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 2,
+   "n": 1,
+   "spearman_change": "",
+   "beyond_noise_95": ""
+  },
+  {
+   "case": "pooled",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -2,
+   "n": 24,
+   "spearman_change": 0.061,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": -1,
+   "n": 24,
+   "spearman_change": 0.341,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 0,
+   "n": 24,
+   "spearman_change": -0.033,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 1,
+   "n": 23,
+   "spearman_change": -0.286,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "news_volume",
+   "sensor_leads_polls_by_months": 2,
+   "n": 22,
+   "spearman_change": 0.057,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -2,
+   "n": 123,
+   "spearman_change": -0.079,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": -1,
+   "n": 124,
+   "spearman_change": -0.039,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 0,
+   "n": 125,
+   "spearman_change": 0.061,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 1,
+   "n": 124,
+   "spearman_change": 0.226,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "pooled",
+   "sensor": "wiki_pageviews",
+   "sensor_leads_polls_by_months": 2,
+   "n": 122,
+   "spearman_change": 0.023,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -2,
+   "n": 68,
+   "spearman_change": 0.165,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": -1,
+   "n": 68,
+   "spearman_change": -0.028,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 0,
+   "n": 68,
+   "spearman_change": -0.118,
+   "beyond_noise_95": "no"
+  },
+  {
+   "case": "pooled",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 1,
+   "n": 65,
+   "spearman_change": 0.257,
+   "beyond_noise_95": "yes"
+  },
+  {
+   "case": "pooled",
+   "sensor": "candidates",
+   "sensor_leads_polls_by_months": 2,
+   "n": 62,
+   "spearman_change": 0.134,
+   "beyond_noise_95": "no"
+  }
+ ],
+ "incremental_value": {
+  "A_organisation": {
+   "national_poll_as_is": {
+    "all": {
+     "contests": 708,
+     "mae": 8.67
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.82
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.35
+    },
+    "Brexit Party": {
+     "contests": 3,
+     "mae": 8.05
+    },
+    "Reform UK, emergence to GE2024": {
+     "contests": 45,
+     "mae": 3.21
+    },
+    "Reform UK after GE2024": {
+     "contests": 581,
+     "mae": 9.86
+    },
+    "Restore Britain": {
+     "contests": 35,
+     "mae": 3.57
+    }
+   },
+   "polls_only": {
+    "all": {
+     "contests": 708,
+     "mae": 9.55
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.92
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.54
+    },
+    "Brexit Party": {
+     "contests": 3,
+     "mae": 10.56
+    },
+    "Reform UK, emergence to GE2024": {
+     "contests": 45,
+     "mae": 3.43
+    },
+    "Reform UK after GE2024": {
+     "contests": 581,
+     "mae": 10.89
+    },
+    "Restore Britain": {
+     "contests": 35,
+     "mae": 3.5
+    }
+   },
+   "local_history_only": {
+    "all": {
+     "contests": 708,
+     "mae": 9.44
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.88
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.14
+    },
+    "Brexit Party": {
+     "contests": 3,
+     "mae": 7.99
+    },
+    "Reform UK, emergence to GE2024": {
+     "contests": 45,
+     "mae": 3.59
+    },
+    "Reform UK after GE2024": {
+     "contests": 581,
+     "mae": 10.79
+    },
+    "Restore Britain": {
+     "contests": 35,
+     "mae": 3.09
+    }
+   },
+   "polls+local_history": {
+    "all": {
+     "contests": 708,
+     "mae": 8.81
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 3.46
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.16
+    },
+    "Brexit Party": {
+     "contests": 3,
+     "mae": 9.27
+    },
+    "Reform UK, emergence to GE2024": {
+     "contests": 45,
+     "mae": 3.15
+    },
+    "Reform UK after GE2024": {
+     "contests": 581,
+     "mae": 10.0
+    },
+    "Restore Britain": {
+     "contests": 35,
+     "mae": 3.28
+    }
+   },
+   "polls+local_history+organisation": {
+    "all": {
+     "contests": 708,
+     "mae": 8.77
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.99
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.18
+    },
+    "Brexit Party": {
+     "contests": 3,
+     "mae": 7.83
+    },
+    "Reform UK, emergence to GE2024": {
+     "contests": 45,
+     "mae": 3.33
+    },
+    "Reform UK after GE2024": {
+     "contests": 581,
+     "mae": 9.96
+    },
+    "Restore Britain": {
+     "contests": 35,
+     "mae": 3.57
+    }
+   },
+   "_full_sample_coefficients": {
+    "intercept": -0.105,
+    "log_poll": 0.489,
+    "log_local_hist": 0.49,
+    "log_stand_rate": 0.017
+   },
+   "_usable_contests": 779,
+   "_usable_by_case": {
+    "UKIP after the referendum": 106,
+    "outside the case windows": 9,
+    "Brexit Party": 3,
+    "Reform UK, emergence to GE2024": 45,
+    "Reform UK after GE2024": 581,
+    "Restore Britain": 35
+   }
+  },
+  "B_attention": {
+   "national_poll_as_is": {
+    "all": {
+     "contests": 44,
+     "mae": 2.72
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.82
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.35
+    }
+   },
+   "polls_only": {
+    "all": {
+     "contests": 44,
+     "mae": 2.84
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.92
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.54
+    }
+   },
+   "polls+local_history": {
+    "all": {
+     "contests": 44,
+     "mae": 3.19
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 3.46
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.16
+    }
+   },
+   "polls+local_history+attention": {
+    "all": {
+     "contests": 44,
+     "mae": 3.77
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 4.19
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.14
+    }
+   },
+   "polls+local_history+organisation": {
+    "all": {
+     "contests": 44,
+     "mae": 2.83
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 2.99
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.18
+    }
+   },
+   "all": {
+    "all": {
+     "contests": 44,
+     "mae": 3.2
+    },
+    "UKIP after the referendum": {
+     "contests": 35,
+     "mae": 3.44
+    },
+    "outside the case windows": {
+     "contests": 9,
+     "mae": 2.29
+    }
+   },
+   "_full_sample_coefficients": {
+    "intercept": 1.694,
+    "log_poll": -0.342,
+    "log_local_hist": 1.005,
+    "log_news": 0.049,
+    "log_pageviews": -0.117,
+    "log_stand_rate": -0.228
+   },
+   "_usable_contests": 115,
+   "_usable_by_case": {
+    "UKIP after the referendum": 106,
+    "outside the case windows": 9
+   }
+  }
+ },
+ "visibility": [
+  {
+   "case": "UKIP after the referendum",
+   "months_in_band": 21,
+   "mean_poll": 4.12,
+   "news_per_poll_point": 1154.551,
+   "news_months": 21,
+   "pageviews_per_poll_point": 12011,
+   "pageview_months": 21,
+   "stand_rate_per_poll_point": 9.093,
+   "local_share_to_poll_ratio": 1.51,
+   "local_months": 20
+  },
+  {
+   "case": "Brexit Party",
+   "months_in_band": 10,
+   "mean_poll": 2.92,
+   "news_per_poll_point": "",
+   "news_months": 0,
+   "pageviews_per_poll_point": 12796,
+   "pageview_months": 10,
+   "stand_rate_per_poll_point": 0.734,
+   "local_share_to_poll_ratio": "",
+   "local_months": 0
+  },
+  {
+   "case": "Reform UK, emergence to GE2024",
+   "months_in_band": 35,
+   "mean_poll": 4.13,
+   "news_per_poll_point": "",
+   "news_months": 0,
+   "pageviews_per_poll_point": 2857,
+   "pageview_months": 35,
+   "stand_rate_per_poll_point": 2.35,
+   "local_share_to_poll_ratio": 0.73,
+   "local_months": 9
+  },
+  {
+   "case": "Reform UK after GE2024",
+   "months_in_band": 0
+  },
+  {
+   "case": "Restore Britain",
+   "months_in_band": 10,
+   "mean_poll": 3.83,
+   "news_per_poll_point": "",
+   "news_months": 0,
+   "pageviews_per_poll_point": "",
+   "pageview_months": 0,
+   "stand_rate_per_poll_point": 11.241,
+   "local_share_to_poll_ratio": 1.99,
+   "local_months": 4
+  }
+ ]
+}

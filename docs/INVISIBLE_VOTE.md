@@ -30,7 +30,8 @@ python -m tomorrow.sentiment.invisible_vote                               # anal
 |---|---|---|
 | The Times poll tracker, commit `ff06f15` (2026-12-11): pollsters' published tables | every 2024-26 GB poll with Restore where reported; per-pollster prompt audit; BMG and More in Common crosstabs | pinned by commit and SHA-256 in `data/sentiment/sources.json` and `data/sentiment/invisible_vote/sources.json` |
 | UK Parliament results (`ukparliament/psephology`, pinned in PR 3) | Makerfield and Holborn by-elections; UKIP, Brexit Party and Reform by-elections 2010-26 | official |
-| PollCheck council by-election pages | 26 Restore council by-election results, Aug-Dec 2026 | `restore_contests.csv`, `source_tier = secondary`, URL and retrieval time per row |
+| Democracy Club by-election export (`candidates.democracyclub.org.uk/data/export_csv/`) | every single-seat GB council by-election with a Restore candidate, Aug-Dec 2026, with all candidates' votes (38 contests) | `restore_contests.csv`, `source_tier = democracy_club`; raw export SHA-256 in `data/sentiment/evidence/fetch_log.jsonl` |
+| PollCheck council by-election pages | two Scottish STV contests Democracy Club has no votes for (Cumnock, Annandale East) | `source_tier = secondary` |
 | Wikipedia (Makerfield, Greater Manchester mayoral) | constituency polls that named Restore, mayoral result | `restore_local_polls.csv`, wikitext SHA-256 per row |
 | PollCheck "Restore or Others?", YouGov voter study | checking Reuben's figures; enthusiasm context | `claims_check.csv` |
 
@@ -116,11 +117,17 @@ factor of **0.90** (geometric mean of 0.98 and 0.83), which lowers Restore.
   Heterogeneity χ² = 48 on 10 df (overstated, because BMG's design effect is ignored). In
   **Scotland Restore is 36% of the Reform + Restore vote**, against 11-26% everywhere else, which fits
   Cumnock (Restore 14.9 with Reform only 21.3).
-- **Council by-elections where Restore stood:** mean 8.8% over the last 12 weeks (25 contests),
-  against a national first-screen average of 5.2 and second-screen 3.2 on the same dates (about 1.7×
-  and 2.8×). It is rising: 6.9% in 26 Aug-10 Nov (8 contests read here; PollCheck's own count is 13
-  contests at 7.0%) and 9.7% in 11 Nov-10 Dec (17 contests), with Restore now standing in most
-  contests. Best: Huncoat (Hyndburn) 28%, Shard End (Birmingham) 18%.
+- **Council by-elections where Restore stood:** mean **7.3%** over the last 12 weeks (37 contests,
+  median 6.4), against a national first-screen average of 5.3 and second-screen 3.2 on the same dates
+  (about 1.4× and 2.3×). It is **not rising**: 7.0% in 26 Aug-10 Nov (12 contests; PollCheck's own
+  aggregate is 7.0% over 13) and 7.6% in 11 Nov-12 Dec (26 contests, median down from 6.8 to 5.6) as
+  Restore stands in more, less favourable wards. Best: Huncoat (Hyndburn) 28%, Shard End (Birmingham)
+  18%, Cumnock 15%; worst: Bryn (Conwy) 2.2%, Caversham Heights (Reading) 2.6%.
+- **Correction (v1.1).** The first version of this record (8.8%, "rising to 9.7%") was read from
+  PollCheck's weekly pages through a summarising web reader. It dropped many low Restore results and
+  inflated one (Castle Bromwich, a 3-seat contest, read as 9% where the true average is 3.6%). The
+  record is now rebuilt from Democracy Club's complete export. The Q1 geographic and combined forecasts
+  were re-issued as v1.1; the v1.0 forecasts stay in the ledger and will be scored too.
 - **Westminster:** Makerfield 6.8% (2.1× the national second-screen level then), Holborn and St
   Pancras 2.5% (0.4× the first-screen level). Greater Manchester mayor 8.7%.
 
@@ -178,8 +185,8 @@ First-screen pollsters' Restore share drifted down slightly from September to De
 
 Recorded 13 December 2026, before any of the events below.
 
-**What we expect.** In council by-elections in Q1 2027, about **8.4%** where it stands (80% interval
-5.3-13.5). At the next Westminster by-election it contests, about **4.8%** (80% interval 1.8-12.6),
+**What we expect.** In council by-elections in Q1 2027, about **7.0%** where it stands (80% interval
+4.3-11.3; v1.1, revised from 8.4 after the council record was corrected). At the next Westminster by-election it contests, about **4.8%** (80% interval 1.8-12.6),
 because a Westminster seat is not chosen the way a council ward is and Holborn shows the downside.
 First-screen polls around **4.9%** in March 2027, and a first-screen/second-screen gap still at least
 1.5 points (72%).
@@ -193,10 +200,10 @@ a vote that is concentrated in Scotland and the East of England and in the wards
 
 - *The hidden-vote hypothesis is right* if Restore beats the constituency polls that name it by more
   than 3 points in a Westminster by-election, or if the council mean comes in at 13% or above (the
-  combined forecast gives that 12%).
+  v1.1 combined forecast gives that 5%).
 - *The measurement story is right and nothing is hidden* if pollsters that move Restore to the first
   screen jump by about 2 points while results keep matching named-candidate polls.
-- *We are too generous* if the council mean falls below 6% (combined: 18%) as Restore stands in more,
+- *We are too generous* if the council mean falls below 6% (v1.1 combined: 34%) as Restore stands in more,
   less favourable wards, or the Westminster share is below 3% (combined: 27%).
 - *Enthusiasm matters after all* if BES validated-vote data show Restore identifiers turning out more
   than others.
@@ -219,8 +226,15 @@ are in the ledger and in `QUESTIONS` in the code.
 | conventional | 3.8 | 1.6-9.1 | .53 | .22 | .11 | .06 | .04 | .04 |
 | prompt-adjusted | 4.9 | 2.0-11.7 | .39 | .23 | .15 | .09 | .07 | .08 |
 | enthusiasm-adjusted | 4.4 | 1.8-10.6 | .44 | .23 | .13 | .08 | .06 | .06 |
-| geographic | 8.8 | 5.5-14.1 | .02 | .13 | .25 | .24 | .22 | .15 |
-| combined | 8.4 | 5.3-13.5 | .02 | .16 | .27 | .24 | .20 | .12 |
+| geographic (v1.0, superseded) | 8.8 | 5.5-14.1 | .02 | .13 | .25 | .24 | .22 | .15 |
+| combined (v1.0, superseded) | 8.4 | 5.3-13.5 | .02 | .16 | .27 | .24 | .20 | .12 |
+| **geographic v1.1** | 7.3 | 4.5-11.8 | .06 | .25 | .29 | .20 | .14 | .06 |
+| **combined v1.1** | 7.0 | 4.3-11.3 | .07 | .27 | .30 | .19 | .12 | .05 |
+
+v1.1 was issued 2026-12-13 20:12:26 UTC, after the council record was rebuilt from Democracy Club
+(see the correction under finding 4). Both versions stay in the ledger and both will be scored, so the
+cost of the error is on the record. At resolution, read PollCheck's pages directly (not through a
+summariser) and cross-check every contest against Democracy Club.
 
 **Q2. Restore's share at the next Westminster by-election it contests, by 31 Dec 2027**
 (official result; annulled if none).
@@ -266,9 +280,8 @@ questions above are what test it against votes.
 
 ## Gaps and next steps
 
-- PollCheck council pages were read through a summariser and some contests were missed (8 of
-  PollCheck's 13 for 26 Aug-10 Nov). The shares that were read agree with PollCheck's own aggregate
-  (6.9 vs 7.0). A full, direct scrape needs `www.pollcheck.co.uk` allowed in the environment.
+- Lesson from the v1.1 correction: a summarising web reader is not a data source. Tables are now
+  taken from complete exports (Democracy Club) with a SHA-256 per download.
 - Constituency polls for earlier challengers' by-elections would let finding 2 be backtested; the
   PR 3 thread is adding Wikipedia by-election polls.
 - BES validated vote (sibling thread) can test the enthusiasm claim for UKIP and Reform.
